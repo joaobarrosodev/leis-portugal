@@ -115,7 +115,7 @@ I - Dados Pessoais:
 
 Nome: Ana Paula Serrano Lameiro
 
-Data de nascimento: 10/11/1977
+Data de nascimento: [data]
 
 II - Habilitações Académicas e Formação Complementar mais relevante:
 

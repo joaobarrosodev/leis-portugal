@@ -113,7 +113,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 10 de novembro de 2
 
 Nota Curricular
 
-António Manuel Pacheco David, nascido em 14 de julho de 1972, é mestre em Gestão de Sistemas de Informação pelo ISEG, licenciado em Geografia - Sistemas de Informação Geográfica pela Universidade de Lisboa e pós-graduado em Gestão Estratégica e Operacional da Proteção de Dados.
+António Manuel Pacheco David, nascido em [data], é mestre em Gestão de Sistemas de Informação pelo ISEG, licenciado em Geografia - Sistemas de Informação Geográfica pela Universidade de Lisboa e pós-graduado em Gestão Estratégica e Operacional da Proteção de Dados.
 
 Desde abril de 2025, exerce funções na AIMA, I. P., como Consultor Sénior de Sistemas e Tecnologias da Informação e Responsável de Cibersegurança (CISO), nas áreas da transformação digital, segurança da informação, gestão de riscos e continuidade de negócio. O seu percurso inclui cargos de direção e chefia no Instituto de Gestão Financeira da Educação, na Secretária-geral da Economia e Mar e no Instituto de Informática. Exerceu também funções de coordenação e docência no Instituto Piaget, de administração de sistemas na Escola Secundária de São João da Talha e de oficial na Força Aérea Portuguesa.
 

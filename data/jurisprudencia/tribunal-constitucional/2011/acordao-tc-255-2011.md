@@ -95,7 +95,7 @@ O Presidente da Câmara de Vouzela negou provimento à reclamação, com os segu
 
 Inconformado, o mandatário da lista candidata pelo Bloco de Esquerda recorreu para o Tribunal Constitucional, tendo formulado as seguintes conclusões:
 
-«1 - O Bloco de Esquerda fez-se representar na reunião para a designação dos membros da mesa da Assembleia de Voto da Freguesia de Queirã, realizada no dia 19 de Maio de 2011, pelo cidadão Pedro Miguel Silva, portador do Bilhete de Identidade n.º 11936744, residente na Rua das Moitas, Queirã.
+«1 - O Bloco de Esquerda fez-se representar na reunião para a designação dos membros da mesa da Assembleia de Voto da Freguesia de Queirã, realizada no dia 19 de Maio de 2011, pelo cidadão Pedro Miguel Silva, portador do Bilhete de Identidade n.º [número], residente na [morada].
 
 2 - O referido cidadão vinha munido de certidão emitida pelos competentes órgãos do Bloco de Esquerda.
 
@@ -105,7 +105,7 @@ Inconformado, o mandatário da lista candidata pelo Bloco de Esquerda recorreu p
 
 5 - Esta decisão do Presidente da Junta de Freguesia de Queirã foi objecto de recurso para o Presidente da Câmara Municipal de Vouzela em 20 de Maio de 2011, solicitando a repetição da reunião em causa e a repetição da reunião.
 
-6 - O Presidente da Câmara Municipal de Vouzela indeferiu o recurso do Bloco de Esquerda, alegando a necessidade de credenciação pela Câmara Municipal de Vouzela do cidadão Pedro Miguel Silva, portador do Bilhete de Identidade n.º 11936744, residente na Rua das Moitas, Queirã.
+6 - O Presidente da Câmara Municipal de Vouzela indeferiu o recurso do Bloco de Esquerda, alegando a necessidade de credenciação pela Câmara Municipal de Vouzela do cidadão Pedro Miguel Silva, portador do Bilhete de Identidade n.º [número], residente na [morada].
 
 7 - Com esta decisão ilegal, o Presidente da Câmara Municipal de Vouzela manteve uma violação das mais elementares regras democráticas, impedindo a participação do Bloco de Esquerda na formação da mesa de voto da Assembleia de Voto de Queirã.
 

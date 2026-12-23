@@ -127,7 +127,7 @@ Presidência do Conselho de Ministros, 30 de março de 2017. - O Primeiro-Minist
 
 ## ANEXO — Notas curriculares
 
-Carlos Alberto Vaz, nascido em 14 de dezembro de 1955, casado, filho de António Outor Vaz e de Ana Joaquina Gomes Vaz, natural de Angola. Licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra.
+Carlos Alberto Vaz, nascido em [data], casado, filho de António Outor Vaz e de Ana Joaquina Gomes Vaz, natural de Angola. Licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra.
 
 Ingressa na Escola Nacional de Saúde Pública, em outubro de 1983, onde frequenta o XIV Curso de Administração Hospitalar que conclui em 26 de julho de 1985.
 
@@ -165,7 +165,7 @@ Em 26.08.2013 nomeado Presidente do Conselho de Administração da Unidade Local
 
 Eugénia Maria Madureira Parreira
 
-Data de nascimento: 2 de novembro de 1958
+Data de nascimento: [data]
 
 Formação Académica:
 
@@ -203,7 +203,7 @@ Participação em Júris de Avaliação Final de Internato dos seus Internos e c
 
 Orientadora de Formação dos Internos de Formação Específica de Medicina Interna.
 
-Maria Manuela dos Santos, nacionalidade portuguesa, nascida a 08/11/1955
+Maria Manuela dos Santos, nacionalidade portuguesa, nascida a [data]
 
 Licenciada em Medicina pela Faculdade de Medicina da Universidade do Porto.
 
@@ -229,7 +229,7 @@ Diretora do Centro de Saúde de Macedo de Cavaleiros de 2001 a 2003.
 
 Aida da Conceição Domingues Palas
 
-Data de Nascimento: 08-12-1956
+Data de Nascimento: [data]
 
 Formação Académica e Profissional
 
@@ -259,7 +259,7 @@ Formadora no Curso de Contabilidade Analítica I e Contabilidade Analítica II n
 
 Urbano José Castilho Rodrigues
 
-Data de nascimento: 16 de maio de 1962
+Data de nascimento: [data]
 
 Formação Académica:
 

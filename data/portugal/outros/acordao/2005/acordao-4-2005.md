@@ -136,7 +136,7 @@ validation:
 
 AG - n.º 3951/2004 (ver nota 1) - 4.ª Secção. - Acordam no Supremo Tribunal de Justiça, no plenário da Secção Social:
 
-I - Em acção emergente de acidente de trabalho, movida por Maria José Soares da Rocha, residente no lugar do Pereiro, São Paio da Portela, Entre-os-Rios, por si e como legal representante de seus filhos, Fábio José Soares Ferreira e Rui Daniel Soares Ferreira, na altura menores, contra GRANIRAIA - Granitos da Raia, Lda., com sede em Nave, Soito, no concelho do Sabugal, foi esta condenada a pagar, em duodécimos, as seguintes pensões anuais, vitalícias e actualizáveis:
+I - Em acção emergente de acidente de trabalho, movida por Maria José Soares da Rocha, residente no [morada], por si e como legal representante de seus filhos, Fábio José Soares Ferreira e Rui Daniel Soares Ferreira, na altura menores, contra GRANIRAIA - Granitos da Raia, Lda., com sede em Nave, Soito, no concelho do Sabugal, foi esta condenada a pagar, em duodécimos, as seguintes pensões anuais, vitalícias e actualizáveis:
 
 À autora Maria José, a pensão de 442512$00;
 

@@ -100,7 +100,7 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.�
 
 ## ANEXO — Nota curricular
 
-Dados pessoais - José António Marques Pereira, nascido em 27 de Junho de 1961, no concelho de Oliveira do Hospital, casado e residente em Sintra.
+Dados pessoais - José António Marques Pereira, nascido em [data], no concelho de Oliveira do Hospital, casado e residente em Sintra.
 
 Habilitações académicas - 12.º ano, área de ciências, e frequência do curso de licenciatura em Matemática na Universidade Clássica de Lisboa.
 

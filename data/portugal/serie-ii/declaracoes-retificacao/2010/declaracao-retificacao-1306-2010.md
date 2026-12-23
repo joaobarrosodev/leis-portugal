@@ -100,7 +100,7 @@ Nota curricular
 
 Celeste Lopes Gonçalves
 
-Data de nascimento - 1954-02-14
+Data de nascimento - [data]
 
 Natural de Rio de Couros, concelho de Ourém
 

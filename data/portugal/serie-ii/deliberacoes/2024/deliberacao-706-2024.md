@@ -137,7 +137,7 @@ Dados Pessoais:
 
 Marta Manuela de Melo Ferreira de Moura.
 
-Data de nascimento: 09 de julho 1972.
+Data de nascimento: [data].
 
 Habilitações Literárias:
 

@@ -101,7 +101,7 @@ Nos termos dos números 9, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://
 
 Nota Curricular
 
-Ana Sofia Roseira da Silva Albuquerque Franco, nascida a 11 de agosto de 1975, é licenciada em Psicologia, área de Psicologia Clínica, e mestre em Psicologia Clínica pelo Instituto Superior de Psicologia Aplicada (ISPA), respetivamente em 2000 e 2010. É especialista em Psicologia Clínica e da Saúde pela Ordem dos Psicólogos Portugueses desde 2016.
+Ana Sofia Roseira da Silva Albuquerque Franco, nascida a [data], é licenciada em Psicologia, área de Psicologia Clínica, e mestre em Psicologia Clínica pelo Instituto Superior de Psicologia Aplicada (ISPA), respetivamente em 2000 e 2010. É especialista em Psicologia Clínica e da Saúde pela Ordem dos Psicólogos Portugueses desde 2016.
 
 Desde 2024, exerce funções de coordenadora do Gabinete de Apoio ao Planeamento, Inovação e Qualidade (GAPIQ) do Instituto para os Comportamentos Aditivos e as Dependências, I. P. (ICAD), cargo de direção intermédia de 2.º grau, em regime de substituição, com responsabilidade estratégica e operacional nas áreas de apoio à gestão, planeamento, inovação, qualidade e formação, promovendo iniciativas alinhadas com a missão e com a melhoria contínua do desempenho organizacional. Coordenou o Núcleo Executivo responsável pela redação do Plano Estratégico ICAD 2024-2026.
 

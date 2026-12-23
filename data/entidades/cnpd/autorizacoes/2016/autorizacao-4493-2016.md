@@ -79,7 +79,7 @@ Processo n° 11971/2015 | " /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 4493/2016 1 - O Pedido
-Rodrigo Graça Santos, NIF n.º 207261547, notificou à Comissão Nacional de Protecção de
+Rodrigo Graça Santos, NIF n.º [número], notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clinicos. Do pedido resulta também a finalidade de prescrição eletrónica.
 O requerente presta serviços de Medicina.
 Como dados pessoais registados indicam-se: dados clínicos necessários a tratamento psiquiátrico e prescrição eletrónica.

@@ -109,7 +109,7 @@ Síntese Curricular
 
 Nome: Isabel dos Santos Afonso do Fundo
 
-Data de nascimento: 02 de Novembro de 1960
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

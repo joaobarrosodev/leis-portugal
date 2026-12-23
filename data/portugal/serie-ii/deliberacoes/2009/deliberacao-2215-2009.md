@@ -120,7 +120,7 @@ Nota curricular
 
 José Augusto Carreira Oliveira
 
-Nascido em 19 de Março de 1955, Natural de Chainça, freguesia de Santa Catarina da Serra, concelho e distrito de Leiria.
+Nascido em [data], Natural de Chainça, freguesia de Santa Catarina da Serra, concelho e distrito de Leiria.
 
 2 - Graus Académicos e Profissionais:
 

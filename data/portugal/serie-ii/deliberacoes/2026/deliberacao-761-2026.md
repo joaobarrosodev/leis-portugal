@@ -115,7 +115,7 @@ Licínia Maria Craveiro Serôdio
 
 Nome: Licínia Maria Craveiro Serôdio.
 
-Data de Nascimento: 18 de julho de 1977, Sé Nova - Coimbra.
+Data de Nascimento: [data], Sé Nova - Coimbra.
 
 2 - Habilitações Académicas:
 

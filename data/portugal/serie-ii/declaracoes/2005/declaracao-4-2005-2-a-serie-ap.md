@@ -88,7 +88,7 @@ validation:
 
 Declaração n.º 4/2005 (2.ª série) - AP. - A Câmara Municipal de Melgaço torna público que, de acordo com o disposto no artigo 14.º, n.os 2 e 3, da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, a Assembleia Municipal, na reunião ordinária realizada no dia 30 de Dezembro de 2004, deliberou, sob proposta do executivo de 22 de Dezembro de 2004, declarar a utilidade pública da expropriação, com carácter de urgência, de uma parcela de terreno a seguir referenciada e identificada na planta em anexo:
 
-Parcela de terreno com a área de 1824 m2, do prédio rústico inscrito na matriz predial sob o artigo 69, sito no lugar de Galvão, freguesia da Vila, a confrontar a norte e nascente com Herdeiros de José António Lourenço, a sul com a Estrada Nacional n.º 202 e a poente com Justino Domingues, pertencente a Laura Amélia Lima Peres, viúva, residente na Rua da Oliveira, da freguesia da Vila, concelho de Melgaço.
+Parcela de terreno com a área de 1824 m2, do prédio rústico inscrito na matriz predial sob o artigo 69, sito no lugar de Galvão, freguesia da Vila, a confrontar a norte e nascente com [nome], a sul com a Estrada Nacional n.º 202 e a poente com [nome], pertencente a [nome], viúva, residente na [morada].
 
 A expropriação destina-se à construção do Centro Coordenador de Transportes, e insere-se no processo de recuperação e revitalização da área envolvente do rio do Porto, na vila de Melgaço, pretendendo-se completar a rede de equipamentos básicos neste concelho.
 

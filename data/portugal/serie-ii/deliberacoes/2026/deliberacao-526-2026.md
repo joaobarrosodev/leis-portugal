@@ -105,7 +105,7 @@ Nota curricular
 
 Nome: Pedro Miguel da Silva Abreu;
 
-Data de Nascimento: 28 de dezembro de 1978.
+Data de Nascimento: [data].
 
 2 - Formação académica:
 

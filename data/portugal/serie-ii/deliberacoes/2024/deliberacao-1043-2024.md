@@ -111,7 +111,7 @@ Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo,
 
 ## ANEXO — Nota Curricular
 
-Identificação: Ana Rita Figueiredo Gonçalves, nascida a 12 de agosto de 1977, em Lisboa
+Identificação: Ana Rita Figueiredo Gonçalves, nascida a [data], em Lisboa
 
 Habilitações Literárias:
 

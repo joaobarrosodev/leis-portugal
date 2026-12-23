@@ -104,7 +104,7 @@ Mais foi determinado que a designação das profissionais produzem efeitos à da
 
 Nota curricular
 
-Maria da Paz Moreira Martins de Amorim Luís, nascida a 24 de abril de 1961.
+Maria da Paz Moreira Martins de Amorim Luís, nascida a [data].
 
 1987 - Licenciada em Medicina e Cirurgia, pela Faculdade de Medicina da Universidade do Porto, inscrita na Ordem dos Médicos, com a cédula profissional n.º 31895.
 
@@ -132,7 +132,7 @@ Maria da Paz Moreira Martins de Amorim Luís, nascida a 24 de abril de 1961.
 
 Nota curricular
 
-Edite Maria Carvalho Nunes de Brito, nascida a 29 de agosto de 1986.
+Edite Maria Carvalho Nunes de Brito, nascida a [data].
 
 Habilitações Académicas e Profissionais:
 

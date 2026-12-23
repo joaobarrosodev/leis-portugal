@@ -114,7 +114,7 @@ Identificação:
 
 Nome: Rui Pedro Martins Lourenço.
 
-Data de nascimento: 23 de julho de 1974.
+Data de nascimento: [data].
 
 Formação Académica:
 

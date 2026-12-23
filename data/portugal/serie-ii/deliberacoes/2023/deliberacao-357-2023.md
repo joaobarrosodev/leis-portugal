@@ -155,7 +155,7 @@ Dados pessoais
 
 Nome: Maria do Rosário Bracinha Pereira da Graça Mira de Oliveira
 
-Data de nascimento: 18/07/1961
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

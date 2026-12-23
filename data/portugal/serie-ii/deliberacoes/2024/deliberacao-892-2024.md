@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Margarida Maria Boavista Vieira Marques Teixeira;
 
-Data de nascimento: 18 de outubro de 1964;
+Data de nascimento: [data];
 
 Naturalidade: Leiria;
 

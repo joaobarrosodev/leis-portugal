@@ -108,7 +108,7 @@ Sinopse curricular
 
 Identificação
 
-Ernesto Silva Seguro Fernandes, casado, nascido em 21 de abril de 1957, natural de S. Martinho do Bispo, concelho de Coimbra.
+Ernesto Silva Seguro Fernandes, casado, nascido em [data], natural de S. Martinho do Bispo, concelho de Coimbra.
 
 Formação
 

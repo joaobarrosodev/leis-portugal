@@ -105,7 +105,7 @@ Sinopse curricular
 
 Nome: Ana Carlos Costa de Lopes Faria.
 
-Data de Nascimento/Naturalidade: 15 de maio de 1961, em Lisboa.
+Data de Nascimento/Naturalidade: [data], em Lisboa.
 
 Formação Académica e Profissional:
 

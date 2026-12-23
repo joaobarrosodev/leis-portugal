@@ -101,7 +101,7 @@ Nota curricular
 
 Nome - Luís Cecílio Vidal Gonçalves
 
-Data de nascimento - 12 de Março de 1963
+Data de nascimento - [data]
 
 Naturalidade - Anjos, Lisboa
 

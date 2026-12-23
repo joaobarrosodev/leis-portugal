@@ -121,7 +121,7 @@ Nota curricular
 
 João Paulo Rodrigues de Brito Monteiro.
 
-Data de Nascimento: 18 de janeiro de 1966.
+Data de Nascimento: [data].
 
 Licenciatura em Engenharia Agrícola - Ramo Científico Tecnológico pela Universidade de Évora, em 1994.
 

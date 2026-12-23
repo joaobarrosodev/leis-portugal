@@ -112,7 +112,7 @@ Nota Curricular
 
 Nome: Isabel Maria Lopes Pedro Teixeira Mata
 
-Data de nascimento: 4 de outubro de 1975
+Data de nascimento: [data]
 
 Naturalidade: Lapa, concelho do Cartaxo
 

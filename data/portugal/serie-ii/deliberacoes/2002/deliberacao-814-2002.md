@@ -86,7 +86,7 @@ validation:
 
 # Deliberação n.º 814/2002
 
-Deliberação n.º 814/2002. - Considerando que em 10 de Abril de 2002 a utente Maria José M. C. Loureiro Nunes, residente na Rua do Prof. Manuel Pires Neves, 1, 3.º, direito, em Oeiras, alertou o Instituto Nacional da Farmácia e do Medicamento (INFARMED) para o facto de ter detectado deficiências nas cápsulas do lote P-2, com a validade de Agosto de 2003, do medicamento Gopten, cápsulas 0,5 mg, trandolapril;
+Deliberação n.º 814/2002. - Considerando que em 10 de Abril de 2002 a utente [nome], residente na [morada], alertou o Instituto Nacional da Farmácia e do Medicamento (INFARMED) para o facto de ter detectado deficiências nas cápsulas do lote P-2, com a validade de Agosto de 2003, do medicamento Gopten, cápsulas 0,5 mg, trandolapril;
 
 Considerando que na reclamação enviada a este Instituto pela utente também é remetida a embalagem do medicamento Gopten, cápsulas 0,5 mg, trandolapril, lote P-2, com a validade de Agosto de 2003;
 

@@ -108,7 +108,7 @@ b) A presente nomeação é feita em regime de substituição, nos termos e para
 
 Nota Curricular
 
-Álvaro Eduardo da Costa Amaral, nascido em Moçambique, em 6 de Fevereiro de 1967, Licenciado em Organização e Gestão de Empresas, exerce, desde Fevereiro de 2008, as funções inerentes ao cargo de Director de Serviços Partilhados da Casa Pia de Lisboa, I. P.
+Álvaro Eduardo da Costa Amaral, nascido em Moçambique, em [data], Licenciado em Organização e Gestão de Empresas, exerce, desde Fevereiro de 2008, as funções inerentes ao cargo de Director de Serviços Partilhados da Casa Pia de Lisboa, I. P.
 
 Em Fevereiro de 2001 iniciou o exercício das funções inerentes ao cargo de Director de Serviços de Gestão e Administração da Casa Pia de Lisboa, tendo sido renovada a respectiva comissão de serviços em Junho de 2002 e Junho de 2005, cargo que desempenhou até Janeiro de 2008.
 

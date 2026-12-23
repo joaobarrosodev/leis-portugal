@@ -169,7 +169,7 @@ Notas curriculares
 
 Júlio Manuel Ramos Maia de Oliveira
 
-Natural do Porto, nascido em 29 de janeiro de 1979.
+Natural do Porto, nascido em [data].
 
 Licenciatura em Medicina pelo Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto, entre 1997 e 2003; curso de Evidência e Decisão em Saúde pela Faculdade de Medicina da Universidade do Porto, entre 2007 e 2008; aluno do Programa Doutoral em Ciências Médicas do Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto, em 2017; curso de Alta Direção de Instituições de Saúde (PADIS) da AESE Business School, em 2022.
 
@@ -181,7 +181,7 @@ Orientador de formação de médicos internos de várias especialidades. Investi
 
 Donzília de Sousa Brito
 
-Nasceu em Clermont-Ferrand, França, a 19 de outubro de 1971.
+Nasceu em Clermont-Ferrand, França, a [data].
 
 Licenciada em Medicina pela Faculdade de Medicina da Universidade do Porto (1991-1997), com a classificação final de 13 valores. Realizou o Internato Geral no Hospital de S. João do Porto e no Centro de Saúde de Ermesinde (1998-1999), com a classificação de Apto.
 
@@ -215,7 +215,7 @@ Integra diversas sociedades científicas e estruturas profissionais, incluindo o
 
 Ilídio Renato Garrido Matos Pereira
 
-Nascido a 3 de setembro de 1974, em Lisboa.
+Nascido a [data], em Lisboa.
 
 Professor na Católica Porto Business School;
 
@@ -263,7 +263,7 @@ Exerceu igualmente funções como diretora administrativa e financeira do Hospit
 
 Fernando Gonçalves Monteiro
 
-Natural de Matosinhos, nascido em 28 de junho de 1960.
+Natural de Matosinhos, nascido em [data].
 
 Curso de Enfermagem Geral, concluído em 20 de dezembro de 1982, na Escola de Enfermagem de S. João; termo de equivalência ao bacharelato em Enfermagem, atribuído pelo Ministério da Educação - Departamento do Ensino Superior, em 17 de junho de 1993; Curso de Especialização em Enfermagem Médico-Cirúrgica, concluído em 1 de julho de 1994, na Escola Superior de Enfermagem Cidade do Porto, com a classificação de 16 valores; termo de equivalência ao Diploma de Estudos Superiores Especializados em Enfermagem, atribuído pelo Ministério da Educação - Departamento do Ensino Superior, em 19 de julho de 1994.
 

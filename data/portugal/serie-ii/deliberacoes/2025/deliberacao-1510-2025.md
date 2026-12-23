@@ -112,7 +112,7 @@ Assim, o conselho diretivo da AIMA, IP, na sua sessão, de 28 de outubro de 2025
 
 Nota curricular
 
-Ana Catarina Guimarães Furtado, nascida em 16 de agosto de 1983, licenciada em Direito (2010), e pós-graduada em Direito da Proteção de Dados pelo Centro de Investigação de Direito Privado da Faculdade de Direito da Universidade de Lisboa (2022), detentora de certificação como Encarregada de Proteção de Dados pela GPA Academy (2019), tendo exercido funções como EPD nos Simas de Oeiras e Amadora.
+Ana Catarina Guimarães Furtado, nascida em [data], licenciada em Direito (2010), e pós-graduada em Direito da Proteção de Dados pelo Centro de Investigação de Direito Privado da Faculdade de Direito da Universidade de Lisboa (2022), detentora de certificação como Encarregada de Proteção de Dados pela GPA Academy (2019), tendo exercido funções como EPD nos Simas de Oeiras e Amadora.
 
 Exerce desde 15 de janeiro de 2024 funções como Coordenadora da Unidade de Património, Logística e Expediente na Agência para a Integração, Migrações e Asilo, I. P.
 

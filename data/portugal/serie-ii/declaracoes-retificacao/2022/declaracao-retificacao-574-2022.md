@@ -89,7 +89,7 @@ validation:
 
 Por ter saído com inexatidão o [Aviso (extrato) n.º 11505/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11505-2022-184434918), publicado no Diário da República, 2.ª série, n.º 109, de 6 de junho de 2022, deve o mesmo ser retificado.
 
-Assim, onde se lê «Data de nascimento: 10 de fevereiro de 1965» deve ler-se «Data de nascimento: 23 de julho de 1974».
+Assim, onde se lê «Data de nascimento: [data]» deve ler-se «Data de nascimento: [data]».
 
 6 de junho de 2022. - A Presidente da Câmara Municipal, Dr.ª Cristina Vieira.
 

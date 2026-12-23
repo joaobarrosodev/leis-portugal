@@ -114,7 +114,7 @@ Célia Filipa Elvas Martins Ribeiro - 2 de Maio de 2004.
 
 Cláudia Sofia Pimenta Relvas Pires - 27 de Abril de 2004.
 
-Cláudia Sofia Russo Oliveira Nascimento - 2 de Maio de 2004.
+Cláudia Sofia Russo Oliveira Nascimento - [data].
 
 Corina do Rosário Silva Monteiro - 9 de Maio de 2004.
 

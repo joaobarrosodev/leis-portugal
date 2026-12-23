@@ -111,7 +111,7 @@ Nos termos do n.º 1 do artigo 18.º da [Lei n.º 77/2013](https://diariodarepub
 
 Nome: Rui Manuel Correia de Pinho
 
-Data de nascimento: 11 de maio de 1968
+Data de nascimento: [data]
 
 Percurso e experiência profissional:
 

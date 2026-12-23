@@ -89,7 +89,7 @@ validation:
 
 # Portaria n.º 321/2002 (2.ª série)
 
-Portaria n.º 321/2002 (2.ª série). - 1 - Declaro a classificação da pintura quinhentista, a qual representa Ecce Homo, abaixo descriminada, pertencente a Isabel Pereira Fernandes Reis Santos, residente na Rua do Brasil, 283, em Coimbra, nos termos do disposto nos artigos 15.º a 28.º, 24.º a 29.º e 55.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro:
+Portaria n.º 321/2002 (2.ª série). - 1 - Declaro a classificação da pintura quinhentista, a qual representa Ecce Homo, abaixo descriminada, pertencente a [nome], residente na [morada], nos termos do disposto nos artigos 15.º a 28.º, 24.º a 29.º e 55.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro:
 
 Pintura quinhentista (ca. 1520) sobre madeira de carvalho, possivelmente luso-flamenga, representando Cristo coroado e nimbado, de mãos abertas e olhos semiabertos;
 

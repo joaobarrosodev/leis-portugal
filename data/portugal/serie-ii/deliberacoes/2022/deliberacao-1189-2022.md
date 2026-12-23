@@ -101,7 +101,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota curricular
 
-Mariana da Silva Beirão Carrapatoso, nascida a 31 de maio de 1989, natural do Porto.
+Mariana da Silva Beirão Carrapatoso, nascida a [data], natural do Porto.
 
 Formação académica:
 
@@ -145,7 +145,7 @@ Docente nos Seminários da Unidade Curricular de Saúde Pública do Mestrado Int
 
 Nota curricular
 
-Alice Maria Machado Azevedo, natural de Santo Tirso, nascida a 06/03/1970.
+Alice Maria Machado Azevedo, natural de Santo Tirso, nascida a [data].
 
 Enfermeira Especialista em Enfermagem de Saúde Comunitária, n.º Ordem: 4-E-01182 ACES Grande Porto I - Santo Tirso/Trofa.
 

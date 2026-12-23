@@ -126,7 +126,7 @@ Ouvido o Conselho Cinegético Municipal do Alvito:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a Francisco Barahona Núncio, entidade equiparada a pessoa colectiva com o n.º 804387176 e sede na Rua dos Arcos, 6, Alcáçovas, a zona de caça turística de São Brissos (processo n.º 2807-DGF), englobando os prédios rústicos denominados «Herdades de São Brissos e Sobral», sitos na freguesia de Vila Nova de Baronia, município do Alvito, com a área de 1078,4350 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística de São Brissos (processo n.º 2807-DGF), englobando os prédios rústicos denominados «Herdades de São Brissos e Sobral», sitos na freguesia de Vila Nova de Baronia, município do Alvito, com a área de 1078,4350 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à aprovação do projecto de arquitectura das instalações destinadas a caçadores, à conclusão da obra no prazo de 12 meses a contar da notificação da aprovação do citado projecto e à verificação da conformidade da obra com o projecto aprovado.
 

@@ -126,7 +126,7 @@ I - Dados pessoais:
 
 Nome: Rui Jorge Barreto das Neves Soares.
 
-Data de nascimento: 25 de setembro de 1964.
+Data de nascimento: [data].
 
 II - Habilitações académicas:
 

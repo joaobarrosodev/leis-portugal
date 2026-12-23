@@ -129,7 +129,7 @@ Dados pessoais:
 
 Nome: Joana Helena Gírio Veloso
 
-Data de nascimento: 20 de abril de 1981
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

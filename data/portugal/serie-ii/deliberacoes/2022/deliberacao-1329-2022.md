@@ -109,7 +109,7 @@ Informação pessoal:
 
 Nome: Maria Teresa Pacheco Martins.
 
-Local e data de nascimento: Lagos, 5 de dezembro de 1959.
+Local e data de nascimento: Lagos, [data].
 
 Habilitação académica:
 

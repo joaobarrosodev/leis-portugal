@@ -106,7 +106,7 @@ Nota Curricular
 
 António Manuel dos Santos Palma
 
-Nascido a 6 de fevereiro de 1968.
+Nascido a [data].
 
 É licenciado em Gestão de Empresas pela Universidade do Algarve (1993).
 

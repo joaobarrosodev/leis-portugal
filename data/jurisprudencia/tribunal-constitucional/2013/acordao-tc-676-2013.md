@@ -193,11 +193,11 @@ Deste modo, a reclamação n.º 195361 foi considerada totalmente improcedente.
 
 Relativamente à reclamação n.º 195362, e analisado o boletim de voto, a Assembleia de Apuramento Geral considera o voto nulo, com quatro votos a favor e quatro votos contra, tendo prevalecido o voto de qualidade da Presidente da Assembleia de Apuramento Geral.
 
-Nesta altura foi apresentada uma reclamação pela mandatária do PS, Maria Filomena Marinho Silva Teixeira, portadora do Cartão de Cidadão n.º 10433777 0ZZ6, que se transcreve:
+Nesta altura foi apresentada uma reclamação pela mandatária do PS, Maria Filomena Marinho Silva Teixeira, portadora do Cartão de Cidadão n.º [número], que se transcreve:
 
 “Protesto sobre a decisão da Assembleia de Apuramento Geral no sentido de considerar nulos os dois votos constantes da reclamação 195361, uma vez que de acordo com o n.º 2 do art.º 133 da Lei Eleitoral, os referidos votos mostram inequivocamente a vontade dos eleitores”.
 
-Foi de seguida apresentada uma reclamação pelo mandatário do PPD/PSD, Albertino Teixeira da Mota e Silva, portador do Bilhete de Identidade n.º 906336, que se transcreve:
+Foi de seguida apresentada uma reclamação pelo mandatário do PPD/PSD, Albertino Teixeira da Mota e Silva, portador do Bilhete de Identidade n.º [número], que se transcreve:
 
 “tratando-se de um critério seguido por esta Assembleia de Apuramento Geral e que tem sido e vai ser uniforme para todo o apuramento das várias mesas e estando de acordo com as leis em vigor, não vejo motivo para que haja qualquer reclamação para o apuramento que está a ser feito”.
 

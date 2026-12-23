@@ -140,11 +140,11 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Vila Nova de Baronia, município de Alvito, com uma área de 558,70 ha, e na freguesia e município de Viana do Alentejo, com uma área de 585,3250 ha, perfazendo uma área de 1144,0250 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a António Fernandes Piçarra Cabral, entidade equiparada a pessoa colectiva com o n.º 804634548 e sede em Viana do Alentejo, a zona de caça turística da Herdade dos Boiões e anexas (processo n.º 2041 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede em [morada], a zona de caça turística da Herdade dos Boiões e anexas (processo n.º 2041 da Direcção-Geral das Florestas).
 
-3.º António Fernandes Piçarra Cabral, como entidade gestora da zona de caça turística concedida pela presente portaria, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pela presente portaria, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º António Fernandes Piçarra Cabral fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado condicionado à apresentação na Direcção-Geral do Turismo do projecto do pavilhão de caça, no prazo de 2 meses, contados a partir da data da publicação da presente portaria e respectiva implementação no prazo de 12 meses contados da mesma forma.
+4.º [nome] fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado condicionado à apresentação na Direcção-Geral do Turismo do projecto do pavilhão de caça, no prazo de 2 meses, contados a partir da data da publicação da presente portaria e respectiva implementação no prazo de 12 meses contados da mesma forma.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

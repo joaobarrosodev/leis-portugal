@@ -128,13 +128,13 @@ Nos termos da alínea c) do n.º 1 do artigo 3.º da [Lei n.º 108/91](https://d
 
 Sinopse curricular
 
-Pedro Sanchez da Costa Pereira, nascido em 28 de novembro de 1962, em Luanda, Angola.
+Pedro Sanchez da Costa Pereira, nascido em [data], em Luanda, Angola.
 
 Licenciado em Relações Internacionais no Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa; Pós-graduado em Estudos Europeus no Colégio da Europa (Bruges); Assistente no Colégio da Europa (1986-1988); Assistente no Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa; Admitido no Ministério dos Negócios Estrangeiros em dezembro 1990; Adjunto do Ministro dos Negócios Estrangeiros, em novembro 1992; Secretário de Embaixada, em dezembro 1992; Na Embaixada de Portugal em Paris, em dezembro 1994; na Representação Permanente de Portugal junto da União Europeia, em julho 1998; Primeiro-Secretário de Embaixada, em dezembro 1998; Conselheiro de Embaixada, em abril 2002; Adjunto e depois Assessor para os Assuntos Europeus do Primeiro-Ministro, em agosto 2002; Diretor de Serviços, da Direção de Serviços da Europa, em agosto 2004; Ministro Conselheiro da Embaixada de Portugal em Brasília, em setembro 2005; Subdiretor Geral, na Direção Geral de Política Externa e Coordenador Nacional da Conferência Ibero-americana, em agosto 2009; Ministro Plenipotenciário de 2.ª classe, em outubro de 2010; Representante Permanente Adjunto na Representação Permanente de Portugal junto da União Europeia, em maio 2011; Ministro Plenipotenciário de 1.ª classe, em outubro 2013; Diretor-geral dos Assuntos Europeus, desde 1 outubro 2014.
 
 Sinopse curricular
 
-Rui dos Santos Ivo, nascido a 4 de dezembro de 1961.
+Rui dos Santos Ivo, nascido a [data].
 
 Habilitações académicas: Licenciado em Ciências Farmacêuticas, Universidade de Lisboa (1987). Pós-Graduado em Gestão de Unidades de Saúde, Católica Lisbon School of Business and Economics - Universidade Católica Portuguesa (2000). Formação pós-graduada em Regulação, London School of Economics and Political Science (1999), European Course in Pharmaceutical Medicine, Universidade de Basileia (1999), e Direito da Saúde e Bioética, Universidade de Lisboa (1993).
 

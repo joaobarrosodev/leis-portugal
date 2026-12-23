@@ -112,7 +112,7 @@ Identificação:
 
 Nome - Elsa Maria da Palma Francisco Morais da Silva
 
-Data de Nascimento - 15 de Abri de 1971;
+Data de Nascimento - [data];
 
 Naturalidade - Castro Marim.
 

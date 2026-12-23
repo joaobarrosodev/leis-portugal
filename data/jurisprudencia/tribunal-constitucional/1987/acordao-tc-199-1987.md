@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus
 
 Acordam no Tribunal Constitucional:
 
-Nos presentes autos de recurso de constitucionalidade em que é recorrente o Ministério Público e recorrida A., residente no lugar de Entre Portas, Vila Nova de Sande, Guimarães, julga-se válida, em conformidade com o disposto no artigo 681.º do Código de Processo Civil, analogicamente aplicável, a desistência do recurso constante do documento de fls. 16.
+Nos presentes autos de recurso de constitucionalidade em que é recorrente o Ministério Público e recorrida A., residente no [morada] com o disposto no artigo 681.º do Código de Processo Civil, analogicamente aplicável, a desistência do recurso constante do documento de fls. 16.
 
 Lisboa, 5 de Junho de 1987
 

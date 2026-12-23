@@ -111,7 +111,7 @@ I - Dados pessoais
 
 Nome: Rui Miguel Amorim de Velasco Martins
 
-Data de nascimento: 18.09.1974
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

@@ -114,7 +114,7 @@ As notas curriculares dos vogais nomeados encontram-se em anexo.
 
 ## ANEXO — Nota curricular
 
-Maria Carla Bento de Oliveira Ruivo de Sousa, nascida a 02 de novembro de 1966, na freguesia de Rossio ao Sul do Tejo, concelho de Abrantes.
+Maria Carla Bento de Oliveira Ruivo de Sousa, nascida a [data], na freguesia de Rossio ao Sul do Tejo, concelho de Abrantes.
 
 Licenciada em Enfermagem, com especialidade em Enfermagem na Comunidade.
 
@@ -154,7 +154,7 @@ Ricardo da Silva Vicente
 
 Naturalidade: Tomar
 
-Data de Nascimento: 21-04-1985
+Data de Nascimento: [data]
 
 Habilitações Académicas e Formações:
 

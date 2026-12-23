@@ -133,7 +133,7 @@ A presente deliberação produz efeitos a 01 de janeiro de 2014.
 
 Nome: Lúcia Conceição Ferreira de Sousa
 
-Data de Nascimento: 13 de abril 1964
+Data de Nascimento: [data]
 
 Estado Civil: Casada
 

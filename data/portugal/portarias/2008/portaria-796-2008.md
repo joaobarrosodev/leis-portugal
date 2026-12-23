@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:455110:por
 title: Portaria n.º 796/2008
 short_title: null
-summary: Concessiona, pelo período de seis anos, a José Manuel Mão de Ferro Tavares, a zona de caça turística do Azinhal,
-  Granja e anexas, englobando vários prédios rústicos sitos na freguesia de Gáfete, município do Crato (processo n.º 4986-DGRF)
+summary: Concessiona, pelo período de seis anos, a [nome], a zona de caça turística do Azinhal, Granja e anexas, englobando
+  vários prédios rústicos sitos na freguesia de Gáfete, município do Crato (processo n.º 4986-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Crato:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a José Manuel Mão de Ferro Tavares, com o NIF 179821423 e sede no Painel das Assumadas, caixa n.º 7003, 7300-422 Ribeira de Nisa, a zona de caça turística do Azinhal, Granja e anexas (processo n.º 4986-DGRF), englobando vários prédios rústicos sitos na freguesia de Gáfete, município do Crato, com a área de 167 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a [nome], com o NIF [número] e sede no [morada], a zona de caça turística do Azinhal, Granja e anexas (processo n.º 4986-DGRF), englobando vários prédios rústicos sitos na freguesia de Gáfete, município do Crato, com a área de 167 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

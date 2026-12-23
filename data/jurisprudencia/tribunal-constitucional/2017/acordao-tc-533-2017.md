@@ -341,7 +341,7 @@ b) Nesse âmbito, o “IPC” apresentou no processo de candidatura à Câmara M
 
 Candidatura à Eleição da Câmara Municipal de Cabeceiras de Basto
 
-O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Câmara Municipal de Cabeceiras de Basto sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista Jorge Agostinho Borges Machado, portador do Cartão de Cidadão n.º 05812454 3 ZY4, eleitor n.º A-6188, na freguesia de União de Freguesias de Refojos de Basto, Outeiro e Painzela, do concelho de Cabeceiras de Basto e residente no Lugar da Cachada, 4860-317 Basto
+O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Câmara Municipal de Cabeceiras de Basto sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista Jorge Agostinho Borges Machado, portador do Cartão de Cidadão n.º [número], eleitor n.º A-6188, na freguesia de União de Freguesias de Refojos de Basto, Outeiro e Painzela, do concelho de Cabeceiras de Basto e residente no [morada]
 
 Nome: [consta nome completo]
 
@@ -365,7 +365,7 @@ c) Por seu turno, no processo de candidatura à Assembleia Municipal as declara�
 
 Candidatura à Eleição da Assembleia Municipal de Cabeceiras de Basto
 
-O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia Municipal de Cabeceiras de Basto sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista Paulo Adriano dos Santos Nogueira Pinto, portador do Cartão de Cidadão n.º 05921810 0 ZZ6, eleitor n.º 910, na freguesia de Basto, no concelho de Cabeceiras de Basto e residente na Rua Santa Senhorinha, n.º 118, Casa dos Chãos, 4860-107 Basto
+O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia Municipal de Cabeceiras de Basto sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista Paulo Adriano dos Santos Nogueira Pinto, portador do Cartão de Cidadão n.º [número], eleitor n.º 910, na freguesia de Basto, no concelho de Cabeceiras de Basto e residente na [morada]
 
 Nome: [consta nome completo]
 

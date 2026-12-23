@@ -133,7 +133,7 @@ Foi eleito deputado municipal à Assembleia Municipal de Mira nas últimas quatr
 
 Foi condecorado, pelo Governo da República de Cabo Verde, com a Medalha de Mérito, em 1.º grau (4/2016).
 
-Francisco José Pedrosa Parente dos Santos, nasceu a 14 de março de 1962, em Arganil.
+Francisco José Pedrosa Parente dos Santos, nasceu a [data], em Arganil.
 
 Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Coimbra (FMUC) em 1986, com 17 valores. Pós-graduação em Biomedicina pela FMUC (2003-2005), com 17 valores.
 
@@ -149,7 +149,7 @@ Formação em gestão de serviços hospitalares, liderança em saúde, gestão d
 
 63 artigos publicados e 217 trabalhos apresentados em reuniões científicas. Participação em investigação básica e clínica. Orientador de formação de internos. Codificador clínico no HJLC e HUC. Cooperante em missão oficial em São Tomé e Príncipe (1996). Membro da Comissão Regional do Internato Médico (2006-2007), Conselho Diretivo do Colégio da Especialidade de Medicina Interna da OM (2003-2009), Conselho Nacional Consultivo para o SNS da OM (2014-2016), Comissão Instaladora da Competência em Codificação Clínica da OM (2012-2017). Júri nacional da especialidade de medicina interna da OM (2002-2009).
 
-Pedro Nuno Figueiredo dos Santos Beja Afonso, nasceu a 27/09/1973, no concelho de Coimbra.
+Pedro Nuno Figueiredo dos Santos Beja Afonso, nasceu a [data], no concelho de Coimbra.
 
 Licenciado em Organização e Gestão de Empresas, pela Faculdade de Economia da Universidade de Coimbra (FEUC), em 1997, com a classificação final de Bom (15 valores).
 
@@ -189,7 +189,7 @@ Investigador do Centro de Investigação em Saúde da Universidade de Coimbra (d
 
 Preletor em diversas pós-graduações e mestrados (ENSP e FEUC). Orador convidado em congressos e jornadas. Colaborador em projetos de investigação e de consultadoria.
 
-Manuela Fernanda da Mota Pinto, nasceu a 3 de fevereiro de 1964.
+Manuela Fernanda da Mota Pinto, nasceu a [data].
 
 Habilitações académicas e profissionais:
 
@@ -227,7 +227,7 @@ Apresentou trabalhos de economia e gestão de serviços de saúde em congressos 
 
 Áurea da Cruz Flamino Andrade
 
-Data de nascimento: 31-05-1964
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa; Estado Civil: Casada.
 

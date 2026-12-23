@@ -125,9 +125,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade de Vale de Galinhas» e outros, sitos na freguesia de Salvador, município de Serpa, com uma área de 656,4875 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 20 anos, Miguel Nuno Coelho Sequeira Brito Sampaio, entidade equiparada a pessoa colectiva com o n.º 808141112 e sede na Rua de Cavalos, 6, Serpa, a zona de caça turística da Herdade de Vale de Galinhas e outras (processo n.º 1499 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 20 anos, [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade de Vale de Galinhas e outras (processo n.º 1499 do Instituto Florestal).
 
-3.º Miguel Nuno Coelho Sequeira Brito Sampaio, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

@@ -125,7 +125,7 @@ I - Dados pessoais
 
 Nome: Emídio José Arrobe Cândido
 
-Data de nascimento: 03.03.1961
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

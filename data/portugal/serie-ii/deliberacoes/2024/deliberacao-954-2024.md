@@ -129,7 +129,7 @@ Nota Curricular
 
 Nome: Anselmo Manuel Esteves Cunha;
 
-Data de nascimento: 27/10/1961;
+Data de nascimento: [data];
 
 Naturalidade: Aldeia do Bispo (Penamacor).
 

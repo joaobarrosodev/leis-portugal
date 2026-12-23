@@ -121,7 +121,7 @@ I - Dados pessoais:
 
 Nome - Anabela Damásio Caetano Pedroso;
 
-Data de nascimento - 26 de Dezembro de 1954.
+Data de nascimento - [data].
 
 II - Habilitações académicas - licenciatura em História pela Universidade Nova de Lisboa.
 

@@ -124,7 +124,7 @@ Presidência do Conselho de Ministros, 4 de julho de 2019. - O Primeiro-Ministro
 
 Nome: Miguel José Pinto Tavares Moura e Silva;
 
-Data de nascimento: 11 de janeiro de 1968;
+Data de nascimento: [data];
 
 Nacionalidade: portuguesa.
 

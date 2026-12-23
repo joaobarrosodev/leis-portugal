@@ -113,7 +113,7 @@ Nota curricular
 
 Tânia Sofia Teixeira Fernandes.
 
-Nascida a 26 de abril de 1984, em Lamego. Licenciada em Estudos Europeus pela Faculdade de Letras em colaboração com a Faculdade de Direito da Universidade de Lisboa, desde 2006.
+Nascida a [data], em Lamego. Licenciada em Estudos Europeus pela Faculdade de Letras em colaboração com a Faculdade de Direito da Universidade de Lisboa, desde 2006.
 
 De 2013 a 2021, através de um procedimento concursal do Ministério dos Negócios Estrangeiros, exerceu funções no Consulado de Portugal em Toulouse, França, onde, para além de desempenhar funções no âmbito de registos de notariado e identificação civil e da tradução de documentos oficiais, foi responsável pelo serviço jurídico na Chancelaria.
 

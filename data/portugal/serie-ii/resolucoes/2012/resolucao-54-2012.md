@@ -128,7 +128,7 @@ Nos termos do n.º 4 do artigo 9.º do [Decreto-Lei n.º 136/2012](https://diari
 
 1. Nome: Alda Maria das Neves Carneiro de Caetano Carvalho
 
-Data de nascimento: 3 de Julho de 1948
+Data de nascimento: [data]
 
 2. Formação académica: Licenciatura em Economia, em 1972, pelo Instituto Superior de Ciências Económicas e Financeiras (ISCEF)
 
@@ -150,7 +150,7 @@ Nota curricular de Carlos Manuel Matias Coimbra
 
 Nome: Carlos Manuel Matias Coimbra
 
-Data de Nascimento: 7/5/1960
+Data de Nascimento: [data]
 
 Formação Académica: Licenciatura em Economia pelo ISEG em 1983. Provas de Aptidão Pedagógica e de Capacidade Científica no ISCTE prestadas em 1993.
 
@@ -184,7 +184,7 @@ Nota curricular de Helena Cordeiro
 
 Nome: Maria Helena Sousa Cordeiro
 
-Data de Nascimento: 30 de abril de 1950
+Data de Nascimento: [data]
 
 2-Formação Académica:
 

@@ -100,13 +100,13 @@ Curriculum vitae
 
 Nome: Rodrigo Fernandes Homem de Lucena.
 
-Data de nascimento: 13 de Dezembro de 1952.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 
 Estado civil: casado.
 
-Residência: Rua de João Afonso de Aveiro, 22, 1400-213 Lisboa.
+Residência: [morada].
 
 Habilitações: licenciado em Direito pela Faculdade de Direito de Lisboa em 1975.
 

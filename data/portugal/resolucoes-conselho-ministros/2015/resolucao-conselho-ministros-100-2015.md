@@ -259,7 +259,7 @@ Dados Biográficos
 
 Nome: Esmeralda da Silva Santos Dourado
 
-Data de nascimento: 25 de janeiro de 1953
+Data de nascimento: [data]
 
 Habilitações
 
@@ -303,7 +303,7 @@ Dados Biográficos
 
 Nome: Pedro Gramaxo de Carvalho Siza Vieira
 
-Data de nascimento: 14 de julho de 1964
+Data de nascimento: [data]
 
 Habilitações
 
@@ -337,7 +337,7 @@ Nota curricular
 
 Nome: João Nuno Mendes
 
-Data de nascimento: 12 de janeiro de 1973
+Data de nascimento: [data]
 
 Habilitações
 

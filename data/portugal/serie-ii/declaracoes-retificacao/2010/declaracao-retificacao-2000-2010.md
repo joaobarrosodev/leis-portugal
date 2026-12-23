@@ -91,13 +91,13 @@ Por ter saído com inexactidão a deliberação (extracto) n.º 1644/2010, publi
 
 Nota Curricular
 
-Sandra Maria Dias Cardoso, nascida a 2 de Abril de 1975.»
+Sandra Maria Dias Cardoso, nascida a [data].»
 
 Deve ler-se «foi nomeada, em regime de comissão de serviço, pelo período de três anos, a licenciada Sandra Maria Sias Cardoso, no cargo de directora de Centro de Formação Profissional do Centro de Formação Profissional de Ponte de Sor da Delegação Regional do Alentejo, cargo de direcção intermédia de 1.º grau.
 
 Nota Curricular
 
-Sandra Maria Sias Cardoso, nascida a 2 de Abril de 1975.».
+Sandra Maria Sias Cardoso, nascida a [data].».
 
 23 de Setembro de 2010. - A Directora, Paula Susana Aparício Gonçalves Matos Ferreira.
 

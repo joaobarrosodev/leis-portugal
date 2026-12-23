@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:385832:por
 title: Portaria n.º 626-A/96
 short_title: null
-summary: Sujeita ao regime cinegético especial vários prédios rústicos sitos nas freguesias de Azinheira de Barros e São Mamede,
-  município de Grândola, e na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo. Revoga a Portaria n.º
-  774/95, de 11 de Julho
+summary: Sujeita ao regime cinegético especial vários prédios rústicos sitos nas freguesias de [nome], município de Grândola,
+  e na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo. Revoga a Portaria n.º 774/95, de 11 de Julho
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -144,7 +143,7 @@ validation:
 
 de 4 de Novembro
 
-Pela [Portaria n.º 774/95](https://diariodarepublica.pt/dr/detalhe/portaria/774-1995-466010), de 11 de Julho, foi concedida a Maria Elisa Sacadura Mexia A. Cunha Rego uma zona de caça turística, com uma área de 465 ha, situada no município de Grândola.
+Pela [Portaria n.º 774/95](https://diariodarepublica.pt/dr/detalhe/portaria/774-1995-466010), de 11 de Julho, foi concedida a [nome] uma zona de caça turística, com uma área de 465 ha, situada no município de Grândola.
 
 A concessionária requereu agora a anexação de algumas propriedades no município de Ferreira do Alentejo, com uma área de 406 ha.
 
@@ -154,13 +153,13 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade do Outeiro da Mina», sito nas freguesias de Azinheira de Barros e São Mamede, município de Grândola, com uma área de 465 ha, e «Herdade da Abrafama», sito na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo, com uma área de 406 ha, perfazendo uma área de 871 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade do Outeiro da Mina», sito nas freguesias de [nome], município de Grândola, com uma área de 465 ha, e «Herdade da Abrafama», sito na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo, com uma área de 406 ha, perfazendo uma área de 871 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 11 de Julho de 2007, a Maria Elisa Sacadura Mexia A. Cunha Rego, entidade equiparada a pessoa colectiva com o n.º 145302970 e sede na Quinta dos Bonecos, Estrada dos Machados, Setúbal, a zona de caça turística do Outeiro da Mina (processo n.º 1801 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, até 11 de Julho de 2007, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística do Outeiro da Mina (processo n.º 1801 da Direcção-Geral das Florestas).
 
-3.º Maria Elisa Sacadura Mexia A. Cunha Rego, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º Maria Elisa Sacadura Mexia A. Cunha Rego fica ainda obrigada a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado.
+4.º [nome] fica ainda obrigada a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

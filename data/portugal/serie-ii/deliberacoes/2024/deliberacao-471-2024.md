@@ -117,7 +117,7 @@ Nota curricular
 
 Cristina Maria Ferreira de Carvalho Mogadouro Teixeira
 
-Nascida a 21 de janeiro de 1968. Natural de Luanda - Angola
+Nascida a [data]. Natural de Luanda - Angola
 
 2 - Habilitações Académicas:
 

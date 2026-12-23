@@ -113,7 +113,7 @@ I - Dados pessoais
 
 Vítor Lázaro Gomes Palhôco
 
-Data de nascimento: 06.04.1980
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

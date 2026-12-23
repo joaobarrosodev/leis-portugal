@@ -124,7 +124,7 @@ Nome: Diogo Rolim Almada Neves Martins;
 
 Naturalidade: Lisboa, freguesia de São Cristóvão e São Lourenço;
 
-Data de nascimento: 14 de setembro de 1977.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

@@ -117,7 +117,7 @@ I - Dados pessoais:
 
 Nome: João Miguel Pinheiro de Almeida Costa.
 
-Data de nascimento: 15 de outubro de 1982.
+Data de nascimento: [data].
 
 II - Habilitações académicas:
 

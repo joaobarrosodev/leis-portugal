@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º / 3€0U 12017
 I - Pedido
-Luís Miguel Afonso Pires Lavado, titular do NIF 200965530, notificou à Comissão Nacional de
+Luís Miguel Afonso Pires Lavado, titular do NIF [número], notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processo clínicos.
 Os dados pessoais objeto de registo são os seguintes: NIF, nome, morada, telefone fixo, telemóvel, email, profissão, seguro de saúde, número da apólice do seguro de saúde, data de cada consulta, sintomas do paciente por cada consulta, diagnóstico por cada consulta, tratamento realizado por consulta.
 Os dados são recolhidos de forma direta, presencialmente.

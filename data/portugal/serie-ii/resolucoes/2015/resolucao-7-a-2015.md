@@ -182,7 +182,7 @@ Dados Pessoais
 
 Nome: José Albino Soares Guedes de Monterroso Teixeira.
 
-Data de Nascimento: 13.01.1947.
+Data de Nascimento: [data].
 
 Graus Académicos: Licenciatura em Direito (1977), Faculdade de Direito, Universidade de Lisboa, Mestrado em História da Arte (1977), Faculdade de Ciências Sociais e Humanas, Universidade Nova de Lisboa e Doutor em História (2013), Universidade Autónoma de Lisboa Luís de Camões, Caldas da Rainha.
 
@@ -228,7 +228,7 @@ Dados Pessoais
 
 Nome: Sandra Maria Albuquerque e Castro Simões.
 
-Data de Nascimento: 30.01.1971.
+Data de Nascimento: [data].
 
 Graus Académicos: Licenciatura em Economia (1994), Faculdade de Economia da Universidade de Coimbra.
 

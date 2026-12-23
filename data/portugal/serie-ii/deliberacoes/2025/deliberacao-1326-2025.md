@@ -121,7 +121,7 @@ Deliberada pela Comissão Diretiva, em reunião datada de 12 de julho de 2025.
 
 Nome: Mónica Alexandra Antunes Martins;
 
-Data de Nascimento: 14 de setembro de 1984.
+Data de Nascimento: [data].
 
 2 - Habilitações académicas:
 

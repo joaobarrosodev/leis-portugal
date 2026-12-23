@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome: Maximino Escobar Moreno.
 
-Data de nascimento: 06/07/1962.
+Data de nascimento: [data].
 
 II - Habilitações Literárias
 

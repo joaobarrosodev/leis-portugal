@@ -101,7 +101,7 @@ Tendo-se tornado urgente a mudança da sede dos Serviços Cartográficos do Exé
 
 Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 109.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
 
-Artigo 1.º É autorizado o conselho administrativo da 3.ª Direcção Geral do Ministério da Guerra a celebrar com Eduardo Ribeiro Lopes, proprietário e residente na Rua da Betesga, 41, 1.º, em Lisboa, como representante dos herdeiros de Matilde da Conceição Lopes, contrato de arrendamento por um ano, prorrogável por sucessivos períodos de igual duração, do prédio na Estrada de Bemfica, 283, da referida cidade, onde estão instalados os Serviços Cartográficos do Exército, pela quantia de 6.000$ mensais, a pagar desde Julho de 1944.
+Artigo 1.º É autorizado o conselho administrativo da 3.ª Direcção Geral do Ministério da Guerra a celebrar com Eduardo Ribeiro Lopes, proprietário e residente na [morada], como representante dos herdeiros de Matilde da Conceição Lopes, contrato de arrendamento por um ano, prorrogável por sucessivos períodos de igual duração, do prédio na Estrada de Bemfica, 283, da referida cidade, onde estão instalados os Serviços Cartográficos do Exército, pela quantia de 6.000$ mensais, a pagar desde Julho de 1944.
 
 Art. 2.º As rendas dos meses de Julho de 1944 a Janeiro de 1945, na soma de 42.000$. serão pagas em conta da verba do n.º 1) «Rendas de casa» do artigo 96.º, capítulo 5.º, do orçamento do Ministério da Guerra para o ano económico de 1944, saindo da correspondente verba inscrita no orçamento do mesmo Ministério para 1945 as importâncias das rendas de Fevereiro e das que forem vencidas nos meses seguintes relativas a êste ano económico.
 

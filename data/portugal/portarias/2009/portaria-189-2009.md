@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:602056:por
 title: Portaria n.º 189/2009
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Carlos Manuel Palma Limpo de Lacerda a zona de caça turística da Herdade
-  dos Coelheiros e outras, englobando vários prédios rústicos sitos na freguesia de Vila Verde de Ficalho, município de Serpa
-  (processo n.º 5171-AFN)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade dos Coelheiros e outras, englobando
+  vários prédios rústicos sitos na freguesia de Vila Verde de Ficalho, município de Serpa (processo n.º 5171-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Serpa:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Carlos Manuel Palma Limpo de Lacerda, com o número de identificação fiscal 149240309 e sede na Rua da Latoa, 24, 7860-136 Moura, a zona de caça turística da Herdade dos Coelheiros e outras (processo n.º 5171-AFN), englobando vários prédios rústicos sitos na freguesia de Vila Verde de Ficalho, município de Serpa, com a área de 534 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade dos Coelheiros e outras (processo n.º 5171-AFN), englobando vários prédios rústicos sitos na freguesia de Vila Verde de Ficalho, município de Serpa, com a área de 534 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

@@ -161,7 +161,7 @@ Dados Pessoais
 
 Nome: Miguel Alcobia de Moraes Sarmento Honrado.
 
-Data de Nascimento: 27.06.1965.
+Data de Nascimento: [data].
 
 Graus Académicos: Licenciatura em História (1987), Universidade Nova de Lisboa, Faculdade de Ciências Sociais e Humanas, e Pós Graduação em Curadoria e Organização de Exposições, Fundação Calouste Gulbenkian/Escola de Belas Artes.
 
@@ -233,7 +233,7 @@ Dados Pessoais
 
 Nome: Cláudia Sofia de Oliveira Belchior.
 
-Data de Nascimento: 02.02.1967.
+Data de Nascimento: [data].
 
 Graus Académicos: Licenciatura em História (1989), Universidade Nova de Lisboa, Faculdade de Ciências Sociais e Humanas, Mestrado em History/Field Techniques and Analytical Archaeology (1992), University College London (MA) e Pós Graduação em Gestão Cultural nas Cidades (2001), INDEG/Business School, ISCTE.
 
@@ -261,7 +261,7 @@ Dados Pessoais
 
 Nome: Sofia Pacheco de Campos Carvalho
 
-Data de Nascimento: 09.09.1975
+Data de Nascimento: [data]
 
 Graus Académicos: Bacharelato em Dança - Ramo de Espetáculo (1996), Escola Superior de Dança, Lisboa, Licenciatura em Gestão das Artes na Cultura e na Educação (2001), Escola Superior de Educação Jean Piaget, Almada, Mestrado em Práticas Culturais em Municípios (2010), Universidade Nova de Lisboa, Faculdade de Ciências Sociais e Humanas.
 

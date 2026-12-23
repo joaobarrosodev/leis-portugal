@@ -112,7 +112,7 @@ Nota Curricular de Luís Jorge das Neves Duarte
 
 Nome: Luís Jorge das Neves Duarte;
 
-Data de nascimento: 9 de abril de 1963.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 
@@ -138,7 +138,7 @@ Nota Curricular de Maria Dulce Cabral Grade dos Santos
 
 Nome: Maria Dulce Cabral Grade dos Santos;
 
-Data de nascimento: 27 de junho de 1980.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

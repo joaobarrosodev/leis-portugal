@@ -95,7 +95,7 @@ Ao abrigo do disposto no n.º 2 do artigo 14.º do [Decreto-Lei n.º 143/2012](h
 
 Nota curricular
 
-João Fernando Lopes de Sousa, nascido a 16/12/1972, em Massarelos - Porto
+João Fernando Lopes de Sousa, nascido a [data], em Massarelos - Porto
 
 Licenciatura em Ensino na variante de Português/Inglês do Curso de Professores do Ensino Básico - 2.º ciclo - Escola Superior de Educação de Fafe, em 1995;
 

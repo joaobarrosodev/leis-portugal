@@ -90,7 +90,7 @@ Nota curricular
 
 Elsa Maria Fernandes dos Santos.
 
-Data de nascimento - 3 de Abril de 1968.
+Data de nascimento - [data].
 
 Habilitações académicas - licenciatura em Sociologia pela Universidade Autónoma de Lisboa.
 

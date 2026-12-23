@@ -130,7 +130,7 @@ Nota de curricular de Maria Judite Pereira Baptista
 
 Nome: Maria Judite Pereira Baptista.
 
-Data de nascimento: 9 de maio de 1974.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -160,7 +160,7 @@ Nota de curricular de Tiago Gabriel Várzea
 
 Nome: Tiago Gabriel Várzea.
 
-Data de nascimento: 05-02-2000.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -180,7 +180,7 @@ Nota de curricular de Márcia Isabel Marques Canhoto
 
 Nome: Márcia Isabel Marques Canhoto.
 
-Data de nascimento: 18 de maio de 1978.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

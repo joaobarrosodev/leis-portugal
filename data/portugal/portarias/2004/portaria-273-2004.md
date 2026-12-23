@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:539581:por
 title: Portaria n.º 273/2004
 short_title: null
-summary: Concessiona, pelo período de seis anos, a Eduardo Nuno Pereira Marques a zona de caça turística da Herdade de Vale
-  de Lobo e Salineiras (processo n.º 3390-DGF), englobando vários prédios rústicos sitos nas freguesias de Segura e Zibreira,
-  município de Idanha-a-Nova
+summary: Concessiona, pelo período de seis anos, a [nome] a zona de caça turística da Herdade de Vale de Lobo e Salineiras
+  (processo n.º 3390-DGF), englobando vários prédios rústicos sitos nas freguesias de Segura e Zibreira, município de Idanha-a-Nova
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -121,7 +120,7 @@ Ouvido o Conselho Cinegético Municipal de Idanha-a-Nova:
 
 Manda o Governo, pelos Ministros da Economia, da Agricultura, Desenvolvimento Rural e Pescas e das Cidades, Ordenamento do Território e Ambiente, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a Eduardo Nuno Pereira Marques, com o número de identificação fiscal 143189905 e sede na Rua da Escola Secundária, sem número, 1.º, 3850 Albergaria-a-Velha, a zona de caça turística da Herdade de Vale do Lobo e Salineiras (processo n.º 3390-DGF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz integrante, sitos nas freguesias de Segura e Zibreira, município de Idanha-a-Nova, com a área de 1093,32 ha.
+1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade de Vale do Lobo e Salineiras (processo n.º 3390-DGF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz integrante, sitos nas freguesias de Segura e Zibreira, município de Idanha-a-Nova, com a área de 1093,32 ha.
 
 2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra no prazo de 12 meses a contar da data de notificação da aprovação do projecto, à verificação da conformidade da obra com projecto aprovado e à legalização dos quatro quartos previstos para o pavilhão de caça.
 

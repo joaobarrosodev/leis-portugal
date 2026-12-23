@@ -100,7 +100,7 @@ Nota curricular
 
 I - Dados pessoais:
 
-Nome: Maria Fernanda Alves Pimenta Data de nascimento: 20 de janeiro de 1965
+Nome: Maria Fernanda Alves Pimenta Data de nascimento: [data]
 
 II - Habilitações Académicas e Formação Complementar mais relevante: Mestrado em Gestão do Potencial Humano - Instituto Superior de Gestão Licenciatura em Gestão - Universidade Internacional
 

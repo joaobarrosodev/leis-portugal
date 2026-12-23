@@ -151,13 +151,13 @@ Dados pessoais:
 
 Nome - Maria Manuela Félix Florêncio Bessone Mauritti;
 
-Data de nascimento - 8 de Setembro de 1971;
+Data de nascimento - [data];
 
 Naturalidade - Lisboa;
 
 Estado civil - casada;
 
-Bilhete de identidade n.º 9554804.
+Bilhete de identidade n.º [número].
 
 Formação académica - licenciatura em Direito, pela Universidade Autónoma de Lisboa - Luís de Camões, 1989-1994.
 
@@ -179,7 +179,7 @@ Curriculum vitae
 
 (síntese de nota biográfica)
 
-António João Elias Lomba, nascido em 14 de Fevereiro de 1961, é licenciado em Direito pela Universidade de Lisboa.
+António João Elias Lomba, nascido em [data], é licenciado em Direito pela Universidade de Lisboa.
 
 Ingressou no ex-Departamento para os Assuntos do Fundo Social Europeu em 1989, onde desempenhou funções na área jurídico-contenciosa, decorrentes da concessão de financiamentos no âmbito do Fundo Social Europeu, até 1997.
 

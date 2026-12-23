@@ -130,7 +130,7 @@ validation:
 
 de 12 de Julho
 
-Pela [Portaria n.º 640-H2/94](https://diariodarepublica.pt/dr/detalhe/portaria/640-h2-1994-276240), de 15 de Julho, foi concedida a Afonso Manuel Garrido Palhete uma zona de caça turística, com uma área de 562,5535 ha, situada no município da Vidigueira.
+Pela [Portaria n.º 640-H2/94](https://diariodarepublica.pt/dr/detalhe/portaria/640-h2-1994-276240), de 15 de Julho, foi concedida a [nome] uma zona de caça turística, com uma área de 562,5535 ha, situada no município da Vidigueira.
 
 O concessionário requereu agora a anexação de outras propriedades, com uma área de 49,0820 ha.
 
@@ -142,9 +142,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos na freguesia de Vila de Frades, município da Vidigueira, com uma área de 611,6355 ha.
 
-2.º Pelo presente diploma é concessionada, até 15 de Julho de 2006, a Afonso Manuel Garrido Palhete, entidade equiparada a pessoa colectiva com o n.º 804496870 e sede na Rua dos Escudeiros, 27, Vidigueira, a zona de caça turística de Sesmarias (processo n.º 1666 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 15 de Julho de 2006, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística de Sesmarias (processo n.º 1666 do Instituto Florestal).
 
-3.º Afonso Manuel Garrido Palhete, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamene licenciados pela entidade gestora.
 

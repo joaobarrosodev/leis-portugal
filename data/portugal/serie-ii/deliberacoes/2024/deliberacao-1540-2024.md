@@ -123,7 +123,7 @@ Dados pessoais:
 
 Nome: Ricardo Pinto
 
-Data de Nascimento: 18 de agosto de 1974
+Data de Nascimento: [data]
 
 Formação Académica:
 

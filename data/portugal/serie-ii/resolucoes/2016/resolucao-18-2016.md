@@ -131,7 +131,7 @@ Nome: José Eduardo Vera Cruz Jardim
 
 Naturalidade: Ponte de Sor
 
-Data de nascimento: 02/01/1939
+Data de nascimento: [data]
 
 Profissão: Jurisconsulto
 

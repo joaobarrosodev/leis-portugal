@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:633162:por
 title: Portaria n.º 905/2003
 short_title: null
-summary: Concessiona, pelo período de 10 anos, a José Manuel Alberto Pereira, a zona de caça turística J. P. Caça, englobando
-  os prédios rústicos denominados «Arreganhado», sito na freguesia e município de Ourique, e «Ribeira de Mira», sito na freguesia
-  de Gomes Aires, município de Almodôvar
+summary: Concessiona, pelo período de 10 anos, a [nome], a zona de caça turística J. P. Caça, englobando os prédios rústicos
+  denominados «Arreganhado», sito na freguesia e município de Ourique, e «Ribeira de Mira», sito na freguesia de Gomes Aires,
+  município de Almodôvar
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -122,7 +122,7 @@ Ouvidos os Conselhos Cinegéticos Municipais de Ourique e Almodôvar:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 10 anos, a José Manuel Alberto Pereira, número de identificação fiscal 124469531, com sede no Monte do Arreganhado, Apartado 62, 7670 Ourique, a zona de caça turística J. P. Caça (processo n.º 3383-DGF), englobando os prédios rústicos denominados «Arreganhado», sito na freguesia e município de Ourique, com uma área de 216,65 ha, e «Ribeira de Mira», sito na freguesia de Gomes Aires, município de Almodôvar, com uma área de 133,60 ha, perfazendo uma área total de 350,25 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 10 anos, a [nome], número de identificação fiscal [número], com sede no [morada], a zona de caça turística J. P. Caça (processo n.º 3383-DGF), englobando os prédios rústicos denominados «Arreganhado», sito na freguesia e município de Ourique, com uma área de 216,65 ha, e «Ribeira de Mira», sito na freguesia de Gomes Aires, município de Almodôvar, com uma área de 133,60 ha, perfazendo uma área total de 350,25 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra no prazo de 12 meses a contar da data de notificação da aprovação do projecto e à verificação da conformidade da obra com o projecto aprovado.
 

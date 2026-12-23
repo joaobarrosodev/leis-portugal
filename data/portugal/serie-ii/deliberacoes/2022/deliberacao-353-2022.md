@@ -107,7 +107,7 @@ I - Dados pessoais
 
 Paula Alexandra Ling Gouveia Quadros
 
-Data de nascimento: 18 de maio de 1972
+Data de nascimento: [data]
 
 II - Formação Académica:
 

@@ -85,7 +85,7 @@ Relator: Conselheiro Ribeiro Mendes.
 
 Acordam na 1.ª Secção do Tribunal Constitucional:
 
-1 — A., casado, residente na Rua …, em Famalicão, foi detido em 18 de Março de 1991 pela Polícia de Segurança Pública, na sequência de um mandado de apresentação na esquadra, por haver «fortes suspeitas» de ter violado uma menor de onze anos, […], tendo o crime de que esta última foi vítima ocorrido em 9 de Março do mesmo ano numa bouça nas imediações do Parque Residencial da Fábrica de Relógios «…», no lugar de …, do mesmo concelho.
+1 — A., casado, residente na [morada], foi detido em 18 de Março de 1991 pela Polícia de Segurança Pública, na sequência de um mandado de apresentação na esquadra, por haver «fortes suspeitas» de ter violado uma menor de onze anos, […], tendo o crime de que esta última foi vítima ocorrido em 9 de Março do mesmo ano numa bouça nas imediações do Parque Residencial da Fábrica de Relógios «…», no lugar de …, do mesmo concelho.
 
 No ofício da PSP, dirigido ao Delegado do Procurador da República da comarca, de apresentação do detido, dava-se nota que eram enviadas «as calças e casaco constantes [do] auto da detenção» (fls. 6).
 
@@ -175,7 +175,7 @@ A contrario, ou seja, não consentindo os visados, porque tomaram posição e n�
 
 11 — No caso presente, o visado com tal diligência é única e exclusivamente o arguido, pois que,
 
-12 — O arguido tem domicílio no lugar ou espaço habitacional da sua residência habitacional (artigo 82.º do Código Civil) e,
+12 — O arguido tem domicílio no [morada]) e,
 
 13 — O titular do direito à inviolabilidade do domicílio é qualquer pessoa que desfruta de uma residência, independentemente das relações jurídicas subjacentes e reconhecidas por lei (ex.: propriedade, arrendamento, posse) e da respectiva nacionalidade (português, estrangeiro, apátrida) e abrange todos os membros da família (Constituição da República Portuguesa anotada, Profs. Drs. Vital Moreira e Gomes Canotilho, p. 224, vol. i, 2.ª ed.).
 
@@ -533,7 +533,7 @@ A contrário, ou seja, não consentindo os visados, porque tomaram posição e n
 
 11 — No caso, presente, o visado com tal diligência é única e exclusivamente o arguido, pois que,
 
-12 — O arguido tem domicílio no lugar ou espaço habitacional da sua residência habitacional (artigo 82.º do Código Civil) e,
+12 — O arguido tem domicílio no [morada]) e,
 
 13 — O titular do direito à inviolabilidade do domicílio é qualquer pessoa que desfrute de uma residência, independentemente das relações jurídicas subjacentes e reconhecidas por lei (ex.: propriedade, arrendamento, posse) e da respectiva nacionalidade (português, estrangeiro, apátrida) e abrange todos os membros da família. Constituição da República Portuguesa Anotada, Profs. Drs. Vital Moreira e Gomes Canotilho, p. 224, 1.º vol., 2.ª ed.
 

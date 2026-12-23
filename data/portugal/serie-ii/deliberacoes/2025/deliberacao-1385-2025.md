@@ -115,7 +115,7 @@ I - Dados Pessoais:
 
 Nome: Sandra Clara Calheiros Mendes Marques
 
-Data de nascimento: 01/01/1971
+Data de nascimento: [data]
 
 II - Habilitações Académicas:
 

@@ -134,7 +134,7 @@ Nome: Delfina Sózinho Caraça
 
 Estado Civil: Solteira
 
-Data Nascimento: 25 de Julho de 1961
+Data Nascimento: [data]
 
 Natural de Évora
 

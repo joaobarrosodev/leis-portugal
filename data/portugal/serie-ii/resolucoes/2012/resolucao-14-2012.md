@@ -122,13 +122,13 @@ Nos termos da alínea c) do n.º 1 do artigo 3.º da [Lei n.º 108/91](https://d
 
 Sinopses curriculares
 
-Francisco António Duarte Lopes, nascido a 13 de agosto de 1963.
+Francisco António Duarte Lopes, nascido a [data].
 
 Licenciado em Direito, Faculdade de Direito, Universidade de Lisboa (1986); Curso de Estudos Europeus, Faculdade de Direito, Universidade de Coimbra (1989).
 
 Experiência profissional: Aprovado no concurso de admissão à carreira diplomática aberto em 31 de dezembro de 1987; Adido de embaixada, a 16 de fevereiro de 1989, na Direção-Geral dos Assuntos Consulares do MNE; Secretário de embaixada em 1991; Presidiu ao subgrupo Vistos durante a primeira presidência portuguesa do Conselho das CE em 1992; Na Embaixada em Islamabad, em fevereiro de 1993; Na Embaixada em Copenhaga, em outubro de 1995. Encarregado de Negócios a. i., no mesmo posto, de agosto de 1999 a setembro de 2000; No MNE, como Chefe de Divisão dos Recursos Humanos, em outubro de 2000; Conselheiro de Embaixada, em abril de 2002, após aprovação em concurso; No Gabinete do Secretário de Estado dos Assuntos Europeus em julho de 2002, integrando a equipa do representante do Governo na Convenção Europeia; Diretor de Serviços das Instituições Europeias, na Direção-Geral Assuntos Comunitários, em março 2003; Na Representação Permanente de Portugal junto da UE, em Bruxelas, de agosto de 2004 a setembro de 2009; Presidiu ao grupo Antici durante a terceira presidência portuguesa do Conselho da UE; Assessor diplomático do Primeiro-Ministro, de outubro de 2009 a junho de 2010; Chefe do Gabinete do Secretário de Estado Adjunto e dos Assuntos Europeus de junho de 2011 a janeiro de 2012; Ministro plenipotenciário, em dezembro de 2011; Diretor-Geral dos Assuntos Europeus desde 16 de janeiro de 2012.
 
-Eduardo Albano Duque Correia Diniz, nascido a 4 de junho de 1969.
+Eduardo Albano Duque Correia Diniz, nascido a [data].
 
 Licenciatura em Engenharia Agronómica, especialidade Economia Agrária e Sociologia Rural, Instituto Superior de Agronomia, Universidade Técnica de Lisboa.
 

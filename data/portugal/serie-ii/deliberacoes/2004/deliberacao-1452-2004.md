@@ -96,7 +96,7 @@ A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 Curriculum vitae
 
-I - Dados pessoais - Helena Garcia Gaspar Farinhote Fernandes, nascida a 2 de Maio de 1970, casada.
+I - Dados pessoais - Helena Garcia Gaspar Farinhote Fernandes, nascida a [data], casada.
 
 II - Habilitações literárias:
 

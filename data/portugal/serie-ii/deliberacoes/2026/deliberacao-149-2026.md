@@ -103,7 +103,7 @@ Identificação:
 
 Nome: Alexandre Augusto Fernandes Bernardo Quintela Leitão
 
-Data de nascimento: 18 de agosto de 1972
+Data de nascimento: [data]
 
 Formação Académica:
 

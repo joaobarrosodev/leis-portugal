@@ -109,7 +109,7 @@ Nome: Elisabete Maria Viegas Frutuoso;
 
 Naturalidade: Figueira da Foz;
 
-Data de Nascimento: 3 de março de 1968.
+Data de Nascimento: [data].
 
 2 - Habilitações literárias:
 

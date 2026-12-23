@@ -90,7 +90,7 @@ Ana Cristina Morgado Rufino - 28 de Maio de 2005.
 
 Vera Lúcia Guerra Nascimento Fernandes - 25 de Maio de 2005.
 
-Ana Cristina Morais Nascimento - 18 de Julho de 2005.
+Ana Cristina Morais Nascimento - [data].
 
 Técnicos de diagnóstico e terapêutica de 2.ª classe:
 

@@ -4,7 +4,7 @@ id: pt:dre:466010:por
 title: Portaria n.º 774/95
 short_title: null
 summary: Sujeita ao regime cinegético especial o prédio rústico denominado «Herdade do Outeiro da Mina», sito nas freguesias
-  de Azinheira de Barros e São Mamede, município de Grândola
+  de [nome], município de Grândola
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -132,11 +132,11 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna:
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade do Outeiro da Mina», sito nas freguesias de Azinheira de Barros e São Mamede, município de Grândola, com uma área de 465 ha, conforme planta anexa ao presente diploma, que dele faz parte integrante.
+1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade do Outeiro da Mina», sito nas freguesias de [nome], município de Grândola, com uma área de 465 ha, conforme planta anexa ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Maria Elisa Sacadura Mexia A. Cunha Rego, com o número de pessoa colectiva 145302970 e sede na Quinta dos Bonecos, Estrada dos Machados, a zona de caça turística do Outeiro da Mina (processo n.º 1801 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], com o número de pessoa colectiva [número] e sede na [morada], a zona de caça turística do Outeiro da Mina (processo n.º 1801 do Instituto Florestal).
 
-3.º Maria Elisa Sacadura Mexia A. Cunha Rego, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circustâncias, quando devidamente licenciados pela entidade gestora.
 

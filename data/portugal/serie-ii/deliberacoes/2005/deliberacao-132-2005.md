@@ -100,7 +100,7 @@ Deliberação n.º 132/2005. - 1 - Por aviso publicado na bolsa de emprego públ
 
 Nome: Teresa Aldegundes Dias Leite Valente Neves Guimarães;
 
-Data de nascimento: 3 de Janeiro de 1967;
+Data de nascimento: [data];
 
 Naturalidade: Miragaia, Porto.
 

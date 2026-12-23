@@ -116,7 +116,7 @@ Dados pessoais:
 
 Nome: Maria João de Almeida Amorim Duarte Ribeiro Leal Domingos.
 
-Data de nascimento: 16 de setembro de 1970.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 

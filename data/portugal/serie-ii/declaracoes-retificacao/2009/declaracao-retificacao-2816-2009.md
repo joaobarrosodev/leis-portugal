@@ -102,7 +102,7 @@ deve ler-se também:
 
 Manuel Filipe Mateus dos Reis.
 
-Data de nascimento: 30 de Julho de 1964.
+Data de nascimento: [data].
 
 Habilitações académicas: licenciado em Economia pela Faculdade de Economia da Universidade de Coimbra.
 

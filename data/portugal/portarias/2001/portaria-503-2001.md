@@ -137,7 +137,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Água Branca de Cima», sito na freguesia de Bemposta, município de Abrantes, com uma área de 367,65 ha, conforme planta anexa à presente portaria, que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada pelo período de oito anos a José Manuel Cabrita Matias, entidade equiparada a pessoa colectiva com o n.º 807245607 e sede na Rua do Engenheiro Adelino Amaro da Costa, Parede, a zona de caça turística de Água Branca de Cima (processo n.º 2503 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada pelo período de oito anos a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística de Água Branca de Cima (processo n.º 2503 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra no prazo de 12 meses a contar da data da notificação da aprovação do projecto, à verificação da conformidade da obra com o projecto aprovado e à legalização do alojamento proposto.
 

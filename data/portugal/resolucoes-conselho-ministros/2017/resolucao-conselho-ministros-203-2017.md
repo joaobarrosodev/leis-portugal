@@ -143,7 +143,7 @@ José Carlos Ferreira Caiado, natural de Sátão, Viseu, licenciado em Gestão d
 
 Foi Diretor financeiro na Fernave, S. A., adjunto da Unidade de Missão dos Hospitais, S. A., vogal executivo do IGIF, vogal executivo da ACSS, vogal do Conselho de Administração do Hospital Professor Fernando Fonseca, E. P. E., vogal do Conselho de Administração do Centro Hospitalar de Lisboa Norte, E. P. E., integrou o grupo de trabalho para a Reforma Hospitalar e, atualmente, é vogal da Comissão Executiva do SAMS - SBSI. É Professor Auxiliar convidado na NOVA IMS, Universidade Nova de Lisboa.
 
-Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino, nascida a 23 de fevereiro de 1971.
+Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino, nascida a [data].
 
 Habilitações académicas e Formação Profissional: Licenciada em Gestão de Empresas pela Universidade Lusíada de Lisboa (1995). Pós-Graduada em Gest@o.com pelo INDEG, Business School ISCTE, Lisboa (2001). Programa Leadership in Healthcare Delivery, Nova School of Business and Economics (NOVA, SBE), Lisboa (2015). Formação no VIII Programa de Alta Direção de Instituições de Saúde - PADIS pela AESE, Escola de Direção e Negócios, Lisboa (2008). Formação no Curso Avançado de Gestão Pública - CAGEP pelo Instituto Nacional de Administração, IP, Lisboa (2008). Formação no «Mastering Health Care Finance» pelo Institute of Health Economics and Management, Université de Lausanne and Harvard Medical International (2007). Formação no Statistics on Health Accounts, pelo Training of European Statisticians Institute, EUROSTAT (1999).
 
@@ -151,7 +151,7 @@ Experiência Profissional: Vice-Presidente da Administração Central do Sistema
 
 Outras atividades: Participação como representante da ACSS, IP, no grupo de trabalho sobre o exercício da revisão despesa pública. Membro do Conselho Fiscal do Serviço de Utilização Comum dos Hospitais (SUCH). Representante da ACSS, IP, na Comissão de Acompanhamento do Compromisso para a Sustentabilidade e o Desenvolvimento do SNS 2016-2018.
 
-Pedro Emanuel Ventura Alexandre, nascido a 22 de maio de 1964.
+Pedro Emanuel Ventura Alexandre, nascido a [data].
 
 Formação Académica e Profissional: Licenciatura em Direito pela Faculdade de Direito da Universidade de Lisboa. Curso de Pós-graduação em Especialização em Administração Hospitalar pela Escola Nacional de Saúde Pública da Universidade Nova de Lisboa. Cédula profissional de Advogado Ordem dos Advogados Portugueses (inscrição atualmente suspensa). Curso de Pós-graduação em Direito da Medicina da Faculdade de Direito da Universidade de Coimbra (parte letiva);
 
@@ -159,7 +159,7 @@ Atividade Profissional: Vogal do Conselho Diretivo da Administração Central do
 
 Outras Atividades: Membro da Comissão de Coordenação da RNCCI. Representante do Ministério da Saúde em diversos processos de negociação e contratação coletiva. Perito, pela área da saúde, na CRESAP. Membro da comissão negociadora do Acordo Coletivo de Trabalho da Carreira Especial Médica (2012). Membro substituto da Comissão Tripartida de monitorização da execução do acordo celebrado entre os Ministérios das Finanças e da Saúde e os Sindicatos Médicos (2013). Representante dos Hospitais E. P. E., na Comissão Negociadora Patronal no âmbito do Acordo Coletivo de Trabalho da Carreira Médica relativo aos serviços mínimos em caso de greve (2010). Docente na Escola Superior de Enfermagem de Faro (1995-1996).
 
-Ricardo Jorge Almeida Perdigão Seleiro Mestre, nascido a 30 janeiro 1978 e natural de Serpa.
+Ricardo Jorge Almeida Perdigão Seleiro Mestre, nascido a [data] e natural de Serpa.
 
 Habilitações Académicas e formação profissional:
 

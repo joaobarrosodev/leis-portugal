@@ -4,9 +4,8 @@ id: pt:dre:335697:por
 title: Portaria n.º 332/2010
 short_title: null
 summary: Extingue a zona de caça associativa das herdades da Lameira e Cavalos (processo n.º 758-AFN) e concessiona a zona
-  de caça turística da Lameira, por um período de 12 anos, a Luís Fernandes Vieira Lopes, constituída pelos prédios rústicos
-  sitos na freguesia de Figueira e Barros, município de Avis (processo n.º 5463-AFN), e revoga a Portaria n.º 214/2003, de
-  10 de Março
+  de caça turística da Lameira, por um período de 12 anos, a [nome], constituída pelos prédios rústicos sitos na freguesia
+  de Figueira e Barros, município de Avis (processo n.º 5463-AFN), e revoga a Portaria n.º 214/2003, de 10 de Março
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -120,7 +119,7 @@ Pela [Portaria n.º 214/2003](https://diariodarepublica.pt/dr/detalhe/portaria/2
 
 Considerando que a zona de caça não foi renovada no termo do prazo da concessão e que, nos termos da alínea d) do n.º 1 do artigo 50.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, e com a alteração do [Decreto-Lei n.º 9/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2009-396926), de 9 de Janeiro, tal facto acarreta a sua caducidade;
 
-Considerando que, para terrenos abrangidos pela mencionada zona de caça, foi requerida a concessão de uma zona de caça turística por Luís Fernandes Vieira Lopes;
+Considerando que, para terrenos abrangidos pela mencionada zona de caça, foi requerida a concessão de uma zona de caça turística por [nome];
 
 Considerando que, nos termos do n.º 2 do citado artigo 50.º do citado decreto-lei, a extinção da zona de caça só produz efeitos com a publicação da respectiva portaria:
 
@@ -132,7 +131,7 @@ Cumpridos os preceitos legais, e com fundamento no disposto no artigo 46.º e na
 
 ###### Artigo 2.º — Concessão
 
-É concessionada a zona de caça turística da Lameira (processo n.º 5463-AFN), por um período de 12 anos, renovável automaticamente por um único e igual período, a Luís Fernandes Vieira Lopes, com o número de identificação fiscal 181822601 e sede social e endereço postal na Rua de Santa Catarina, 20, 1.º-H, 7000-516 Évora, constituída pelos prédios rústicos sitos na freguesia de Figueira e Barros, município de Avis, com a área de 532 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Lameira (processo n.º 5463-AFN), por um período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede social e endereço postal na Rua de Santa Catarina, 20, 1.º-H, 7000-516 Évora, constituída pelos prédios rústicos sitos na freguesia de Figueira e Barros, município de Avis, com a área de 532 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 3.º — Efeitos da sinalização
 

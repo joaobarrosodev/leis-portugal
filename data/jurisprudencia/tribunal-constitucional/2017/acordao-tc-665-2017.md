@@ -89,13 +89,13 @@ I - Relatório
 
 1. Nos presentes autos de recurso de contencioso eleitoral, Manuel Lourenço Dinis Gamboa, na qualidade de mandatário do Partido Social Democrata (PSD) vem interpor recurso para o Tribunal Constitucional de deliberações da Assembleia de Apuramento Geral do Município de Tábua, reunida nos dias 3 e 4 de outubro de 2017, bem como das deliberações das respetivas mesas de voto que as antecederam, em requerimento com o seguinte teor (cfr. fls. 2 a 10 com verso):
 
-«Manuel Lourenço Diniz Gamboa, portador do cartão do cidadão nº 04035761 9 zz6, válido até 31/08/2020, nif 130366536, com domicilio na rua da Gândara, nº 133, lugar da Venda da Serra, freguesia de Mourunho, concelho de Tábua 3420-176, na qualidade de mandatário do PARTIDO SOCIAL DEMOCRATA (PSD)
+«Manuel Lourenço Diniz Gamboa, portador do cartão do cidadão nº [número], válido até [número], nif [número], com domicilio na [morada], na qualidade de mandatário do PARTIDO SOCIAL DEMOCRATA (PSD)
 
 vem intentar
 
 RECURSO CONTENCIOSO ao abrigo do disposto no artigo 156º, da Lei Eleitoral dos Órgãos das Autarquias Locais (Lei Orgânica n.º 1/2001, de 14 de agosto, com as resentes alterações)
 
-Manuel Lourenço Diniz Gamboa, portador do cartão do cidadão nº 04035761 9 zz6, válido até 31/08/2020, nif 130366536, com domicilio na rua da Gândara, nº 133, lugar da Venda da Serra, freguesia de Mourunho, concelho de Tábua 3420-176, mandatário do PARTIDO SOCIAL DEMOCRATA (PSD), candidato às Eleições para os Órgãos das Autarquias Locais - 01 de Outubro 2017, não se conformando com as decisões tomadas pela Assembleia de Apuramento Geral, no concelho de Tábua, das Eleições Autárquicas de 01 de Outubro de 2017 bem como das respectivas decisões das mesas de voto que a antecedeam, vem interpor o competente Recurso Contencioso, bem como impugnar as referidas deliberações.
+Manuel Lourenço Diniz Gamboa, portador do cartão do cidadão nº [número], válido até [número], nif [número], com domicilio na [morada]), candidato às Eleições para os Órgãos das Autarquias Locais - 01 de Outubro 2017, não se conformando com as decisões tomadas pela Assembleia de Apuramento Geral, no concelho de Tábua, das Eleições Autárquicas de 01 de Outubro de 2017 bem como das respectivas decisões das mesas de voto que a antecedeam, vem interpor o competente Recurso Contencioso, bem como impugnar as referidas deliberações.
 
 1. Da Tempestividade do Presente Recurso
 

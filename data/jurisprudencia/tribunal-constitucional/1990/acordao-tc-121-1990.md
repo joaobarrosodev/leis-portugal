@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I – A questão
 
-1- No tribunal judicial da comarca de Loures, em autos de expropriação por utilidade pública urgente, nos quais figura como expropriante a Empresa Pública Aeroportos e Navegação Aérea – ANA, E.P., com sede no Arruamento D, Aero­porto de Lisboa e expropriados A., B. e C., residentes na Rua …, .…, Camarate, foi proferida decisão em recurso da arbitragem na qual, além de outras, se fez aplicação da norma do artigo 30.º, n.º 1, do Código das Expropriações.
+1- No tribunal judicial da comarca de Loures, em autos de expropriação por utilidade pública urgente, nos quais figura como expropriante a Empresa Pública Aeroportos e Navegação Aérea – ANA, E.P., com sede no Arruamento D, Aero­porto de Lisboa e expropriados A., B. e C., residentes na [morada], foi proferida decisão em recurso da arbitragem na qual, além de outras, se fez aplicação da norma do artigo 30.º, n.º 1, do Código das Expropriações.
 
 2- Não conformados com tal decisão, dela levaram recurso os expropriados ao tribunal da Relação de Lisboa que, por acórdão de 15 de Dezembro de 1988, lhe recusou provimento, confirmando por inteiro a sentença impugnada, para tanto se escorando expressamente nas normas dos artigos 27.º, n.º 2 e 30.º, n.º 1, do Código das Expropriações.
 

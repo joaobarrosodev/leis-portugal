@@ -111,7 +111,7 @@ Proceder à nomeação da licenciada Maria Eduarda Soares Lopes da Costa, em reg
 
 ## ANEXO — Nota Curricular
 
-Maria Eduarda Soares Lopes da Costa, nascida a 10 de setembro de 1966, em Portalegre, é licenciada em Direito, na menção de Ciências Jurídicas, pela Faculdade de Direito da Universidade de Lisboa.
+Maria Eduarda Soares Lopes da Costa, nascida a [data], em Portalegre, é licenciada em Direito, na menção de Ciências Jurídicas, pela Faculdade de Direito da Universidade de Lisboa.
 
 Advogada inscrita na Ordem dos Advogados, exerceu funções de técnica superior em várias entidades públicas - Direção Geral de Consumidor, Secretaria-Geral do Ministério da Administração Interna, Autoridade Nacional de Segurança Rodoviária, e Agência para a Modernização Administrativa e Gabinete para os Assuntos Legislativos em Macau.
 

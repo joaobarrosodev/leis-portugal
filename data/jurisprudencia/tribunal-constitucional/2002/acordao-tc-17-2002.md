@@ -89,7 +89,7 @@ do Tribunal Constitucional:
 
 1. No dia 28 de Dezembro de 2001, entrou no Tribunal Constitucional, remetido pelo Tribunal Judicial da Comarca do Bombarral, onde deu entrada a 20 de Dezembro, o seguinte recurso:
 
-“A Coligação Democrática Unitária, vem, através da sua candidata M..., portadora do B.I. nº 11660192 de 16/03/2000 do SIC de Leiria, nos termos do disposto no artº 156, 157, 158 e 159 da Lei Orgânica nº 1/2001, de 14 de Agosto, interpor RECURSO CONTENCIOSO do, aliás douto despacho que recaiu sobre a RECLAMAÇÃO apresentada no decurso da Assembleia de Apuramento Geral do Concelho do Bombarral, pelos fundamentos seguintes:
+“A Coligação Democrática Unitária, vem, através da sua candidata M..., portadora do B.I. nº [número] de [número] do SIC de Leiria, nos termos do disposto no artº 156, 157, 158 e 159 da Lei Orgânica nº 1/2001, de 14 de Agosto, interpor RECURSO CONTENCIOSO do, aliás douto despacho que recaiu sobre a RECLAMAÇÃO apresentada no decurso da Assembleia de Apuramento Geral do Concelho do Bombarral, pelos fundamentos seguintes:
 
 1. A requerente detectou a existência de discrepância nos resultados eleitorais apresentados pela Câmara Municipal do Bombarral e pelo Secretariado Técnico dos Assuntos para o Processo eleitoral, do Ministério da Administração Interna.
 

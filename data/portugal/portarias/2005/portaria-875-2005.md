@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:147618:por
 title: Portaria n.º 875/2005
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a José Manuel Magno Casimiro a zona de caça turística da Herdade da Nave de
-  Baixo (processo n.º 4097-DGF), englobando o prédio rústico denominado «Herdade da Nave de Baixo», sito na freguesia de São
-  Brás dos Matos, município de Alandroal
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade da Nave de Baixo (processo n.º
+  4097-DGF), englobando o prédio rústico denominado «Herdade da Nave de Baixo», sito na freguesia de São Brás dos Matos, município
+  de Alandroal
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -125,7 +125,7 @@ Ouvido o Conselho Cinegético Municipal do Alandroal:
 
 Manda o Governo, pelos Ministros da Economia e da Inovação e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a José Manuel Magno Casimiro, com o número de identificação fiscal 117994774 e sede na Herdade da Nave de Baixo, 7250 Alandroal, a zona de caça turística da Herdade da Nave de Baixo (processo n.º 4097-DGF), englobando o prédio rústico denominado «Herdade da Nave de Baixo», sito na freguesia de São Brás dos Matos, município de Alandroal, com a área de 146 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade da Nave de Baixo (processo n.º 4097-DGF), englobando o prédio rústico denominado «Herdade da Nave de Baixo», sito na freguesia de São Brás dos Matos, município de Alandroal, com a área de 146 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A presente concessão foi considerada de relevante interesse, nos termos e para os efeitos previstos na alínea b) do n.º 2 do artigo 66.º e nos artigos 71.º e 81.º do [Decreto-Lei n.º 136/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1996-405765), de 14 de Agosto, condicionada à aprovação do projecto de arquitectura do pavilhão de caça, à execução e conclusão das obras do pavilhão de caça, no prazo de 12 meses a contar da data de notificação da aprovação do projecto, e à verificação da adequação das obras efectuadas ao projecto funcional do pavilhão de caça.
 

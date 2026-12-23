@@ -110,7 +110,7 @@ Assim, o conselho diretivo da AIMA, IP, na sua sessão, de 22 de dezembro de 202
 
 Nota curricular
 
-Rui Pedro Patrão Carneiro, nascido em 13 de setembro de 1972, licenciado em Matemática/Informática pela Universidade da Beira Interior, possuindo pós-graduação em Sistemas e Tecnologias de Informação pela Universidade Independente e pós-graduação em Gestão e Estratégia Empresarial pelo ISLA - Instituto Superior de Línguas e Administração, tendo ainda frequentado a componente letiva do mestrado em Empreendedorismo e Gestão de PME.
+Rui Pedro Patrão Carneiro, nascido em [data], licenciado em Matemática/Informática pela Universidade da Beira Interior, possuindo pós-graduação em Sistemas e Tecnologias de Informação pela Universidade Independente e pós-graduação em Gestão e Estratégia Empresarial pelo ISLA - Instituto Superior de Línguas e Administração, tendo ainda frequentado a componente letiva do mestrado em Empreendedorismo e Gestão de PME.
 
 Desempenha funções na área das tecnologias de informação desde 1998. Desde março de 2025 exerce funções de Administrador de Sistemas na Agência para a Integração, Migrações e Asilo, I. P. (AIMA), com responsabilidades na gestão de aplicações, infraestruturas em cloud, monitorização de sistemas, apoio a processos de migração tecnológica e gestão de dados.
 

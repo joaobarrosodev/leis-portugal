@@ -111,7 +111,7 @@ Nota curricular
 
 Nome: Maria Teresa de Araújo Matos
 
-Data de Nascimento: 02/07/1960
+Data de Nascimento: [data]
 
 Formação Académica:
 

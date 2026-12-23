@@ -117,7 +117,7 @@ Nota Curricular
 
 Nome: Ana Cristina Teixeira Baltazar Casas
 
-Data de nascimento: 13.03.1970
+Data de nascimento: [data]
 
 Formação académica: Licenciatura em Direito (1989/1994)
 

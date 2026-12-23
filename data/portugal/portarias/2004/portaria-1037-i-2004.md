@@ -120,7 +120,7 @@ Ouvido o Conselho Cinegético Municipal de Nisa:
 
 Manda o Governo, pelos Ministros da Agricultura, Pescas e Florestas, do Ambiente e do Ordenamento do Território e do Turismo, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Carlos de Oliveira Barata, com o número de identificação fiscal 807598488 e sede na Avenida de Costa Pinto, Bom Abrigo, 2750 Cascais, a zona de caça turística de Montalvão (processo n.º 3716-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Montalvão, município de Nisa, com a área de 584 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística de Montalvão (processo n.º 3716-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Montalvão, município de Nisa, com a área de 584 ha.
 
 2.º A actividade cinegética em terrenos incluídos no Sítio de São Mamede poderá ser interdita, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até um máximo de 10% da área total da zona de caça.
 

@@ -102,7 +102,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota Curricular
 
-Vera Adelaide de Jesus Cardoso Santos, de nacionalidade Portuguesa, nascida a 26/04/1980, médica Assistente de Medicina Geral e Familiar, com a cédula profissional n.º 59643.
+Vera Adelaide de Jesus Cardoso Santos, de nacionalidade Portuguesa, nascida a [data], médica Assistente de Medicina Geral e Familiar, com a cédula profissional n.º 59643.
 
 Experiência Profissional
 

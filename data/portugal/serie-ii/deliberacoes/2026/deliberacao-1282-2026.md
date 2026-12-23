@@ -113,7 +113,7 @@ Assim o conselho diretivo da AIMA, I. P., na sua sessão de 26 outubro de 2026, 
 
 Nota Curricular
 
-André Manuel Cavadas Castro, nascido em 30 de dezembro de 1993, é licenciado em Direito pela Universidade do Porto (2015) e pós-graduado em Direito das Migrações e Asilo pela Universidade Autónoma de Lisboa (2023).
+André Manuel Cavadas Castro, nascido em [data], é licenciado em Direito pela Universidade do Porto (2015) e pós-graduado em Direito das Migrações e Asilo pela Universidade Autónoma de Lisboa (2023).
 
 Exerce funções de jurista na AIMA, na área do contencioso e apoio jurídico geral. Desde abril de 2023, desenvolve atividade de elaboração de pareceres e pronúncias jurídicas, colaboração na instrução de processos de afastamento coercivo e representação do SEF e, posteriormente, da AIMA nos tribunais administrativos e fiscais. Anteriormente, exerceu funções de assistente técnico no SEF, entre outubro de 2022 e abril de 2023.
 

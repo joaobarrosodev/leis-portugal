@@ -123,7 +123,7 @@ Dados pessoais:
 
 Nome: José da Conceição Reis.
 
-Data de Nascimento: 16 de março de 1974.
+Data de Nascimento: [data].
 
 Naturalidade: Lisboa.
 

@@ -167,7 +167,7 @@ Notas curriculares
 
 Nome: José Manuel de Araújo Cardoso
 
-Data de Nascimento: 1 de dezembro de 1971.
+Data de Nascimento: [data].
 
 Naturalidade: Barcelos.
 
@@ -191,7 +191,7 @@ De 1999 a 2012, Gestão Financeira e Contabilidade da empresa Decorbarcelos - Co
 
 Desde 1993, como Sócio da empresa João Maria Ferreira Cardoso & C.ª Lda.
 
-Manuel Basto Carvalho, nascido em 2 de junho de 1965, Amarante.
+Manuel Basto Carvalho, nascido em [data], Amarante.
 
 Atividade profissional: De maio de 2012 até à data: Vogal Executivo do Centro Hospitalar Póvoa de Varzim/Vila do Conde, E. P. E. (CHPVVC) com as seguintes competências e pelouros: Substituição do Presidente do Conselho de Administração, nas suas ausências e impedimentos; Coordenação e controlo da Área Financeira e Patrimonial; Coordenação e controlo da política de Aquisições, Aprovisionamento e Logística; Programação, acompanhamento e controlo, de acordo com o Contrato-Programa, da Produção Hospitalar, incluindo a gestão e coordenação dos processos de Codificação e Auditoria Clínicas, e Meios Complementares de Diagnóstico e Terapêutica, na sua vertente orçamental. De setembro de 2008 até maio de 2012: Vogal Executivo do CHPVVC. Em setembro de 2007 foi nomeado Vogal Executivo do CHPVVC (Setor Público Administrativo), ficando com a responsabilidade de coordenação e gestão dos serviços financeiros, tendo assumido a coordenação da elaboração económico-financeira do Plano Estratégico 2008-2011. De janeiro de 2003 a agosto de 2008: Responsável pela prestação de contas de empresas do Grupo Mota-Engil: Mota-Engil SGPS, S. A.; Mota-Engil Concessões de Transportes SGPS, S. A. e Mota-Engil Serviços Partilhados Administrativos e de Gestão, S. A. De abril de 1990 a dezembro de 2012: Área Administrativo-Financeira e Controlo de Gestão da Mota & Companhia, S. A.
 
@@ -201,7 +201,7 @@ Outra informação: Fundador em 1995 do Cineclube de Amarante sendo primeiro e a
 
 Pedro Miguel Pinto Pinheiro Monteiro
 
-Data de nascimento - 12 de dezembro de 1977.
+Data de nascimento - [data].
 
 Naturalidade - Porto.
 
@@ -217,7 +217,7 @@ Elaboração de diversos estudos e pareceres nas áreas da saúde; Participaçã
 
 Possui vários cursos de formação nas áreas jurídica e de gestão, entre outros: 2012-2013 Executive Master em Gestão de Unidades de Saúde da Universidade Católica Portuguesa; 2013 - Programa Avançado Dirigentes de Instituições de Saúde da AESE.
 
-Joaquim Monteiro da Silva, nascido a 13 de dezembro de 1957, em Leça da Palmeira.
+Joaquim Monteiro da Silva, nascido a [data], em Leça da Palmeira.
 
 1981 - Licenciatura em Medicina, Faculdade de Medicina do Porto (14,10 valores).
 
@@ -231,7 +231,7 @@ Atividade Docente: 1994-1995 - Assistente convidado de Patologia Clínica no Cur
 
 Cursos Complementares: 1982 - Curso Superior de Medicina Legal no IML, Porto (16 valores); 1996 - Cuidados de Saúde e Bioética, DGS, Lisboa; 1997 - Curso de Gestão de Serviços Hospitalares, DRHS, Lisboa; 1997 - Curso de Gestão Estratégica em Saúde, DRHS, Lisboa; 1998 - Curso de Codificação Clínica em CID-9-MC, IGIF, Lisboa; 2003 - Curso de Revisão de Utilização dos Processos Clínicos, Hospital Geral de Santo António (HGSA), Porto; 2008 - Curso de Triagem de Manchester no SU, HGSA, Porto.
 
-Maria Isabel Silva Alves Rocha Macedo, nascida a 11 de julho de 1962.
+Maria Isabel Silva Alves Rocha Macedo, nascida a [data].
 
 Nacionalidade Portuguesa.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3228317:por
 title: Declaração de Rectificação n.º 2610/2009
 short_title: null
-summary: Correcção do número de identificação fiscal da insolvente Maria Isabel Rodrigues Pereira da Silva ordenada por despacho
-  de 30 de Julho de 2009, nos autos de insolvência pessoa singular (apresentação) n.º 6159/09.4TBVNG
+summary: Correcção do número de identificação fiscal da insolvente [nome] ordenada por despacho de 30 de Julho de 2009, nos
+  autos de insolvência pessoa singular (apresentação) n.º 6159/09.4TBVNG
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -89,13 +89,13 @@ Rectificação ao anúncio n.º 5948/2009, publicado no Diário da República, 2
 
 Processo n.º 6159/09.4TBVNG - Insolvência de pessoa singular (apresentação)
 
-Insolventes - Joaquim Armando Pais Relvas e Maria Isabel Rodrigues Pereira da Silva.
+Insolventes - [nome] e [nome].
 
-Correcção ordenada por despacho proferido em 30 de Julho de 2009, referência n.º 10422027, relativo ao número de identificação fiscal da insolvente Maria Isabel Rodrigues Pereira da Silva, que é o número de identificação fiscal 175132496 e não o número de identificação fiscal 122841557, como se fez constar.
+Correcção ordenada por despacho proferido em 30 de Julho de 2009, referência n.º 10422027, relativo ao número de identificação fiscal da insolvente [nome], que é o número de identificação fiscal [número] e não o número de identificação fiscal [número], como se fez constar.
 
 Publicidade de sentença e citação de credores e outros interessados nos autos de Insolvência acima identificados
 
-No Tribunal Judicial de Vila Nova de Gaia, 5.º Juízo Cível de Vila Nova de Gaia, no dia 30 de Junho de 2009, às 13 horas e 10 minutos, foi proferida sentença de declaração de insolvência dos devedores Joaquim Armando Pais Relvas, com o número de identificação fiscal 183066146 e Maria Isabel Rodrigues Pereira da Silva, com o número de identificação fiscal 175132496, casados entre si e residentes na Rua das Alminhas, 86, 2.º , direito, frente, Serzedo, 4410-093 Vila Nova de Gaia, com domicílio na morada indicada.
+No Tribunal Judicial de Vila Nova de Gaia, 5.º Juízo Cível de Vila Nova de Gaia, no dia 30 de Junho de 2009, às 13 horas e 10 minutos, foi proferida sentença de declaração de insolvência dos devedores [nome], com o número de identificação fiscal [número] e [nome], com o número de identificação fiscal [número], casados entre si e residentes na [morada].
 
 31 de Julho de 2009. - A Juíza de Direito, Susana Aguilar. - O Oficial de Justiça, Conceição Anselmo.
 

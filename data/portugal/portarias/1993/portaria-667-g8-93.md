@@ -135,9 +135,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade da Tramagueira» sul, sito na freguesia de Silveiras, município de Montemor-o-Novo, com uma área de 146,4743 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Luís Manuel Paneiro Pinto, entidade equiparada a pessoa colectiva com o n.º 814311831 e sede na Rua do Pe. Francisco Álvares, 1, 5.º, direito, Lisboa, a zona de caça turística da Herdade da Tramagueira sul (processo n.º 1450 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade da Tramagueira sul (processo n.º 1450 do Instituto Florestal).
 
-3.º Luís Manuel Paneiro Pinto, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

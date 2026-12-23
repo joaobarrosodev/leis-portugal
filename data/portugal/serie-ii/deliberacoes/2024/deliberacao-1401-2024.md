@@ -107,7 +107,7 @@ A presente deliberação produz efeitos a 15/10/2004.
 
 ## ANEXO — Sinopse curricular
 
-Teresa Maria Fernandes Poças Costa, nascida a 05/04/1971
+Teresa Maria Fernandes Poças Costa, nascida a [data]
 
 Licenciatura em Direito pela Universidade Internacional, concluída em 1997.
 

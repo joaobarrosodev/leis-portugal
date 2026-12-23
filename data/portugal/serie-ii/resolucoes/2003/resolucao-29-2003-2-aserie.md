@@ -171,7 +171,7 @@ Notas curriculares
 
 Pedro Manuel Rocha Líbano Monteiro
 
-Data de nascimento - 21 de Dezembro de 1952.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Gestão de Empresas.
 
@@ -217,7 +217,7 @@ Técnico do Gabinete do Plano do Zambeze e da Hidroeléctrica de Cahora Bassa (1
 
 Manuel Godinho de Almeida
 
-Data de nascimento - 2 de Setembro de 1948.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Economia da FEUP e MBA Escuela de Negócios CaixaNova.
 
@@ -245,7 +245,7 @@ Docente em várias escolas superiores de Economia e Gestão (desde 1999).
 
 Diogo de Mendonça Rodrigues Tavares
 
-Data de nascimento - 31 de Outubro de 1945.
+Data de nascimento - [data].
 
 Habilitações literárias - Engenharia Mecânica do IST; Programa de Alta Direcção de Empresas (PADE) - AESE/Harvard Business School.
 
@@ -267,7 +267,7 @@ Engenheiro na LISNAVE (1971-1982).
 
 Alfredo Manuel Antas Teles
 
-Data de nascimento - 1 de Julho de 1957.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Economia pela FEUP.
 
@@ -287,7 +287,7 @@ Técnico da Caixa Geral de Depósitos (1975-1991).
 
 Maria Madalena Monteiro da Mata Torres Pitta e Cunha
 
-Data de nascimento - 27 de Abril de 1961.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Direito pela Faculdade de Direito de Lisboa.
 
@@ -307,7 +307,7 @@ Directora de marketing (particulares) do Banco Português do Atlântico (1990-19
 
 Maria Cristina Gomes da Silva Cardoso de Albuquerque
 
-Data de nascimento - 23 de Novembro de 1948.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Economia pelo ISE.
 
@@ -327,7 +327,7 @@ Técnica do Fundo de Fomento das Exportações (actual ICEP)(1971-1981).
 
 Pedro Manuel Vale Cardoso Vicente
 
-Data de nascimento - 18 de Setembro de 1959.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Administração e Gestão de Empresas pela UCP e MBA em Gestão de Empresas pela UNL.
 
@@ -351,7 +351,7 @@ Director financeiro e administrador na QUATRUM, S. A. (1975-1990).
 
 Rui da Silva Rodrigues
 
-Data de nascimento - 11 de Julho de 1951.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Finanças pelo ISE.
 

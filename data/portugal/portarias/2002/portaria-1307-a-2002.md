@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:626183:por
 title: Portaria n.º 1307-A/2002
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a José Francisco Vilhena de Matos a zona de caça turística do Garvão, englobando
-  vários prédios rústicos sitos nas freguesias de Santa Luzia, Garvão e Panoias, município de Ourique
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística do Garvão, englobando vários prédios rústicos
+  sitos nas freguesias de Santa Luzia, Garvão e Panoias, município de Ourique
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -139,7 +139,7 @@ Ouvido o Conselho Cinegético Municipal de Ourique:
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento Rural e Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a José Francisco Vilhena de Matos, entidade equiparada a pessoa colectiva com o n.º 807887013 e sede no Monte Novo das Piedades, 7670-171 Garvão, a zona de caça turística do Garvão (processo n.º 3204-DGF), englobando os prédios rústicos, cujos limites constam da planta anexa à presente portaria e que dela faz integrante, sitos nas freguesias de Santa Luzia, Garvão e Panoias, município de Ourique, com a área de 2241,6950 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada], a zona de caça turística do Garvão (processo n.º 3204-DGF), englobando os prédios rústicos, cujos limites constam da planta anexa à presente portaria e que dela faz integrante, sitos nas freguesias de Santa Luzia, Garvão e Panoias, município de Ourique, com a área de 2241,6950 ha.
 
 2.º A Direcção-Geral do Turismo emitiu, ao abrigo do disposto no n.º 3 do artigo 34.º, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra no prazo de 12 meses a contar da data da notificação da aprovação do projecto e à verificação da conformidade da obra com o projecto aprovado.
 

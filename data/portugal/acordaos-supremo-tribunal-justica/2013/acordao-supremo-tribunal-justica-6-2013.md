@@ -302,7 +302,7 @@ O acidente que constitui o objecto do acórdão recorrido ocorreu em 23 de Març
 
 «1. Manuel Filipe Jardinha Dias faleceu em 23 de Março de 2009, em Setúbal, no estado de solteiro.
 
-2. Encontra-se registado como filho de Manuel Filipe Jardinha Dias e Paula Cristina Prazeres Pinto, nascido em 05-10-2008, Santiago Filipe Pinto Jardinha Dias.
+2. Encontra-se registado como filho de Manuel Filipe Jardinha Dias e Paula Cristina Prazeres Pinto, nascido em [data], Santiago Filipe Pinto Jardinha Dias.
 
 3. Manuel Filipe Jardinha Dias, havia sido admitido, pela 2.ª R., em 19/01/2009, através de contrato de trabalho temporário, a termo incerto, reduzido a escrito e constante do documento existente a fls. 38 a 45.
 
@@ -350,9 +350,9 @@ O acidente que constitui o objecto do acórdão recorrido ocorreu em 23 de Març
 
 (v) A morte de Manuel Filipe Jardinha Dias foi devida às lesões traumáticas crânio-encefálicas acima descritas, lesões estas que são causa adequada à morte, ocorrida em 23/03/2009.
 
-(vi) Os beneficiários do falecido Manuel Filipe Jardinha Dias, são companheira e filho, respectivamente a companheira Paula Cristina Prazeres Pinto e filho Santiago Filipe Jardinha Dias, nascido a 05/10/2008 e reclamaram os seguintes direitos patrimoniais com fundamento no art. 20.º, n.º 1, als. a) e c) da Lei n.º 100/97 de 13/9 e art.18.º do mesmo diploma,
+(vi) Os beneficiários do falecido Manuel Filipe Jardinha Dias, são companheira e filho, respectivamente a companheira Paula Cristina Prazeres Pinto e filho Santiago Filipe Jardinha Dias, nascido a [data] e reclamaram os seguintes direitos patrimoniais com fundamento no art. 20.º, n.º 1, als. a) e c) da Lei n.º 100/97 de 13/9 e art.18.º do mesmo diploma,
 
-a Paula Cristina Prazeres Pinto, nascida a 15-12-1966, companheira do falecido:
+a Paula Cristina Prazeres Pinto, nascida a [data], companheira do falecido:
 
 a) a pensão anual e vitalícia para a companheira AA no montante de (euro) 6.360,35 até perfazer a idade de reforma, calculada com base em 30% do salário da vítima e que deverá passar a ser calculada em 40% do vencimento da vítima, (euro) 8.480,47 quando a beneficiária, perfizer a idade da reforma, devida desde o dia seguinte à morte do sinistrado;
 
@@ -360,7 +360,7 @@ b) a quantia de (euro) 2.700, a título de subsídio por morte nos termos do art
 
 c) a quantia de (euro) 3.600, a título de despesas de funeral;
 
-a Santiago Filipe Jardinha Dias, nascido a 05-10-2008, filho do falecido:
+a Santiago Filipe Jardinha Dias, nascido a [data], filho do falecido:
 
 d) a pensão anual no montante de (euro) 4.240,23 até aos 18, 22 anos ou até aos 25 anos enquanto se verificarem as condições a que se refere o art. 20.º, al. c) da Lei 100//97 já referido, devida desde o dia seguinte à morte do sinistrado;
 

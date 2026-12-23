@@ -160,7 +160,7 @@ Curriculum vitae de Maria Arminda Ribeiro de Sousa
 
 Nome - Maria Arminda Ribeiro de Sousa;
 
-Data de nascimento - 19 de Junho de 1943;
+Data de nascimento - [data];
 
 Estado civil - casada.
 
@@ -200,7 +200,7 @@ Curriculum vitae de Mário Alberto Duarte Donas
 
 Natural da Covilhã.
 
-Nascido em 20 de Julho de 1935.
+Nascido em [data].
 
 Habilitaçóes literárias:
 

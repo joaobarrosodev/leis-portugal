@@ -89,7 +89,7 @@ Acordam na 2ª Secção do Tribunal Constitucional
 
 Subsequentemente, por requerimento apresentado em 10.08.2009, veio Susana Augusta de Almeida Barbosa, na qualidade de primeira signatária, requerer o seguinte:
 
-«Susana Augusta de Almeida Barbosa, portadora do Bilhete de Identidade n.º 6593936, emitido em 2 de Abril de 2008, pelo Arquivo de Identificação de Aveiro, residente na Rua de Viseu, n.º 117 – 3º V 3800-281 Aveiro, cidadã eleitora n.º 10245, Freguesia da Vera Cruz, Concelho de Aveiro, na qualidade de 1.ª Signatária do Partido da Liberdade, vem expor a Sua Excelência o seguinte:
+«Susana Augusta de Almeida Barbosa, portadora do Bilhete de Identidade n.º [número], emitido em [número], pelo Arquivo de Identificação de Aveiro, residente na [morada], na qualidade de 1.ª Signatária do Partido da Liberdade, vem expor a Sua Excelência o seguinte:
 
 1. No pretérito dia 17 de Junho de 2009 e na qualidade acima referida, requereu a Sua Excelência a inscrição, no registo próprio do Tribunal Constitucional, do Partido da Liberdade, ao abrigo do Artigo 15.º da Lei Orgânica n.º 2/2003, de 22 de Agosto – Lei dos Partidos Políticos;
 

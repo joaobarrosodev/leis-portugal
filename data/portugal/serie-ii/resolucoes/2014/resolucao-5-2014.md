@@ -157,7 +157,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo ii ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Montenegro Sollari Allegro, Fernando José, Português, nascido a 27 de janeiro de 1947
+Montenegro Sollari Allegro, Fernando José, Português, nascido a [data]
 
 Experiência Profissional:
 
@@ -213,7 +213,7 @@ Aptidões e competências pessoais:
 
 Domínio em compreensão e conversação das línguas Inglesa, Francesa e Espanhol
 
-Élia do Céu Costa Gomes, Portuguesa, nascida a 7 de julho de 1951.
+Élia do Céu Costa Gomes, Portuguesa, nascida a [data].
 
 Qualificações Académicas:
 
@@ -255,7 +255,7 @@ Formação Relevante:
 
 2013 - Kaizen Strategy (Instituto Kaizen).
 
-Rui Manuel Oliveira Pedroso, nascido em 1970, natural de Valbom, Gondomar, distrito do Porto. Residência: Rua Engº Custódio Guimarães, 120 1.º Hab. 1 - 4100-006
+Rui Manuel Oliveira Pedroso, nascido em 1970, natural de Valbom, Gondomar, distrito do Porto. Residência: [morada]. 1 - 4100-006
 
 Síntese das habilitações literárias e académicas:
 
@@ -301,7 +301,7 @@ Consultor de empresas para as áreas financeiras, realização de projetos, e an
 
 Membro de várias entidades de cariz social, cultural e de serviço público ao longo dos últimos 20 anos.
 
-Paulo Jorge Barbosa Carvalho, nasceu a 30/3/1962, no Porto.
+Paulo Jorge Barbosa Carvalho, nasceu a [data], no Porto.
 
 Licenciado em Medicina pela Faculdade de Medicina da UP, que concluiu em outubro de 1986, com a média final de 13 valores. Completou o Internato Complementar de Medicina Interna em julho de 1995 com a classificação final de 18,4 valores no HGSA, em 1996 tomou posse como Assistente Hospitalar de Medicina Interna do quadro do Hospital Geral de Santo António, com a classificação de 19 valores. Desde janeiro de 2005 que é Assistente Graduado de Medicina Interna.
 
@@ -351,7 +351,7 @@ Tem 44 publicações a grande maioria em revistas de carácter internacional.
 
 É coautor do «software» informático para o registo eletrónico das consultas de doenças autoimunes a nível nacional desenvolvido sob a égide do NEDAI.
 
-Alfredo Eduardo Argulho Alves, nascido a 27 de julho de 1959, em Picote - Miranda do Douro.
+Alfredo Eduardo Argulho Alves, nascido a [data], em Picote - Miranda do Douro.
 
 Habilitações académicas: Licenciatura em Enfermagem.
 

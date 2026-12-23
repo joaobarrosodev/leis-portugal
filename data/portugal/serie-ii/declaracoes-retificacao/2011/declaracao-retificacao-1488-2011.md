@@ -86,7 +86,7 @@ Declaração de rectificação n.º 1488/2011
 
 Processo de insolvência n.º 1009/11.4TBBRG
 
-Insolvente: Maria Cacilda Conceição Gonçalves, divorciada, NIF 155148621, residente na Avenida de Antero de Quental, 108, 7.º, esquerdo, Braga.
+Insolvente: [nome], divorciada, NIF [número], residente na [morada].
 
 Por ter sido publicado por inexactidão o período de cessação, no anúncio n.º 13262/2011, publicado no Diário da República, 2.ª série, n.º 183, de 22 de Setembro de 2011, rectifica-se que onde se lê «% anos» deve ler-se «5 anos».
 

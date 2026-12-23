@@ -126,7 +126,7 @@ Nos termos do n.º 1 do artigo 5.º e do artigo 9.º do [Decreto-Lei n.º 35/201
 
 ## ANEXO — Nota curricular
 
-Marta Alexandra Fartura Braga Temido de Almeida Simões, nascida em 02.03.1974.
+Marta Alexandra Fartura Braga Temido de Almeida Simões, nascida em [data].
 
 Habilitações académicas e profissionais: Doutorada em Saúde Internacional, especialidade de Políticas de Saúde e Desenvolvimento pelo Instituto de Higiene e Medicina Tropical da Universidade Nova de Lisboa (2015), mestre em Gestão e Economia da Saúde pela Faculdade de Economia da Universidade de Coimbra (2008) e licenciada em Direito pela Faculdade de Direito da Universidade de Coimbra (1997). Detentora de diploma em Planificación de Recursos Humanos para la Salud da Organização Pan-americana de Saúde (2011), de pós-graduação em Direito da Medicina (parte letiva) da Faculdade de Direito da Universidade de Coimbra (2001) e de especialização em Administração Hospitalar da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa (2000).
 

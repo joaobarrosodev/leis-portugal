@@ -125,7 +125,7 @@ Presidência do Conselho de Ministros, 30 de março de 2017. - O Primeiro-Minist
 
 ## ANEXO — Notas curriculares
 
-Maria da Conceição Lopes Baptista Margalha, nascida em 25 de agosto de 1958, natural e residente em Beja, casada.
+Maria da Conceição Lopes Baptista Margalha, nascida em [data], natural e residente em Beja, casada.
 
 Habilitações académicas: Licenciatura em Medicina, pela Faculdade de Medicina de Lisboa (1982);
 
@@ -155,7 +155,7 @@ Coordenadora da Sub-Região de Saúde de Beja no período de 1 de janeiro de 200
 
 Vogal do Conselho Diretivo da Administração Regional de Saúde do Alentejo, I. P., no período de janeiro de 2006 a outubro de 2011.
 
-José Aníbal Fernandes Soares, nascido a 14.07.1958 em Angola, divorciado, 2 filhos, residente em Beja.
+José Aníbal Fernandes Soares, nascido a [data] em Angola, divorciado, 2 filhos, residente em Beja.
 
 Habilitações Académicas e Profissionais - Licenciatura em Medicina no Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto, em 1985. Especialidade de Cirurgia Geral concluída em 1994. Pós-graduação em Educação Médica pelo Instituto de Ciências da Saúde da Universidade Católica Portuguesa. Curso de Gestão de Unidades de Saúde 2006/2007; Curso de Alta Direção de Saúde da AESE em 2008.
 
@@ -171,11 +171,11 @@ Atividade científica - Autor e coautor de vários trabalhos na área da Cirurgi
 
 Sociedades e associações a que pertence - Sociedade Portuguesa de Cirurgia; Sociedade Portuguesa de Hidatidologia; Sociedade Portuguesa de Senologia; Sociedade Médica dos Hospitais Distritais da Zona Sul; Associação Portuguesa de Cirurgia Ambulatória; Associacion Española de Cirugia Mayor Ambulatória.
 
-José Manuel Lourenço Mestre, Gestor de Serviços de Saúde, divorciado, nascido a 20-12-1954, em Lobito - Angola, de nacionalidade portuguesa. Habilitações Académicas e Profissionais: Mestrado em Gestão dos Serviços de Saúde-Controlo de Gestão (ISCTE-2002); - Licenciatura em Organização e Gestão de Empresas (UM-1998); - Curso de pós-graduação em Gestão dos Serviços de Saúde, (ISCTE-2000); - Curso de especialização em Gestão de Unidades de Saúde, - (INA-2007); - Curso de Fisioterapia - (ERA/ESSA-1978);
+José Manuel Lourenço Mestre, Gestor de Serviços de Saúde, divorciado, nascido a [data], em Lobito - Angola, de nacionalidade portuguesa. Habilitações Académicas e Profissionais: Mestrado em Gestão dos Serviços de Saúde-Controlo de Gestão (ISCTE-2002); - Licenciatura em Organização e Gestão de Empresas (UM-1998); - Curso de pós-graduação em Gestão dos Serviços de Saúde, (ISCTE-2000); - Curso de especialização em Gestão de Unidades de Saúde, - (INA-2007); - Curso de Fisioterapia - (ERA/ESSA-1978);
 
 Experiência Profissional: Desde março de 2014 - Cargo de Direção Superior - Vogal do Conselho Diretivo do Instituto Nacional de Emergência Médica. De setembro de 2013 a março de 2014 - Gabinete de Controlo de Custos na Unidade Local de Saúde do Baixo Alentejo, E. P. E., como Técnico Superior Assessor Principal. De abril de 2012 a agosto de 2013 - Docente e tutor em cursos de formação em gestão para chefias intermédias (FORGEP), em Luanda - Angola, pela ENSP, e Consultor na Clínica Sagrada Esperança - Luanda. De dezembro de 2005 a janeiro de 2012 exerceu os seguintes cargos públicos: - Presidente Interino e em Exercício do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 20 de dezembro de 2010 até 24 de janeiro de 2012; - Vogal Executivo do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 1 de outubro de 2008 a 19 de dezembro de 2010; - Vogal Executivo do Conselho de Administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 31 de dezembro de 2005 a 30 de setembro de 2008; Participou, dentro e fora da Instituição, em diversas Comissões, Grupos de Trabalho, Projetos e Programas. Em abril de 2008 foi docente convidado pela Faculdade de Química da URO do URUGUAY nos cursos de pós-graduação em Bioética III e Gestão de Serviço em Farmácia Hospitalar - Nível II, em Montevideo. De 2002 a 2005 - Técnico Superior Principal no HJJF de Beja e CHBA, na área da Gestão de Projetos de Investimentos. Em 2004 e 2005 - Responsável do Gabinete de Projetos como Assessor do Conselho de Administração para o Programa SAÚDE XXI. Nesse mesmo período foi docente do ensino superior na Universidade Moderna - Beja, do 4.º e 5.º ano da Licenciatura em Organização e Gestão de Empresas. De 1990 a 2001 foi Coordenador do Serviço MFR do HJJF em Beja. De 1978 a 1989 exerceu funções na Carreira de Técnico de Diagnóstico e Terapêutica (TDT) no Hospital José Joaquim Fernandes (HJJF) em Beja. Outras Funções: Foi vereador na Câmara Municipal de Beja em 2008 e 2009; É membro da OE, no colégio de Gestão Económica e Financeira, com o n.º 10267. - Foi Patrono da OE (2006 a 2012) para a formação de economistas estagiários. Trabalho relevante - dissertação do mestrado: "O Sistema de Custeio Baseado em Atividades nas Organizações de Saúde".
 
-António Armando Sousa Duarte, natural de Campo de Besteiros, nasceu em 21 de maio de 1968.
+António Armando Sousa Duarte, natural de Campo de Besteiros, nasceu em [data].
 
 É licenciado em Economia e mestre em Gestão de Empresas, com especialização em Marketing, pela Universidade de Évora.
 
@@ -203,7 +203,7 @@ Tem trabalhos ligados à área do empreendedorismo e incubação empresarial e �
 
 Joaquim Manuel Castanho Brissos
 
-Data de nascimento: 24/11/1968
+Data de nascimento: [data]
 
 Estado civil: Casado
 

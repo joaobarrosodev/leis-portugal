@@ -101,7 +101,7 @@ Dados Pessoais:
 
 Nome: Sara Luísa Simões Gameiro de Sousa Figueiredo
 
-Data de nascimento: 2 de outubro de 1978
+Data de nascimento: [data]
 
 Naturalidade: Torres Novas
 

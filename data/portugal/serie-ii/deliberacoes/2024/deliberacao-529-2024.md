@@ -119,7 +119,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota Curricular
 
-Ondina Flora de Jesus Vieira Duarte Gonçalves, nascida em 09 de abril de 1969, em Moçambique.
+Ondina Flora de Jesus Vieira Duarte Gonçalves, nascida em [data], em Moçambique.
 
 Licenciada em Relações Internacionais pela Universidade Lusíada de Lisboa (1999).
 

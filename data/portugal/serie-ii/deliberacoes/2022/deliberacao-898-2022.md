@@ -113,7 +113,7 @@ Síntese curricular
 
 Nome: Lisa Andreia Pereira Ferraz da Costa
 
-Data de nascimento: 30 de maio de 1980
+Data de nascimento: [data]
 
 Naturalidade: Lisboa
 

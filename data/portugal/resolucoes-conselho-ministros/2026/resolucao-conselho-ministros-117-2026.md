@@ -154,7 +154,7 @@ Nota curricular
 
 José Carlos Fernandes de Azevedo Pereira.
 
-Nascido a 23 de setembro de 1969, casado, dois filhos.
+Nascido a [data], casado, dois filhos.
 
 Doutorado em Economia, mestre em Economia Internacional e licenciado em Economia, no Instituto Superior de Economia e Gestão (ISEG), Universidade de Lisboa.
 

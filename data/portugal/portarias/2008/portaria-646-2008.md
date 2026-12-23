@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:454498:por
 title: Portaria n.º 646/2008
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Maria Madalena Luisello Câncio Santarém Matos Gil a zona de caça turística
-  da Herdade da Figueirinha englobando vários prédios rústicos sitos na freguesia de Torrão, município de Alcácer do Sal (processo
-  n.º 4783-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade da Figueirinha englobando vários
+  prédios rústicos sitos na freguesia de Torrão, município de Alcácer do Sal (processo n.º 4783-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -123,7 +122,7 @@ Ouvido o Conselho Cinegético Municipal de Alcácer do Sal:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Maria Madalena Luisello Câncio Santarém Matos Gil, com o número de identificação fiscal 156308690 e sede na Quinta da Granja, Refojos de Riba d'Ave, 4825-310 Santo Tirso, a zona de caça turística da Herdade da Figueirinha (processo n.º 4783-DGRF), englobando vários prédios rústicos sitos na freguesia de Torrão, município de Alcácer do Sal, com a área de 265 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade da Figueirinha (processo n.º 4783-DGRF), englobando vários prédios rústicos sitos na freguesia de Torrão, município de Alcácer do Sal, com a área de 265 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

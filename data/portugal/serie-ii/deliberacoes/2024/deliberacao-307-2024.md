@@ -135,7 +135,7 @@ I - Dados pessoais:
 
 Nome: Fernando José Martins Tavares;
 
-Data de nascimento: 4 de janeiro de 1958.
+Data de nascimento: [data].
 
 II - Habilitações literárias:
 

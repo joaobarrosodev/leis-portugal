@@ -136,7 +136,7 @@ I - Dados pessoais:
 
 Nome - Isabel Alexandra Guerreiro Apolinário;
 
-Data de nascimento - 29 de outubro de 1973.
+Data de nascimento - [data].
 
 II - Formação académica:
 

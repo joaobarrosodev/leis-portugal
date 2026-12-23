@@ -103,7 +103,7 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota Curricular
 
-Paulo Jorge da Silva Antunes, nascido a 12 de agosto de 1976, licenciado em Tecnologias e Sistemas de Informação pela Universidade do Minho.
+Paulo Jorge da Silva Antunes, nascido a [data], licenciado em Tecnologias e Sistemas de Informação pela Universidade do Minho.
 
 É técnico do mapa de pessoal do Instituto Informática (II, I. P.), do Ministério do Trabalho e da Solidariedade Social (MTSSS).
 

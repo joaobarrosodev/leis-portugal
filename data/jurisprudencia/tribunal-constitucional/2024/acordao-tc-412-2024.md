@@ -95,7 +95,7 @@ PRESIDENTE DO TRIBUNAL CONSTITUCIONAL
 
 Pe. PE 2024 - Reunião da escolha dos membros de mesa -freguesia de Airães (E-CNE/2024/9384)
 
-DÉLIO JOSÉ PINTO LOPES DE CARVALHO, Cidadão com o Cartão de Cidadão n.º 03756975, válido até 15/11/2027, e Coordenador no Concelho de Felgueiras do Partido NÓS CIDADÃOS, tendo acionado todos os procedimentos para reverter a deliberação tomada em reunião da escolha dos membros de mesa para a freguesia de Airães, concelho de Felgueiras, e a decisão da reclamação pelo Presidente da Câmara Municipal não ter tido qualquer resposta, vem muito respeitosamente nos termos do artigo 102.º-B, nos 2 e 7, da Lei n.º 28/82 de 15/11, apresentar o respetivo recurso, juntando para o efeito os fundamentos apresentados para a Câmara Municipal, e comunicado à Comissão Nacional de Eleições.
+DÉLIO JOSÉ PINTO LOPES DE CARVALHO, Cidadão com o Cartão de Cidadão n.º [número], válido até [número], e Coordenador no Concelho de Felgueiras do Partido NÓS CIDADÃOS, tendo acionado todos os procedimentos para reverter a deliberação tomada em reunião da escolha dos membros de mesa para a freguesia de Airães, concelho de Felgueiras, e a decisão da reclamação pelo Presidente da Câmara Municipal não ter tido qualquer resposta, vem muito respeitosamente nos termos do artigo 102.º-B, nos 2 e 7, da Lei n.º 28/82 de 15/11, apresentar o respetivo recurso, juntando para o efeito os fundamentos apresentados para a Câmara Municipal, e comunicado à Comissão Nacional de Eleições.
 
 Face ao exposto, pede para que seja ordenado a repetição da reunião para a escolha dos membros de mesa, ou a inclusão do membro para a mesa do representante do NÓS CIDADÃOS que nessa reunião não foi incluído.
 
@@ -117,7 +117,7 @@ Pede Deferimento».
 
 PRESIDENTE DA CÂMARA MUNICIPAL DE FELGUEIRAS
 
-DÉLIO JOSÉ PINTO LOPES DE CARVALHO, com o cartão de cidadão n°. 03756975, vem reclamar das listas aprovadas em reunião de designação dos membros das mesas da Assembleia de voto, realizada em 15 de Maio de 2024 pelas 21h00, na freguesia de Airães, concelho de Felgueiras, o que o faz nos seguintes termos e fundamentos:
+DÉLIO JOSÉ PINTO LOPES DE CARVALHO, com o cartão de cidadão n°. [número], vem reclamar das listas aprovadas em reunião de designação dos membros das mesas da Assembleia de voto, realizada em 15 de Maio de 2024 pelas 21h00, na freguesia de Airães, concelho de Felgueiras, o que o faz nos seguintes termos e fundamentos:
 
 1. Para a referida reunião na impossibilidade da presença do coordenador concelhio pelo motivo de se encontrar numa outra reunião na união das freguesias de Margaride (Santa Eulália), Várzea, Lagares, Varziela e Moure, credenciou para representante do partido "NÓS CIDADÃOS" para a reunião, para a designação dos membros da mesa das Assembleias de voto da freguesia de Airães, que eram compostas por duas mesas, o cidadão Joaquim Aurélio Lopes Teixeira.
 

@@ -115,7 +115,7 @@ Identificação:
 
 Nome: Maurício Loureiro Alexandre.
 
-Data de Nascimento: 13 de Outubro de 1975.
+Data de Nascimento: [data].
 
 Formação académica:
 

@@ -95,7 +95,7 @@ Nota relativa ao currículo académico e profissional
 
 Nome - Pedro Manuel da Costa Frazão de Faria.
 
-Data de Nascimento - 10 de setembro de 1963.
+Data de Nascimento - [data].
 
 Habilitações Académicas - Licenciatura em Línguas e Literaturas Modernas - Estudos Franceses e Ingleses.
 

@@ -103,7 +103,7 @@ Por delegação de competências, ao abrigo da [Deliberação n.º 445/2024](htt
 
 Nome: Paulo Miguel de Carvalho Sucena;
 
-Data de nascimento: 5 de agosto de 1963;
+Data de nascimento: [data];
 
 Naturalidade: Águeda;
 

@@ -207,7 +207,7 @@ Dados pessoais:
 
 Nome: Paulo Diogo Silva Ferreira Pacheco Lourenço
 
-Data de nascimento: 26 de dezembro de 1990
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 
@@ -243,7 +243,7 @@ Dados pessoais:
 
 Nome: Ana Rita Ferreira Branco
 
-Data de nascimento: 29 de abril de 1980
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

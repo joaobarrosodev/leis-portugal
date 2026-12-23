@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome: Margarida Rosa Pereira Forjaz Henriques Luís.
 
-Data de nascimento: 18 de Março de 1962.
+Data de nascimento: [data].
 
 II - Habilitações literárias
 

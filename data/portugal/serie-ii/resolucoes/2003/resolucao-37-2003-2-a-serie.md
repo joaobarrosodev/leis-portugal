@@ -125,7 +125,7 @@ Nota curricular
 
 António José Teixeira Souta.
 
-Data de nascimento - 4 de Fevereiro de 1950.
+Data de nascimento - [data].
 
 Habilitações literárias - Engenharia Electrotécnica, ramo de Telecomunicação e Electrónica (IST).
 

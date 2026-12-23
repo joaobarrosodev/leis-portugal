@@ -116,9 +116,9 @@ Nome - José Eduardo Guedes Gomes Saavedra.
 
 Bilhete de identidade - 3453269, passado pelo arquivo de Aveiro, válido até 11 de Dezembro de 2010.
 
-Contribuinte n.º 174996268.
+Contribuinte n.º [número].
 
-Data de nascimento - 23 de Agosto de 1957.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Engenharia Geográfica com 13 valores.
 

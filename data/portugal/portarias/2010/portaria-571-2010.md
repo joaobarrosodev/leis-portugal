@@ -4,9 +4,8 @@ id: pt:dre:334093:por
 title: Portaria n.º 571/2010
 short_title: null
 summary: Extingue a zona de caça associativa da Herdade do Peral de Cima (processo n.º 2430-AFN) e concessiona a zona de caça
-  turística da Herdade do Bodial da Rainha, por um período de seis anos, a Felisberto Inácio Borda de Água Santos, constituída
-  pelos prédios rústicos denominados Bodial de Rainha e Herdade da Murteira, sitos nas freguesias de Arraiolos e São Pedro
-  da Gafanhoeira, município de Arraiolos (processo n.º 5487-AFN)
+  turística da Herdade do Bodial da Rainha, por um período de seis anos, a [nome], constituída pelos prédios rústicos denominados
+  Bodial de Rainha e Herdade da Murteira, sitos nas freguesias de [nome], município de Arraiolos (processo n.º 5487-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -120,7 +119,7 @@ As Portarias n.os [752/2000](https://diariodarepublica.pt/dr/detalhe/portaria/75
 
 Considerando que a entidade concessionária manifestou junto da administração a vontade expressa de não requerer a renovação da zona de caça em causa no termo do prazo respectivo e que, nos termos da alínea d) do n.º 1 do artigo 50.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com a actual redacção, tal facto acarreta a sua caducidade;
 
-Considerando que, para terrenos abrangidos pela mencionada zona de caça, foi requerida a concessão de uma zona de caça turística a favor de Felisberto Inácio Borda de Água Santos;
+Considerando que, para terrenos abrangidos pela mencionada zona de caça, foi requerida a concessão de uma zona de caça turística a favor de [nome];
 
 Considerando que, nos termos do n.º 2 do citado artigo 50.º da citada legislação, a extinção da zona de caça só produz efeitos com a publicação da respectiva portaria:
 
@@ -134,7 +133,7 @@ Cumpridos os preceitos legais e com fundamento no disposto na alínea a) do arti
 
 ###### Artigo 2.º — Concessão
 
-É concessionada a zona de caça turística da Herdade do Bodial da Rainha (processo n.º 5487AFN), por um período de seis anos, renovável automaticamente por um único e igual período, a Felisberto Inácio Borda de Água Santos, com o número de identificação fiscal 109689828 e sede social na Rua de 25 de Abril, 60, 7040 Sabugueiro, constituída pelos prédios rústicos denominados Bodial de Rainha e Herdade da Murteira, sitos nas freguesias de Arraiolos e São Pedro da Gafanhoeira, ambas do município de Arraiolos, com a área total de 401 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Herdade do Bodial da Rainha (processo n.º 5487AFN), por um período de seis anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede social na [morada], constituída pelos prédios rústicos denominados Bodial de Rainha e Herdade da Murteira, sitos nas freguesias de [nome], ambas do município de Arraiolos, com a área total de 401 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 3.º — Efeitos da sinalização
 

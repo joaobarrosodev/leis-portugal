@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus
 
 Acordam no Tribunal Constitucional:
 
-Nestes autos de recurso de constitucionalidade em que é recorrente o Ministério Público e recorrido A., residente na Rua do …, Suzão, Valongo:
+Nestes autos de recurso de constitucionalidade em que é recorrente o Ministério Público e recorrido A., residente na [morada]
 
 Considerando que a decisão recorrida proveio de tribunal singular e que só por lapso manifesto se identificou a mesma, na parte decisória do acórdão n.º 10/89, como se fosse decisão de tribunal colectivo;
 

@@ -150,7 +150,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Júlio Paulo Candeias Pedro, nascido em 7 de julho de 1969.
+Júlio Paulo Candeias Pedro, nascido em [data].
 
 Formação Académica e Profissional: Licenciatura em Gestão de Recursos Humanos pela Universidade Lusófona, em 1999; Especialização em Administração Hospitalar na ENSP em 2002; PADIS - Programa de Alta Direção de Instituições de Saúde na AESE, em 2008; Mastering Health Care Finance - International Executive Program, realizado pela Univertsité Lausanne/Harvard Medical School/Hospital Geral de Santo António em 2007; Curso de Enfermagem Geral pela Escola Superior de Enfermagem de Artur Ravara, de 1988 a 1991.
 

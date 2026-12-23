@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: Rui Manuel Granja Alves
 
-Data de nascimento: 03.07.1967
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

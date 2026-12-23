@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:602684:por
 title: Portaria n.º 40/2009
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Maria Leonor Sttau Silva Monteiro a zona de caça turística da Corte Condessa,
-  englobando vários prédios rústicos sitos na freguesia de Quintos, município de Beja (processo n.º 4910-AFN)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Corte Condessa, englobando vários prédios
+  rústicos sitos na freguesia de Quintos, município de Beja (processo n.º 4910-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Beja:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, a Maria Leonor Sttau Silva Monteiro, com o número de identificação fiscal 133922260 e sede na Rua da Junqueira, 380, 1300-340 Lisboa, a zona de caça turística da Corte Condessa (processo n.º 4910-AFN), englobando vários prédios rústicos sitos na freguesia de Quintos, município de Beja, com a área de 1200 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Corte Condessa (processo n.º 4910-AFN), englobando vários prédios rústicos sitos na freguesia de Quintos, município de Beja, com a área de 1200 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A concessão de terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até ao máximo de 10 % da área total da zona de caça.
 

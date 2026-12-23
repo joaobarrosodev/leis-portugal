@@ -399,7 +399,7 @@ Pedido de Exercício de Funções em Teletrabalho em Regime Esporádico/Ocasiona
 
 Entre a
 
-Comunidade Intermunicipal do Médio Tejo, pessoa coletiva n.º 502106506, com sede em Convento de São Francisco, Av. General Bernardo Faria, Tomar, aqui representada por Victor Miguel Martins Arnaut Pombeiro, na qualidade de Secretário Executivo, titular do Cartão do Cidadão n.º 08446449 6ZX1, com competências delegadas para o efeito, doravante designado por Entidade Empregadora; e
+Comunidade Intermunicipal do Médio Tejo, pessoa coletiva n.º 502106506, com sede em Convento de São Francisco, Av. General Bernardo Faria, Tomar, aqui representada por Victor Miguel Martins Arnaut Pombeiro, na qualidade de Secretário Executivo, titular do Cartão do Cidadão n.º [número], com competências delegadas para o efeito, doravante designado por Entidade Empregadora; e
 
 XXXXXXXXXXXXXX, portador/a do Cartão de Cidadão n.º XXXXXXXX, válido até XXXXXXX, contribuinte fiscal n.º XXXXXXXX, residente em XXXXXXXXXXXXXXXXXXX, doravante designado por Trabalhador/a.
 

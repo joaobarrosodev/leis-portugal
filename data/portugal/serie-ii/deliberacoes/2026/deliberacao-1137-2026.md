@@ -119,7 +119,7 @@ Dados Pessoais:
 
 Nome: Diogo Filipe Nunes do Espírito Santo.
 
-Data de Nascimento: 24-04-1989.
+Data de Nascimento: [data].
 
 Habilitações Académicas:
 
@@ -143,7 +143,7 @@ Dados Pessoais:
 
 Nome: Margarida Rodrigues Camacho.
 
-Data de Nascimento: 08/09/1995.
+Data de Nascimento: [data].
 
 Habilitações Académicas:
 
@@ -169,7 +169,7 @@ Dados Pessoais:
 
 Nome: Paulo Diogo Ferreira.
 
-Data de Nascimento: 24-04-1998.
+Data de Nascimento: [data].
 
 Habilitações Académicas:
 

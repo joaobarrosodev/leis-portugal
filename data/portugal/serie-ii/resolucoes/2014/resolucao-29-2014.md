@@ -156,7 +156,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Miguel Oliveira da Silva
 
-Nascido a 20 de outubro de 1952
+Nascido a [data]
 
 Educação e formação
 

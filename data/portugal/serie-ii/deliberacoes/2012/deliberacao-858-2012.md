@@ -129,7 +129,7 @@ Súmula curricular
 
 Nome: Pedro Henrique Pires Lavinha.
 
-Data de nascimento: 24 de abril de 1976.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

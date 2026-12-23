@@ -85,7 +85,7 @@ validation:
 
 Declaração de rectificação n.º 160/2011
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 250, de 28 de Dezembro de 2010, o despacho (extracto) n.º 19 198/2010, rectifica-se, para os devidos efeitos, que onde se lê «Data de Nascimento: 9 de Março de 196» deve ler-se «Data de nascimento: 9 de Março de 1969».
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 250, de 28 de Dezembro de 2010, o despacho (extracto) n.º 19 198/2010, rectifica-se, para os devidos efeitos, que onde se lê «Data de Nascimento: 9 de Março de 196» deve ler-se «Data de nascimento: [data]».
 
 2011, Janeiro, 04. - A Administradora, Maria Helena Fonseca Agostinho Freixinho.
 

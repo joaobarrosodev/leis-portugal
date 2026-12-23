@@ -179,7 +179,7 @@ Frequenta o programa Doctor in Business Administration do ISCTE.
 
 ## ANEXO II — Nota curricular de Carla Sofia Baptista Reis Santos
 
-Data de Nascimento: 13 de Agosto de 1969
+Data de Nascimento: [data]
 
 I - Habilitações literárias:
 
@@ -221,7 +221,7 @@ Curso «Legal Advisers Induction Course», promovido pelo Conselho da União Eur
 
 ## ANEXO III — Nota curricular de Sara Lourenço Fernandes Duarte
 
-Data de nascimento: 17 de Agosto de 1975.
+Data de nascimento: [data].
 
 I - Percurso académico:
 

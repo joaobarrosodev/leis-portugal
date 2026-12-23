@@ -115,7 +115,7 @@ Dr. António Manuel Maldonado Gonelha.
 
 Curriculum vitae de Carlos da Silva Costa
 
-I - Naturalidade - nascido em 3 de Novembro de 1949 na freguesia de Cesar, concelho de Oliveira de Azeméis.
+I - Naturalidade - nascido em [data] na freguesia de Cesar, concelho de Oliveira de Azeméis.
 
 É casado e tem dois filhos.
 
@@ -157,7 +157,7 @@ De 1973 a 1986 - docente da Faculdade de Economia do Porto.
 
 Curriculum vitae
 
-Elementos pessoais - Vítor Manuel Lopes Fernandes, nascido em Lisboa em 13 de Novembro de 1963, casado.
+Elementos pessoais - Vítor Manuel Lopes Fernandes, nascido em Lisboa em [data], casado.
 
 Habilitações literárias:
 

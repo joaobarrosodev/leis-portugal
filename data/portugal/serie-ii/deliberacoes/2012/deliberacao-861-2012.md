@@ -129,7 +129,7 @@ Súmula Curricular
 
 Nome: Maria Teresa de Luna Caldeira Schiappa de Campos.
 
-Data de nascimento: 15 de outubro de 1966.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

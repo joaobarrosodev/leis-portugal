@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:538469:por
 title: Portaria n.º 800/2006
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Cremilde Natália Garrido de Brito Paes a zona de caça turística dos Castelejos
-  e anexas, englobando vários prédios rústicos sitos na freguesia de São Marcos da Ataboeira, município de Castro Verde, e
-  na freguesia de Alcaria Ruiva, município de Mértola (processo n.º 4341-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística dos Castelejos e anexas, englobando vários
+  prédios rústicos sitos na freguesia de São Marcos da Ataboeira, município de Castro Verde, e na freguesia de Alcaria Ruiva,
+  município de Mértola (processo n.º 4341-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -115,7 +115,7 @@ Ouvidos os Conselhos Cinegéticos Municipais de Castro Verde e de Mértola:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um período igual, a Cremilde Natália Garrido de Brito Paes, com o número de pessoa colectiva 142226831, com sede na Avenida de Fialho de Almeida, 38, 7800 Beja, a zona de caça turística dos Castelejos e anexas (processo n.º 4341-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Marcos da Ataboeira, município de Castro Verde, com a área de 475 ha, e na freguesia de Alcaria Ruiva, município de Mértola, com a área de 92 ha, o que perfaz o total de 567 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um período igual, a [nome], com o número de pessoa colectiva [número], com sede na [morada], a zona de caça turística dos Castelejos e anexas (processo n.º 4341-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Marcos da Ataboeira, município de Castro Verde, com a área de 475 ha, e na freguesia de Alcaria Ruiva, município de Mértola, com a área de 92 ha, o que perfaz o total de 567 ha.
 
 2.º A concessão de alguns terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até um máximo de 10% da área total da zona de caça.
 

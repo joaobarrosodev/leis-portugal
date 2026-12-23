@@ -153,13 +153,13 @@ Presidência do Conselho de Ministros, 21 de junho de 2018. - O Primeiro-Ministr
 
 ## ANEXO — Notas curriculares
 
-Maria Margarida Torres de Ornelas nasceu no Porto, a 1 de abril de 1973. Licenciada em Direito, Universidade de Coimbra, 1996. Em 1998 concluiu o Curso de Administração Hospitalar, ENSP-UNL; em 2010, Curso de Formação Profissional de Qualificação de Auditores Internos da Qualidade; em 2013, Programa de Alta Direção de Instituições de Saúde, AESE.
+Maria Margarida Torres de Ornelas nasceu no Porto, a [data]. Licenciada em Direito, Universidade de Coimbra, 1996. Em 1998 concluiu o Curso de Administração Hospitalar, ENSP-UNL; em 2010, Curso de Formação Profissional de Qualificação de Auditores Internos da Qualidade; em 2013, Programa de Alta Direção de Instituições de Saúde, AESE.
 
 Iniciou funções como administradora hospitalar no Hospital S. Sebastião, Santa Maria da Feira, no período entre julho de 1998 e janeiro de 1999, preparando a abertura do hospital e sendo responsável pelo Serviço de Gestão de Recursos Humanos. Integrou a Direção do Centro de Responsabilidade Médico deste hospital, de janeiro de 1999 a novembro de 2002, sendo ainda responsável por vários serviços de gestão e logística. Foi integrada no quadro único de administradores hospitalares a 1 de fevereiro de 2002. Em dezembro de 2002 passou a exercer funções de Direção no Centro de Responsabilidade Cirúrgico e responsável do Serviço de Esterilização. Colaborou, em 2009, no processo de constituição do Centro Hospitalar de Entre o Douro e Vouga, E. P. E. Vogal Executivo do Conselho de Administração deste Centro Hospitalar de 29 de março de 2012 até ao presente. Até 19 de fevereiro de 2015, funções de Direção do Centro de Responsabilidade Cirúrgico, Coordenação da Unidade Local de Gestão de Inscritos para Cirurgia, responsável pelos: Gabinete Apoio Jurídico, Serviços de Aprovisionamento, Higiene/Limpeza, Esterilização. Desde 20 de fevereiro de 2015, coordena e realiza a gestão dos Centros de Responsabilidade Cirúrgico, Anestesia, Emergência, Cuidados Intensivos e Serviços de Gestão de: Recursos Humanos, Doentes e Arquivo Clínico. Coordenadora da Unidade Local Gestão do Acesso e Grupo de Gestão da Atividade do Bloco. Representante do Conselho da Comunidade. Acompanhamento Geral do Hospital S. J. Madeira.
 
 Outras atividades: membro de Comissão de Ética; foi docente convidada; orientadora de estágios e trabalhos; arguente de projeto de investigação (ENSP); colaborou com a Faculdade de Economia de Coimbra em estudo de satisfação de profissionais (2000), com o Observatório Português de Sistemas de Saúde em seminário (2001); membro de grupo de trabalho destinado à análise, revisão e implementação da Carreira de Administração Hospitalar (Despacho n.º 13585-A/2016, 10 de novembro); participou como perita em Urgências Hospitalares em Técnica Grupo Nominal (2017); interlocutora do Programa Intercâmbio HOPE; foi membro da comissão negociadora (como representante de hospitais EPE) no processo de negociação coletiva das carreiras do regime geral; membro do Conselho de Peritos da Academia APAH e de grupo de trabalho para desenvolvimento do código de ética dos administradores hospitalares.
 
-Ana Filipa Horta de Oliveira Cardoso Pais nasceu a 29 de dezembro de 1975, em Coimbra. Licenciada em Medicina pela Faculdade de Medicina da Universidade de Coimbra em 2000. «Certificate of Competence in Breast Cancer Programme» da Universidade de Ulm e da European School of Oncology em 2016.
+Ana Filipa Horta de Oliveira Cardoso Pais nasceu a [data], em Coimbra. Licenciada em Medicina pela Faculdade de Medicina da Universidade de Coimbra em 2000. «Certificate of Competence in Breast Cancer Programme» da Universidade de Ulm e da European School of Oncology em 2016.
 
 Internato Complementar de Oncologia Médica no Instituto Português de Oncologia de Coimbra, Francisco Gentil, E. P. E. (IPOCFG, E. P. E.). Assistente de Oncologia Médica no IPOCFG, E. P. E., desde 2009. Procedimento Concursal Nacional para Habilitação ao Grau de Consultor em 2017.
 
@@ -181,7 +181,7 @@ Investigadora principal e coinvestigadora de ensaios clínicos.
 
 Palestras e moderação de mesas em reuniões do âmbito da Oncologia. Atividade formativa em diferentes cursos e formações.
 
-Luís Miguel Santos Filipe, nascido a 7 de agosto de 1972.
+Luís Miguel Santos Filipe, nascido a [data].
 
 Habilitações literárias e profissionais:
 
@@ -191,7 +191,7 @@ Experiência profissional:
 
 Estagiou em Itália no Departamento Financeiro da Assicurazioni Generali. De 06/1997 a 12/1997 foi formador de informática no Centro de Estudos do Norte. De 01/1998 a 03/2002 foi Diretor de Marketing da empresa Larus - mobiliário urbano. De 10/2002 a 12/2005 foi Financeiro no Departamento de Sistemas de Informação da REN - Rede Elétrica Nacional. De 12/2005 a 07/2007 foi Vogal do Conselho de Administração da FDTI - Fundação para a Divulgação das Tecnologias de Informação, tendo assumido os pelouros do Departamento Administrativo e Financeiro, Departamento de Sistemas de Informação, Programa de Prospeção e Negócios e Programa Qualidade. De 08/2007 a 12/2008 foi Presidente do Conselho de Administração da FDTI, tendo assumido os pelouros do Departamento Administrativo e Financeiro, Programa Prospeção e Negócios, Programa Comunicação e Imagem e Programa Rede. De 12/2008 a 12/2010 foi Vogal do Conselho Diretivo do IFAP - Instituto de Financiamento da Agricultura e Pescas, tendo assumido os pelouros do Departamento de Sistemas de Informação, Gabinete de Auditoria e Gabinete de Inovação e Qualidade. De 01/2011 a 07/2012 foi Assessor na Direção de Contabilidade e Serviços Administrativos da REN Serviços (serviços partilhados do Grupo) acompanhando os processos concursais de aquisição de serviços. De 07/2012 a 06/2018, responsável pela Área de Serviços Gerais da REN Serviços assegurando a gestão da carteira de seguros, frota automóvel, comunicações móveis, contrato de resíduos valorizáveis, secretaria-geral e arquivo.
 
-Maria do Rosário Simões Rodrigues Velez Reis nasceu em Coimbra, em 28 de julho de 1969.
+Maria do Rosário Simões Rodrigues Velez Reis nasceu em Coimbra, em [data].
 
 Formação académica e profissional:
 
@@ -225,7 +225,7 @@ Foi gestora da qualidade de diversos manuais da qualidade, cujos serviços obtiv
 
 António João Mendes Moreira
 
-Data de nascimento: 30 de agosto de 1968.
+Data de nascimento: [data].
 
 Naturalidade: Coimbra.
 

@@ -104,7 +104,7 @@ Ao abrigo do n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepubli
 
 Nota curricular
 
-Nuno Alexandre Veloso Ferrer Zulmiro, nascido a 09 de abril de 1973.
+Nuno Alexandre Veloso Ferrer Zulmiro, nascido a [data].
 
 Habilitações académicas:
 

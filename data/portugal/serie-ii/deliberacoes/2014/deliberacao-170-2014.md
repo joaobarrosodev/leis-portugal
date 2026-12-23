@@ -119,7 +119,7 @@ I - Dados pessoais
 
 Nome: Maria de Fátima Almeida Costa Justino de Abreu
 
-Data de nascimento: 6 de dezembro de 1949
+Data de nascimento: [data]
 
 II - Habilitações Literárias:
 

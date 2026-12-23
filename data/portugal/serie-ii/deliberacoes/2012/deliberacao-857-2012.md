@@ -129,7 +129,7 @@ Súmula curricular
 
 Nome: Luís Alberto Rodrigues Alves Meira
 
-Data de nascimento: 9 de junho de 1967.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

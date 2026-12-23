@@ -132,7 +132,7 @@ Presidência do Conselho de Ministros, 1 de agosto de 2019. - Pelo Primeiro-Mini
 
 ## ANEXO — Notas curriculares
 
-Joaquim Manuel Araújo Barbosa, nascido a 12 de junho de 1965, natural da freguesia de Viatodos, concelho de Barcelos.
+Joaquim Manuel Araújo Barbosa, nascido a [data], natural da freguesia de Viatodos, concelho de Barcelos.
 
 Formação Académica:
 
@@ -156,7 +156,7 @@ Formação Complementar:
 
 Participou em diversas ações de formação, programas e cursos no âmbito da saúde e gestão hospitalar; foi formador em diversas ações de formação em saúde e gestão hospitalar.
 
-Marta Cristina Marques Gomes, nascida a 31 de maio de 1963
+Marta Cristina Marques Gomes, nascida a [data]
 
 Licenciatura em Medicina pela Faculdade de Medicina Universidade do Porto em 1987
 
@@ -170,7 +170,7 @@ Primeira coordenadora da VMER do Hospital SMM Barcelos
 
 Olívia Maria da Silva Lopes
 
-Nascida em 11 de maio de 1979, na Freguesia de Chorente, Concelho de Barcelos.
+Nascida em [data], na Freguesia de Chorente, Concelho de Barcelos.
 
 Formação Académica:
 
@@ -194,7 +194,7 @@ Outras Atividades:
 
 No âmbito dos cargos de gestão intermédia que ocupou, integrou diversos grupos de trabalho e comissões intra-hospitalares, bem como júris de concursos de aquisição de bens, serviços e obras públicas.
 
-Manuel Joaquim de Brito Passos, natural de Friestas-Valença, nascido a 9 de março de 1964
+Manuel Joaquim de Brito Passos, natural de Friestas-Valença, nascido a [data]
 
 Formação Académica:
 

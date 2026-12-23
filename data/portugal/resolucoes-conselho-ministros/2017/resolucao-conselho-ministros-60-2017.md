@@ -123,7 +123,7 @@ Presidência do Conselho de Ministros, 30 de março de 2017. - O Primeiro-Minist
 
 ## ANEXO — Notas curriculares
 
-António Maria Vieira Pires. Nascido em Vendas Novas, Alto Alentejo, em 18/03/1950. Concluiu a licenciatura em Medicina, em 1976, na Faculdade de Medicina de Lisboa.
+António Maria Vieira Pires. Nascido em Vendas Novas, Alto Alentejo, em [data]. Concluiu a licenciatura em Medicina, em 1976, na Faculdade de Medicina de Lisboa.
 
 Médico policlínico no centro de saúde de Penamacor, de janeiro a setembro de 1977. Concluiu o internato geral em 1978, no Hospital Distrital de Castelo Branco. Efetuou serviço médico à periferia em 1979. Cumpriu o Serviço Militar Obrigatório, como médico, entre 1979 e 1980.
 
@@ -147,7 +147,7 @@ Frequentou, em 2013, o XVII Programa de Alta Direção de Instituições de Saú
 
 Publicou vários trabalhos, nas áreas de saúde pública e da saúde infantil.
 
-Maria Eugénia Monteiro André, nascida a 3 de novembro de 1964. Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Coimbra (1988). Internato geral no Hospital Distrital de Aveiro (1989-1990). Internato complementar de Medicina Interna no subgrupo hospitalar Capuchos/Desterro (1991-1996).
+Maria Eugénia Monteiro André, nascida a [data]. Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Coimbra (1988). Internato geral no Hospital Distrital de Aveiro (1989-1990). Internato complementar de Medicina Interna no subgrupo hospitalar Capuchos/Desterro (1991-1996).
 
 Grau de assistente de Medicina Interna (1996). Provimento para assistente hospitalar de Medicina Interna no Hospital Distrital do Fundão (1997). Grau de consultor em Medicina Interna (2006). Assistente hospitalar graduada sénior de Medicina Interna desde 2014.
 
@@ -165,7 +165,7 @@ Professora Associada Convidada da Faculdade de Ciências da Saúde da Universida
 
 Integrou a organização de diversos eventos, tendo participado em reuniões científicas e publicações nas áreas da Medicina Interna e da Medicina Intensiva. Participou em vários júris de avaliação e/ou provimento, na qualidade de presidente ou vogal.
 
-Catarina Maria Alves Arizmendi Filipe, nascida a 02 de fevereiro de 1978 e natural de Lisboa.
+Catarina Maria Alves Arizmendi Filipe, nascida a [data] e natural de Lisboa.
 
 Licenciada em Direito (Universidade Lusíada de Lisboa - 1998-2003), especialista em Administração Hospitalar (XXXV CEAH da Escola Nacional de Saúde Pública - 2005-2007)
 
@@ -183,7 +183,7 @@ Técnica Superior no Gabinete Jurídico e Contencioso, Centro de Medicina de Rea
 
 Responsável pelo Projeto BPAI - Banco de Produtos de Apoio para a Inclusão, projeto vencedor de uma menção honrosa atribuída pelo Prémio BPI Capacitar 2001.
 
-José Valdemar da Silva Rodrigues, nascido a 30 de setembro de 1974, em Castelo Branco.
+José Valdemar da Silva Rodrigues, nascido a [data], em Castelo Branco.
 
 Habilitações Académicas:
 

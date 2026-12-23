@@ -117,7 +117,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 Anabela Campos Freitas
 
-Nascida aos 23 de setembro de 1977, em Lisboa.
+Nascida aos [data], em Lisboa.
 
 14.02.2022 - Licenciada em Ciências Sociais.
 

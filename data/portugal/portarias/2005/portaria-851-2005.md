@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:150729:por
 title: Portaria n.º 851/2005
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Francisco de Almeida Franco Frazão a zona de caça turística da Barroca da
-  Figueira (processo n.º 4028-DGRF), englobando vários prédios rústicos sitos na freguesia e município de Idanha-a-Nova
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Barroca da Figueira (processo n.º 4028-DGRF),
+  englobando vários prédios rústicos sitos na freguesia e município de Idanha-a-Nova
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -116,7 +116,7 @@ Ouvido o Conselho Cinegético Municipal de Idanha-a-Nova:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, a Francisco de Almeida Franco Frazão, com o número de identificação fiscal 114649146 e sede na Avenida de Nuno Álvares, 6, 1.º, direito, 6000-083 Castelo Branco, a zona de caça turística da Barroca da Figueira (processo n.º 4028-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Idanha-a-Nova, com a área de 633 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Barroca da Figueira (processo n.º 4028-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Idanha-a-Nova, com a área de 633 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

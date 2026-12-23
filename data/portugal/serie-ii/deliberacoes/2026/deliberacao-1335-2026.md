@@ -182,7 +182,7 @@ Notas curriculares
 
 Ana Paula Andrade Ferreira
 
-Nascida a 20 de maio de 1964.
+Nascida a [data].
 
 Licenciada em Ciências Sociais, variante Psicologia Social, pela Universidade Aberta.
 
@@ -206,7 +206,7 @@ De novembro de 2023 até à presente data Coordenadora do Núcleo de Gestão do 
 
 Maria do Céu Pereira Castro
 
-Nascida a 25 de novembro de 1972.
+Nascida a [data].
 
 Licenciada em Gestão de Recursos Humanos e Psicologia do Trabalho, pelo Instituto Superior de Línguas e Administração de Gaia, em 1999.
 
@@ -226,7 +226,7 @@ De 22 de maio de 2025 a 14 de outubro de 2026, exerceu o cargo de Coordenadora d
 
 Lígia Angélica Ferreirinha Eiras
 
-Nascida em 13 de fevereiro de 1985.
+Nascida em [data].
 
 Licenciada em História pela Faculdade de Letras da Universidade do Porto.
 
@@ -246,7 +246,7 @@ Exerce funções na Administração Pública desde julho de 2012 e integra o IEF
 
 Paula Maria de Araújo Monteiro
 
-Nascida a 01 de setembro de 1970.
+Nascida a [data].
 
 Licenciada em Contabilidade e Finanças Públicas, pelo Instituto Politécnico do Cávado e do Ave, concluída em 2000.
 
@@ -300,7 +300,7 @@ Desde outubro de 2025, exerce funções de Coordenador do Núcleo de Gestão do 
 
 Mário Nuno Mano Maciel
 
-Nascido a 18 de dezembro 1979.
+Nascido a [data].
 
 Licenciado em Administração Pública pela Universidade do Minho, onde concluiu também uma Especialização em Gestão Pública e Políticas Públicas e o Programa de Formação em Gestão Pública (FORGEP).
 
@@ -348,7 +348,7 @@ De 1980 a 1985, exerceu funções docentes no ensino secundário nas disciplinas
 
 Sónia Adelaide Teixeira Magalhães
 
-Nascida em Amarante em 19 de agosto de 1983.
+Nascida em Amarante em [data].
 
 É licenciada em Gestão pela Universidade de Trás-os-Montes e Alto Douro.
 
@@ -362,7 +362,7 @@ Participou em diversos projetos no âmbito do IEFP, destacando-se a participaç�
 
 Maria de Lurdes Lopes Pinheiro
 
-Nascida a 7 de dezembro de 1972, em Ponte de Lima.
+Nascida a [data], em Ponte de Lima.
 
 Licenciada em Organização e Gestão de Empresas (1990/1995) pela Universidade Moderna - Porto. Curso FORGEP - Programa de Formação Gestão Pública, INA (2012/2013).
 
@@ -380,7 +380,7 @@ César Paulo Oliveira Ferreira
 
 Nacionalidade: Portuguesa.
 
-Data de Nascimento: 25/11/1977
+Data de Nascimento: [data]
 
 Habilitações Académicas:
 
@@ -404,7 +404,7 @@ Benjamim Fidalgo Constante
 
 Nacionalidade: Portuguesa.
 
-Data de Nascimento: 03/08/1972.
+Data de Nascimento: [data].
 
 Habilitações Académicas:
 
@@ -426,7 +426,7 @@ Entre março/94 a dezembro/98, em Funções de Técnico de Informática na ANCOT
 
 Isabel Teresa Ferreira Pereira
 
-Nascida a 25 de agosto de 1971.
+Nascida a [data].
 
 Licenciada em Sociologia, pela Universidade Aberta, em 2013.
 
@@ -450,7 +450,7 @@ Desde 1 de março de 2024, exerce funções de Coordenadora de Núcleo, do Núcl
 
 Rosa Branca Gomes da Costa
 
-Nascida a 6 de fevereiro de 1967.
+Nascida a [data].
 
 Licenciada em Psicologia, pela Faculdade de Psicologia do Porto, em 1990.
 
@@ -468,7 +468,7 @@ Desde agosto de 2018, Coordenadora de Núcleo, do Núcleo de Gestão do Mercado 
 
 Carolina Vieira Pinto
 
-Natural de Santa Maria da Feira, nascida a 6 de março de 1990.
+Natural de Santa Maria da Feira, nascida a [data].
 
 Licenciada em Serviço Social, pela Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra, em fevereiro de 2012.
 
@@ -486,7 +486,7 @@ Desde abril de 2024, exerce igualmente funções de Tesoureira e desde junho de 
 
 José Manuel Rodrigues Baptista
 
-Data de Nascimento: 12 de dezembro de 1974.
+Data de Nascimento: [data].
 
 Habilitações Académicas e Certificações:
 
@@ -534,7 +534,7 @@ Gestão Organizacional e Comportamental: Formação contínua no Sistema de Aval
 
 Sheila Pereira de Oliveira Pereira
 
-Nascida em 14 de janeiro de 1973.
+Nascida em [data].
 
 Habilitações académicas e formação complementar:
 
@@ -582,7 +582,7 @@ De novembro de 1996 a novembro de 1997 foi responsável pelo Gabinete de Estudos
 
 Marco Paulo Bezerra Miranda
 
-Data de nascimento: 26/05/1976.
+Data de nascimento: [data].
 
 Habilitações:
 
@@ -658,7 +658,7 @@ Coordenador Técnico do ATB do Centro de Emprego e Formação Profissional de Vi
 
 Viviana Patrocínia Sarmento Pinto Machado
 
-Nascida em 19 de agosto de 1976.
+Nascida em [data].
 
 Licenciada em Engenharia Agronómica e detentora do Diploma de Especialização em Gestão, ramo de Gestão Pública, pela Universidade de Trás-os-Montes e Alto Douro.
 
@@ -682,7 +682,7 @@ Ao longo do seu percurso profissional frequentou diversas ações de formação 
 
 Sofia Trindade Fernandes de Lucena
 
-Nasceu a 25 de março de 1972, em França.
+Nasceu a [data], em França.
 
 No ano de 1996 licenciou-se em Psicologia pela Faculdade de Psicologia e Ciências da Educação da Universidade do Porto.
 
@@ -708,7 +708,7 @@ Nomeada em regime de substituição como Coordenadora do Centro de emprego de La
 
 Paula Maria Costa Romão
 
-Nascida a 18 de janeiro de 1969 na República Centro Africana, com nacionalidade portuguesa.
+Nascida a [data] na República Centro Africana, com nacionalidade portuguesa.
 
 Habilitações:
 
@@ -746,7 +746,7 @@ Representante do IEFP, I. P. - Serviço de Emprego de Mirandela, no Núcleo Loca
 
 Judite Maria Paulos Lino
 
-Data de nascimento: 28/12/1970 Formação Académica:
+Data de nascimento: [data] Formação Académica:
 
 Licenciatura em Psicologia pela Universidade Pontifícia de Salamanca, com equivalência ao grau de licenciada pela Universidade do Porto, conclusão em 1998.
 
@@ -776,7 +776,7 @@ Interlocutora local do IEFP, I. P., no atendimento de Vítimas de Violência Dom
 
 Maria Nazaré Bonifácio Rodrigues Paquete
 
-Nascida em 18 de junho de 1974.
+Nascida em [data].
 
 Bacharel em Contabilidade e Administração e Licenciada em Contabilidade pelo Instituto Politécnico de Bragança.
 
@@ -802,7 +802,7 @@ Frequentou várias ações de formação complementar nas áreas Administrativa 
 
 Artur Manuel Fonseca Salgado
 
-Nasceu em 4 de outubro de 1962.
+Nasceu em [data].
 
 É natural do concelho de Chaves, distrito de Vila Real.
 
@@ -850,7 +850,7 @@ SALGADO, A. (2000) Conhecimentos, atitudes e comportamentos de risco, face ao VI
 
 Josué da Costa Vieira
 
-Nascido a 9 de janeiro de 1995, natural do concelho de Marco de Canaveses.
+Nascido a [data], natural do concelho de Marco de Canaveses.
 
 Licenciatura em Gestão, concluída em 2015, pela Universidade de Trás-os-Montes e Alto Douro.
 
@@ -864,7 +864,7 @@ Desde 15 julho de 2021, designado como Coordenador do Núcleo de Gestão Adminis
 
 Sandra Fátima Fonseca Simão
 
-Nascida em 2 de junho de 1972, natural de Folgosa, Armamar.
+Nascida em [data], natural de Folgosa, Armamar.
 
 Licenciada em Sociologia pela Faculdade de Letras da Universidade do Porto, em 1997.
 
@@ -882,7 +882,7 @@ Anteriormente, exerceu funções na Rede Europeia Anti Pobreza Portugal, no Obse
 
 Marta Isabel Venâncio de Almeida
 
-Natural da Rodésia, nasceu em 28 de dezembro de 1972.
+Natural da Rodésia, nasceu em [data].
 
 Habilitações académicas:
 
@@ -916,7 +916,7 @@ Orientou estágios académicos e desenvolve atividade formativa como Formadora C
 
 Matilde Cristina Ferreira Santos
 
-Natural de Mafamude, concelho de Vila Nova de Gaia, nasceu em 12 de outubro de 1972.
+Natural de Mafamude, concelho de Vila Nova de Gaia, nasceu em [data].
 
 É licenciada em Gestão de Recursos Humanos e Psicologia do Trabalho pelo ISLA - Instituto Politécnico de Gestão e Tecnologia, curso pré-Bolonha com duração de quatro anos.
 
@@ -976,7 +976,7 @@ Estágio Curricular no Gabinete de Psicologia e Orientação da Escola Dr. Manue
 
 Lara Miguel Pereira Pinto
 
-Nascida a 22 de maio de 1985, na Póvoa de Varzim.
+Nascida a [data], na Póvoa de Varzim.
 
 Habilitações académicas e formação complementar:
 
@@ -996,7 +996,7 @@ De julho de 2010 a julho de 2011, Técnica Superior de Emprego Estagiária, no I
 
 Diana Teresa Araújo Fonseca
 
-Nascida a 4 de novembro de 1983, em Carrazeda de Ansiães.
+Nascida a [data], em Carrazeda de Ansiães.
 
 Habilitações académicas:
 
@@ -1032,7 +1032,7 @@ Certificado de Competências Pedagógicas (2005).
 
 Maria Teresa Loureiro Veloso
 
-Data de nascimento: 19 de janeiro de 1978.
+Data de nascimento: [data].
 
 Habilitações académicas e formação complementar:
 
@@ -1054,7 +1054,7 @@ Júri de concursos para assistentes operacionais da Administração Local (Junta
 
 Adriana de Castro Araújo
 
-Data de Nascimento: 13 de maio de 1974.
+Data de Nascimento: [data].
 
 Habilitações académicas e formação complementar:
 
@@ -1094,7 +1094,7 @@ Formadora Certificada com o CAP n.º EDF 5149/98 pelo IEFP, em 1998.
 
 Daniel Augusto Moreira Machado
 
-Nascido em 28 de outubro de 1968.
+Nascido em [data].
 
 Licenciado em Ciências da Educação, pela Faculdade de Psicologia e Ciências da Educação da Universidade do Porto.
 
@@ -1152,7 +1152,7 @@ Participação no 42.º Festival de Música em Neerpelt -Bélgica - 1994.
 
 Paula Alexandra Martins Santos de Macedo Teixeira
 
-Data de Nascimento: 13 de junho de 1972.
+Data de Nascimento: [data].
 
 Formação académica:
 
@@ -1190,7 +1190,7 @@ A exercer funções de Coordenação de Núcleo do Mercado de Emprego no Centro 
 
 Carlos Fernando Sousa Torres
 
-Nascido a 25 de setembro de 1976.
+Nascido a [data].
 
 2011 - Licenciado em Assessoria e Tradução, pelo Instituto Superior de Contabilidade e Administração do Porto.
 

@@ -140,7 +140,7 @@ Presidente licenciado João Fernando Amaral Carvalho
 
 Nome: João Fernando Amaral Carvalho
 
-Data de Nascimento: 24 de dezembro de 1947
+Data de Nascimento: [data]
 
 Nacionalidade: portuguesa
 

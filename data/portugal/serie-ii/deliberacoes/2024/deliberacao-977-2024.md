@@ -111,7 +111,7 @@ I - Identificação:
 
 Nome - Idília Maria Pinto Durão
 
-Data de nascimento - 20 de fevereiro de 1963
+Data de nascimento - [data]
 
 II - Habilitação Literária
 

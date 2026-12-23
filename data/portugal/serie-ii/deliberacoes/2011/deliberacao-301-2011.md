@@ -123,7 +123,7 @@ I - Identificação
 
 1 - Nome: Luís Ferreira Teixeira
 
-2 - Data de nascimento: 3 de Abril de 1954
+2 - Data de nascimento: [data]
 
 3 - Nacionalidade: Portuguesa
 

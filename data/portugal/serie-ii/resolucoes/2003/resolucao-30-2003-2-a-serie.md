@@ -111,7 +111,7 @@ Assim, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho d
 
 Nota curricular de Natércia Maria Franco de Barros Miranda
 
-Identificação - Natércia Maria Franco de Barros Miranda, nascida em Lisboa, em 14 de Janeiro de 1957, filha de Gentil Pereira de Barros e de Maria da Glória Franco de Barros, residente na Rua de Augusto Pina, 17, 6.º, direito, 1500-065 Lisboa.
+Identificação - Natércia Maria Franco de Barros Miranda, nascida em Lisboa, em [data], filha de Gentil Pereira de Barros e de Maria da Glória Franco de Barros, residente na [morada].
 
 Habilitações e formação profissional:
 

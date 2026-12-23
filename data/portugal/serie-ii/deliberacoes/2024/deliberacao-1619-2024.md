@@ -116,7 +116,7 @@ I - Dados pessoais:
 
 Nome: Sónia Raquel dos Santos Gonçalves
 
-Data de Nascimento: 16.11.1974
+Data de Nascimento: [data]
 
 Naturalidade: Sé Nova, Coimbra
 

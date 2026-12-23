@@ -105,7 +105,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Glória Maria Rodrigues Liberal Ferreira Pinto, nascida a 10 de Janeiro de 1970.
+Glória Maria Rodrigues Liberal Ferreira Pinto, nascida a [data].
 
 Licenciada em Economia pela Faculdade de Economia da Universidade de Coimbra.
 

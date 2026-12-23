@@ -93,7 +93,7 @@ I. Relatório
 
 3. Ainda inconformado, A. recorreu para o Tribunal Constitucional, recurso que foi admitido por despacho de 20 de janeiro de 2025, proferido pelo Tribunal da Relação de Lisboa, com efeito meramente devolutivo. O requerimento de interposição tinha o seguinte teor:
 
-«A., na qualidade de sócio e gerente da sociedade B. Lda (Em liquidação), NIPC, …., residente na Rua …, …, … , …. SETÚBAL, representado por mandatário forense com escritório na Avenida …, …, …. em Lisboa , tendo sido notificado, via citius, Refª 22368467 em 27-11 -24, do Acórdão de 26-11 -24, que indefere o recurso de Apelação e vem nos termos do Art0 70 nº 1 al. b) da Lei 28/82 de 15 de Novembro na redação que lhe foi dada pela Lei nº 13-A/98 de 26 de Fevereiro, vem interpor recurso para o Tribunal Constitucional com o beneficio da proteção jurídica, e com efeito suspensivo, nos termos do Artº 78 nº 4 da Lei 28/82, com os fundamentos seguintes:
+«A., na qualidade de sócio e gerente da sociedade B. Lda (Em liquidação), NIPC, …., residente na [morada] por mandatário forense com escritório na Avenida …, …, …. em Lisboa , tendo sido notificado, via citius, Refª 22368467 em 27-11 -24, do Acórdão de 26-11 -24, que indefere o recurso de Apelação e vem nos termos do Art0 70 nº 1 al. b) da Lei 28/82 de 15 de Novembro na redação que lhe foi dada pela Lei nº 13-A/98 de 26 de Fevereiro, vem interpor recurso para o Tribunal Constitucional com o beneficio da proteção jurídica, e com efeito suspensivo, nos termos do Artº 78 nº 4 da Lei 28/82, com os fundamentos seguintes:
 
 1.
 

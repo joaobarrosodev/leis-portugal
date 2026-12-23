@@ -117,7 +117,7 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Rui Pedro Fernandes Teixeira de Castro, nascido em Mirandela a 3 de dezembro de 1965, é licenciado em Informática de Gestão pela Universidade Europeia (1991).
+Rui Pedro Fernandes Teixeira de Castro, nascido em Mirandela a [data], é licenciado em Informática de Gestão pela Universidade Europeia (1991).
 
 Iniciou a sua atividade profissional entre 1991 e 1992 como professor do Ensino Secundário na área de Informática. Em paralelo, desempenhou funções de formador na Antígona - Empresa de Formação e exerceu atividade de consultoria na Projesi - Empresa de Consultadoria e Desenvolvimento de Software.
 

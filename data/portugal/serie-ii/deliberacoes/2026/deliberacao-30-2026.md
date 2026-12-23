@@ -110,7 +110,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 22 de dezembro de 2
 
 Nota curricular
 
-Duarte Miguel Rafael Sapeira, nascido em Lisboa em 3 de março de 1989, é licenciado em Direito pela Faculdade de Direito de Lisboa (2012).
+Duarte Miguel Rafael Sapeira, nascido em Lisboa em [data], é licenciado em Direito pela Faculdade de Direito de Lisboa (2012).
 
 Concluiu a Pós-Graduação em Gestão Fiscal (INDEG/ISCTE), em 2014.
 

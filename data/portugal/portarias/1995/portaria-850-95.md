@@ -135,9 +135,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade de Pancas (parte)», sito na freguesia de Samora Correia, município de Benavente, com uma área de 403,40 ha, conforme planta anexa ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a Eduardo Pedro Magalhães Guedes Queiroz, entidade equiparada a pessoa colectiva com o número 805013091 e sede na Rua de Borges Carneiro, 59, 2.º, Lisboa, a zona de caça turística da Herdade de Pancas (processo n.º 1841 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a [nome], entidade equiparada a pessoa colectiva com o número [número] e sede na [morada], a zona de caça turística da Herdade de Pancas (processo n.º 1841 do Instituto Florestal).
 
-3.º Eduardo Pedro Magalhães Guedes Queiroz, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

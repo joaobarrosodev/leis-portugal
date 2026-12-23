@@ -111,7 +111,7 @@ I - Dados pessoais
 
 Nome: Magda Maria Teles Pereira de Lima Monteiro
 
-Data de nascimento: 06 de setembro de 1964
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

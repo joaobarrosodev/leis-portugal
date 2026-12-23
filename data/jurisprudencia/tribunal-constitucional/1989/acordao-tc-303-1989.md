@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I – A questão
 
-1 – A., Lda., com sede na ....,.., …, Quinta da Fidalga, Agualva, 2735, Cacém, instaurou no Tribunal Judicial da Comarca de Sintra, contra B., residente na Rua …, 3525 Canas de Senhorim, execução para pagamento de quantia certa, com processo sumário, titulada por uma letra de câmbio emitida e pagável em território português, a fim de lhe ser paga a quantia de 211.282$50 em dívida, acrescida dos juros vencidos calculados à taxa de 23%, a contar da data do vencimento do respectivo título de crédito.
+1 – A., Lda., com sede na ....,.., …, Quinta da Fidalga, Agualva, 2735, Cacém, instaurou no Tribunal Judicial da Comarca de Sintra, contra B., residente na [morada] para pagamento de quantia certa, com processo sumário, titulada por uma letra de câmbio emitida e pagável em território português, a fim de lhe ser paga a quantia de 211.282$50 em dívida, acrescida dos juros vencidos calculados à taxa de 23%, a contar da data do vencimento do respectivo título de crédito.
 
 Foi o requerimento inicial liminarmente indeferido com base na consideração de que os juros moratórios apenas são exigíveis à taxa de 6%, consoante a estatuição do artigo 48.º da Lei Uniforme sobre Letras e Livranças, não podendo a lei ordinária, concretamente o Decreto-Lei n.º 262/83, de 16 de Junho, alterar unilateralmente aquele dispositivo sem incorrer no vicio de inconstitucionalidade material.
 

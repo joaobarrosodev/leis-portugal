@@ -122,7 +122,7 @@ Representa Portugal em reuniões técnicas do EMCO-PAG, contribuindo para a aná
 
 Sérgio Moutinho Miguel
 
-Data de nascimento: 3 de julho 1972
+Data de nascimento: [data]
 
 Licenciatura em Gestão pela Universidade Autónoma de Lisboa concluída em 1998 Curso do FORGEP ministrado pelo INA, concluído em 2014.
 

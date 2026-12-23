@@ -153,7 +153,7 @@ Dados Pessoais
 
 Nome: Celso Pedro Palmeiro Aleixo Ferradeira Pinto
 
-Data de Nascimento: 14 de maio de 1976
+Data de Nascimento: [data]
 
 Naturalidade: Lisboa
 

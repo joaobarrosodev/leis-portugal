@@ -134,7 +134,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Abegoaria» e «Abegoaria de Cima», sitos na freguesia de Bemposta, município de Abrantes, com uma área de 643,5250 ha, conforme planta anexa à presente portaria, que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Júlia da Piedade Monteiro Dias, entidade equiparada a pessoa colectiva com o n.º 807245607 e residente em Arrifana, Abrantes, a zona de caça turística de Vale da Loba (processo n.º 2226 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e residente em Arrifana, Abrantes, a zona de caça turística de Vale da Loba (processo n.º 2226 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu por parte da Direcção-Geral do Turismo parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça e à execução da respectiva obra no prazo de 12 meses, a contar da data de notificação de aprovação do projecto, bem como à verificação da conformidade da mesma com o projecto aprovado e ainda à legalização do alojamento previsto, caso ocorra, numa das figuras previstas nos Decretos-Leis n.os [167/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-1997-156001) e [169/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1997-156003), ambos de 4 de Julho.
 

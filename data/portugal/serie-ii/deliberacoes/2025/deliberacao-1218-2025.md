@@ -129,7 +129,7 @@ Dados pessoais:
 
 Nome: Marco Orlando.
 
-Data de Nascimento: 4 de agosto de 1974.
+Data de Nascimento: [data].
 
 Habilitações académicas:
 
