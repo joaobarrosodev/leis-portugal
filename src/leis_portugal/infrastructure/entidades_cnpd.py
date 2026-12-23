@@ -178,7 +178,10 @@ _OTHERS = re.compile(r"(?i)subcontrat|\bS\.A\.,?\s+com\s+sede|presidente\)")
 
 def _is_authority(address: str) -> bool:
     return (
-        re.search(r"(?i)s(?:[ãa]o|[ãa]e|20)?\.?\s+bento|\[nome\],?\s+148|148-3|carlos\s+i\b[^\n]{0,20}\b134|1200-?\s?(?:821|651)", address)
+        re.search(
+            r"(?i)s(?:[ãa]o|[ãa]e|20)?\.?\s+bento[,.\s]*(?:n\S*\s*)?[(\d]*48|\[nome\],?\s+148|148-3|carlos\s+i\b[^\n]{0,20}\b134|1200-?\s?(?:821|651)",
+            address,
+        )
         is not None
     )
 

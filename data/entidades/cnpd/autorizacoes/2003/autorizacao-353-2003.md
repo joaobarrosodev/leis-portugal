@@ -111,7 +111,7 @@ As normas de segurança parecem adequadas, reservando-se a CNPD a faculdade de p
 Os tratamentos de cada médico aderente são independentes, não havendo qualquer interconexão entre eles.
 Assim, consigna-se, nos termos e para os efeitos do artigo 27° e 30.º da Lei 67/98, o seguinte:
 1. Responsável: NetSaúde - Gestão e Prestação de Serviços na Área da Saúde Via
-INTERNET, SA e a Dr." Conceição Macedo Catalão 2. Categorias de dados pessoais tratados: Os indicados em anexo ao formulário.
+INTERNET, SA e a Dr." [nome] 2. Categorias de dados pessoais tratados: Os indicados em anexo ao formulário.
 3. Finalidade: prevenção, diagnóstico, prestação de cuidados de saúde e gestão dos serviços de saúde.
 4. Entidades a quem podem ser transmitidos: Não há transmissão de dados 5. Forma de exercício do direito de acesso e rectificação: Por solicitação ao médico responsável.
 6. Eventuais interconexões: Não há.

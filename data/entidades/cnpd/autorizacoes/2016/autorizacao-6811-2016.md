@@ -77,7 +77,7 @@ validation:
 Processo n.º 10149/ 2016
 AUTORIZAÇÃO N.º 6811/ 2016
 [nome], proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Loja São Bento e endereço
-C.C. São Bento Loja Nº 1/2 9350-205 RIBEIRA BRAVA
+[morada] 
 O sistema é composto por 7 câmaras, colocadas nos seguintes locais:
 Pontos de acesso a partir do exterior/ Área de venda/ Zonas das caixas registadoras/ Zonas internas de circulação/
 Há visualização das imagens em tempo real.
@@ -98,7 +98,7 @@ Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ Por carta a gerência ao responsável no seguinte endereço/contacto:C.C. São Bento [morada]A
+Por solicitação escrita/ Por carta a gerência ao responsável no seguinte endereço/contacto:[morada] A
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

@@ -100,7 +100,7 @@ Nos termos do artigo 23.º n.º 1 al. f) da Lei 67/98, de 26 de Outubro, compete
 a) Em relação aos dados de identificação – Caso o titular dos dados não tenha exercido uma oposição expressa ao tratamento, o prazo de conservação de deverá ser de 10 anos sobre o último contacto ou logo que haja conhecimento da morte do titular;
 b) Em relação ao histórico de medicamentos – Entende-se que não deverá ser acessível – de forma individualizada – a informação sobre histórico de medicamentos por período superior a 2 anos.
 Em face do exposto a CNPD autoriza o tratamento de dados no âmbito do Sifarma consignando-se, nos termos dos artigos 7.º n.º 2, 28.º n.º 1 al. a), 29.º e 30.º da Lei 67/98, de 26 de Outubro, o seguinte:
-1. Responsáveis: Farmácia [nome] do Vale Santos.
+1. Responsáveis: Farmácia [nome].
 2. Categorias de dados pessoais tratados: nome, código de barras (produzido automaticamente), morada, telefones de contacto, e-mail, n.º de contribuinte, n.º de BI ou passaporte, data de nascimento, sexo, histórico de consumos e perfil farmacoterapêutico (alergias, condição particular – patologia – reacção adversa).
 3. Finalidade: Gestão de utentes da farmácia, de aviamento de medicamentos e respectivo histórico, registo e controlo dos testes analíticos do utente. Os dados são centralizados na ANF de forma não nominativa para permitir a partilha da informação sobre histórico de medicamentos pelas farmácias aderentes ao sistema quando tenha sido dado o consentimento pelo utente.
 4. Entidades a quem podem ser transmitidos: Os dados são transmitidos pelas farmácias à ANF, não sendo possível à ANF ter acesso à identificação dos titulares dos dados.

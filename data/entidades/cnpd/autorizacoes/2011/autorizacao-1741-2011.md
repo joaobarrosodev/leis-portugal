@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 2957/ 2011
 AUTORIZAÇÃO N.º 1741/ 2011
-[nome], proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação VianaInox e endereço Rua de São bento nr 50 4750-267 Barcelos
+[nome], proprietária de estabelecimento de venda ao público, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no seu estabelecimento com a designação VianaInox e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Área de venda/
 Há visualização das imagens em tempo real.
