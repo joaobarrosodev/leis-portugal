@@ -109,12 +109,13 @@ def _scan_id(path: str) -> tuple[str | None, str]:
 class Acervo:
     """O acervo em disco, a partir da raiz do repositório."""
 
-    def __init__(self, root: str | Path, *, types: DocumentTypeRegistry | None = None) -> None:
+    def __init__(self, root: str | Path, *, types: DocumentTypeRegistry | None = None, index: dict[str, Path] | None = None) -> None:
+        """`index` evita ler todos os registos a quem já sabe quais lhe interessam."""
         self.root = Path(root).resolve()
         self.data = self.root / "data"
         self.types = types or load_document_types(self.root)
         self.schema = SchemaValidator(self.root)
-        self._index: dict[str, Path] | None = None
+        self._index = index
         self._manual_texts: dict[str, ManualText] | None = None
         self._clean_summaries: dict[str, str] | None = None
         self._lock = threading.Lock()

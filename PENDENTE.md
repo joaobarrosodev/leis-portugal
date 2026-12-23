@@ -195,6 +195,24 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
 - **2.ª Série de tipos que a atualização diária não pede, por decidir (João):** portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série, e o catálogo dos Açores, só entram com `collect dre --missing`. A 23/12 recolheram-se os que faltavam desde 27/10. Ficaram de fora 104 que o DR publica com nomes de pessoas (`reports/dre-2serie-com-nomes.jsonl`). Pôr estes tipos na atualização diária publicava esses nomes todos os dias. As deliberações, que já lá estão, também os trazem.
 - **Texto mudado por causa de dados pessoais (23/12):** o nome do recorrente no Acórdão n.º 405/2004 passou a iniciais, e saiu o endereço de correio de um trabalhador em avisos de Pombal. Cada registo di-lo em `notes`. Recolher outra vez estes registos repõe o original.
 
+## Atos da UE já fora de vigor: descarregados, por gravar (23/12)
+
+Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em português, 44.481 em inglês, 15.213 em francês e um em alemão. Os textos estão fora do repositório.
+
+- **Regra do João (23/12):** português quando existe; senão, a versão inglesa, traduzida depois. Os que nem inglês têm ficaram em francês, à espera da palavra dele.
+- **Nomes:** 4.325 atos têm marcas de pessoas e ficam retidos. Nos outros 127.423, uma amostra de 300 não mostrou dados de particulares.
+- **Decisão do João (23/12):** os 68.513 em português, com texto e sem marcas, entram já no `data/`.
+- **Falta:** tratar os retidos e acabar a tradução, que corre à parte.
+
+## 2.ª Série do DR: faltam mais atos do que os sitemaps dizem (23/12)
+
+- **O achado:** os sitemaps do DRE deixam de fora a maior parte dos avisos de 2000 a 2021 e muitos despachos de 2015 a 2021. Também faltam portarias e declarações de retificação da 2.ª Série. Números, amostra e ressalvas em `reports/serie-ii-por-recolher.md`.
+- **Âmbito:** todos os atos da 2.ª Série desde 1977. O índice (`collect dre-serie2 indice`) está feito quando cada dia, fins de semana incluídos, estiver lido ou tiver o motivo registado.
+- **Feito a 23/12:** o índice dos dias úteis de 2015 a 2026 (3.124 dias, 804.986 atos) e a medição da triagem em 200 atos de 2020, 2021 e 2026.
+- **Por fazer:** acabar o índice; medir a triagem nos anos anteriores a 2020; recolher os textos pela ordem do relatório, a seguir às portarias; limpar e medir os nomes antes de publicar.
+- **Portarias de 2015 a 2021 (23/12):** 3.882 no acervo e 1.546 de fora (atos sobre pessoas, 36 retidas na revisão e 28 que identificam o prédio de um particular). Recolher outra vez as 7 com nomes em iniciais (`notes`) repõe os nomes.
+- **Por decidir (João):** o que fazer aos atos sobre pessoas.
+
 ## Numeração dos artigos
 
 - A recolha do DRE corrige as gralhas isoladas dos registos novos, mas não os números repetidos. Se um dos 34 repetidos (`reports/numeracao_artigos_corrigidos.jsonl`) voltar a ser recolhido, perde a correção: corre-se outra vez `scripts/corrigir_numeracao.py --repetidos --escrever`.
