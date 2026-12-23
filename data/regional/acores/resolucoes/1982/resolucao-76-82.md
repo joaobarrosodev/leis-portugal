@@ -21,14 +21,12 @@ publication:
   series: I
   supplement: null
   pages: '266'
-  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-028-S0.pdf
+  pdf_url: null
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-028-S0.pdf, 2026-12-23): OCR (Tesseract,
-  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
-  Faz fé o PDF.'
+- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
 language: por
 version:
   kind: original
@@ -47,14 +45,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/76-1982-30996207
   metadata_url: null
-  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-028-S0.pdf
+  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/76-1982-30996207
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 36064b75c98d8bbce565bc7e2ebfdd3cee6749dc77ebf66b9a957bb021470406
+  source_sha256: 0a6d4887fe6f5d5a02a5b432f1a4f92a50138681b4d5be2319a245a3dc05a7ad
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,35 +71,18 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: OCR do PDF oficial
+  extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
-    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
+  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
 validation:
   status: validated
-  checked_at: '2026-12-23T01:22:47Z'
+  checked_at: '2026-10-23T19:02:04Z'
   warnings:
-  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
+  - Sem texto e sem PDF no DRE; registo só com os metadados.
   errors: []
 ---
 
 # Resolução n.º 76/82
 
-> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-028-S0.pdf)
-
-Considerando que:
-
-! — E garantido o direito a habitação aos técnicos superiores que prestam serviço na Região em regime de requisição:
-
-2 — A actual Directora da Escola de Enfermagem de Angra do Heroísmo se encontra a prestar serviço naquele regime:
-
-3 — Ao cargo de Directora corresponde actualmente, de acordo com o Decreto-Lei n.º 305/81, a letra D:
-
-O Govemo resolve:
-
-1 — Atribuir à enfermeira Directora da Escola de Enfermagem de Angra do Heroísmo. Sr.2 D.MA-RIA JOSE DE SANTA MARTA GRANGER um
-
-apartamento T1 no bloco residencial para funcionários do Govemo Regional existente em Angra do Heroísmo.
-
-Aprovada em Conselho do Governo de 16 de Julho de 1982. — O Presidente do Governo Regional. João Basco Mota Amaral.
+> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.

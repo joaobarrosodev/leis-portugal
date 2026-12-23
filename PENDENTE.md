@@ -74,7 +74,7 @@ Está tudo em [`reports/acores-texto.md`](reports/acores-texto.md). O catálogo 
 - **Por rever:** 91 atos em que a limpeza cortou nomes ou não reconheceu muitas palavras. Os cortes automáticos também estragam topónimos («Madalena»).
 - **Recolhidos os números completos, desde 1977 (decisão do João, 22/12):** 17.364 dos 20.095 atos em falta estão cortados, 12.351 sem particulares à vista e 5.013 por rever. Os textos ficam em `recolhas/acores/`, fora do git. Até 2001 são OCR por corrigir, e os de 1977 a 1981 são os piores.
 - **Decidido (João, 23/12):** publicar todos os prontos, de 1977 a 2025, com aviso de OCR nos que vêm de digitalização. Não se pede cópia ao Jornal Oficial (João, 22/12).
-- **Aplicados (23/12):** 12.048 textos dos números completos (`collect joacores --aplicar FICHEIRO`; a lista está fora do git), 7.684 de OCR e 4.364 do próprio PDF. O acervo passou na validação sem erros.
+- **Aplicados (23/12):** 12.045 textos dos números completos (`collect joacores --aplicar FICHEIRO`; a lista está fora do git), 7.682 de OCR e 4.363 do próprio PDF. Saíram mais três depois de aplicados, por terem a morada de uma casa ligada a uma pessoa: voltaram a ter só os metadados. O acervo passou na validação sem erros.
 - **Falta:** medir e só então mexer no índice e publicar no Hugging Face.
 
 ## Texto em vigor contra o DRE: o que ficou por resolver (1/12)

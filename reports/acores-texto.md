@@ -5,7 +5,7 @@
 - **A causa é a fonte.** Os 23.980 registos vêm do catálogo que o DRE guarda. Em 20.150 (84 %) esse catálogo não tinha texto nem PDF em outubro.
 - **O DRE pôs entretanto texto em 364 deles**, quase todos de 2019. Com esses, a cobertura passa de 16,0 % para 17,5 %.
 - **O resto está no site oficial, em números completos do jornal.** A página inicial e os PDF por ato de <https://jo.azores.gov.pt/> respondem com uma verificação anti-robô, que não se contornou. Mas os PDF de `/pdf/jornais/` abrem sem verificação nenhuma, e o `robots.txt` não proíbe nada.
-- **Recolheram-se todos, desde 1977:** 17.364 dos 20.095 atos em falta estão cortados, e 12.351 não têm particulares à vista. A 23/12 puseram-se nos registos 12.048 destes textos e os 273 do DRE (ver o fim).
+- **Recolheram-se todos, desde 1977:** 17.364 dos 20.095 atos em falta estão cortados, e 12.351 não têm particulares à vista. A 23/12 puseram-se nos registos 12.045 destes textos e os 273 do DRE (ver o fim).
 - **De 2002 em diante os PDF têm texto; de 1977 a 2001 são imagem** e precisam de OCR (um número por ano, 1977 a 2020).
 
 ## O que falta, por década de publicação
@@ -93,7 +93,7 @@ Muitos dos não encontrados estão nos suplementos (por exemplo, as Resoluções
 
 O coletor é o `leis-portugal collect joacores` (2 segundos por pedido, só `/pdf/jornais/`, para se aparecer a verificação). Descarregaram-se **3.884 dos 3.899** números e suplementos precisos; os outros 15 dão 404. Os digitalizados passaram pelo Tesseract (português, 200 dpi) e, onde faltava algum ato, por uma segunda leitura coluna a coluna.
 
-Os PDF e a recolha completa ficam em `recolhas/acores/`, fora do git, porque **há textos com nomes de particulares**. Para o `data/` foram só os 12.048 prontos (abaixo).
+Os PDF e a recolha completa ficam em `recolhas/acores/`, fora do git, porque **há textos com nomes de particulares**. Para o `data/` foram só os 12.045 prontos (abaixo).
 
 ### O corte em atos
 
@@ -139,9 +139,9 @@ Ressalvas: a procura parte de uma lista de nomes próprios, por isso não vê um
 
 ## Pôr o texto nos registos (23/12)
 
-`scripts/joacores_preparar.py` faz a lista e `leis-portugal collect joacores --aplicar FICHEIRO` grava-a. Dos 12.351 prontos saem 290 para que o DRE já tem texto (234 a aplicar, 56 por rever) e 13 em que uma segunda procura encontrou particulares ou dados deles. Ficam 12.048: 7.684 de OCR e 4.364 com o texto do próprio PDF.
+`scripts/joacores_preparar.py` faz a lista e `leis-portugal collect joacores --aplicar FICHEIRO` grava-a. Dos 12.351 prontos saem 290 para que o DRE já tem texto (234 a aplicar, 56 por rever) e 13 em que uma segunda procura encontrou particulares ou dados deles. Dos 12.048 que ficaram saíram mais três, já depois de aplicados, por terem a morada de uma casa ligada a uma pessoa. Ficam 12.045: 7.682 de OCR e 4.363 com o texto do próprio PDF.
 
-Experimentado numa cópia dos registos dos Açores: 12.048 gravados, validação sem erros, e uma segunda execução não muda nada. **Aplicado no `data/` a 23/12, depois dos 273 do DRE: 12.048 gravados, nenhum sem registo nem com id diferente**, e o acervo passou na validação sem erros. O índice e o Hugging Face ainda não mudaram.
+Experimentado numa cópia dos registos dos Açores: 12.048 gravados, validação sem erros, e uma segunda execução não muda nada. **Aplicado no `data/` a 23/12, depois dos 273 do DRE: 12.048 gravados, nenhum sem registo nem com id diferente**, e o acervo passou na validação sem erros. Três voltaram logo a seguir a ter só os metadados (acima): ficam 12.045. O índice e o Hugging Face ainda não mudaram.
 
 - **Formato:** as linhas do jornal juntam-se em parágrafos, e os artigos ficam em cabeçalhos, como nos registos do DRE. Os artigos de outro diploma citados numa alteração ficam como texto.
 - **Artigos:** 1.884 atos têm cabeçalhos de artigo. Em 109 a numeração não segue a ordem, por citações sem aspas ou números mal lidos pelo OCR. Não foram corrigidos à mão.
