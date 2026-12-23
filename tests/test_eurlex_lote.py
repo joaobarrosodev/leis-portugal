@@ -83,7 +83,7 @@ class FakeBatch(BatchCellarClient):
 
 @pytest.fixture(autouse=True)
 def _pdf(monkeypatch):
-    monkeypatch.setattr(eurlex_lote, "_pdf_entry", lambda content: {"url": content.url, "sha256": content.sha256, "text": "Texto do PDF."})
+    monkeypatch.setattr(eurlex_lote, "_pdf_entry", lambda content: {"url": content.url, "sha256": content.sha256, "pages": []})
 
 
 def _list(client: FakeBatch, present: set[str] = frozenset()):
@@ -127,7 +127,7 @@ def test_download_prefers_portuguese_and_takes_the_pdf_when_the_html_lost_tables
     assert summary.languages == {"por": 2, "eng": 1, "fra": 1}
     entries = {entry["celex"]: entry for entry, _ in eurlex_lote.replay(tmp_path)}
     assert entries["31973R0001"]["pdf"] is None
-    assert entries["31973R0002"]["lost_content"] and entries["31973R0002"]["pdf"]["text"] == "Texto do PDF."
+    assert entries["31973R0002"]["lost_content"] and entries["31973R0002"]["pdf"]["pages"] == []
     assert entries["31973R0004"]["pdf"]["url"].endswith("/FRA/pdfa1b/DOC_1")
 
 
@@ -171,6 +171,17 @@ def test_an_answer_without_the_listed_language_is_a_failure(tmp_path):
     items = [{**item, "lingua": "por"} for item in _list(client) if item["celex"] == "31973R0003"]
     summary = eurlex_lote.download(items, tmp_path, client_factory=lambda: client)
     assert summary.done == 0 and "A lista dá por" in summary.failures[0]["error"]
+
+
+def test_pdf_lines_keep_the_position_of_each_line():
+    boxes = '''<page width="595.32" height="842.04"><flow><block xMin="1" yMin="1" xMax="2" yMax="2">
+<line xMin="50.4" yMin="100.2" xMax="280.0" yMax="110.0"><word xMin="50.4" yMin="1" xMax="2" yMax="2">Artigo</word>
+<word xMin="1" yMin="1" xMax="2" yMax="2">1&amp;2</word></line></block></flow></page>
+<page width="595" height="842"></page>'''
+    assert eurlex_lote.pdf_lines(boxes) == [
+        {"width": 595, "height": 842, "lines": [[50, 100, 280, 110, "Artigo 1&2"]]},
+        {"width": 595, "height": 842, "lines": []},
+    ]
 
 
 def test_groups_do_not_mix_years():

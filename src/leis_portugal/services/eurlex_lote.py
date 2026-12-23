@@ -14,6 +14,7 @@ pessoas: ficam fora do repositório até à limpeza.
 from __future__ import annotations
 
 import gzip
+import html
 import json
 import re
 import shutil
@@ -28,7 +29,6 @@ from typing import Any
 from leis_portugal.errors import LeisPortugalError, MetadataError, NoSourceText
 from leis_portugal.services.common import Progress, failure, run_parallel, silent
 from leis_portugal.services.eu_translation import LANGUAGES
-from leis_portugal.sources import pdftext
 from leis_portugal.sources.content import SourceContent
 from leis_portugal.sources.eurlex import mapper
 from leis_portugal.sources.eurlex.batch import BatchCellarClient, ReplayCellarClient, pack
@@ -156,23 +156,39 @@ class DownloadSummary:
     failures: list[dict[str, str]] = field(default_factory=list)
 
 
+_PAGE = re.compile(r'<page width="([\d.]+)" height="([\d.]+)">(.*?)</page>', re.S)
+_LINE = re.compile(r'<line xMin="([\d.-]+)" yMin="([\d.-]+)" xMax="([\d.-]+)" yMax="([\d.-]+)">(.*?)</line>', re.S)
+_WORD = re.compile(r"<word [^>]*>(.*?)</word>", re.S)
+
+
+def pdf_lines(boxes: str) -> list[dict[str, Any]]:
+    """As linhas de cada página com a posição (x0, y0, x1, y1, texto), da saída `pdftotext -bbox-layout`.
+
+    As páginas do JO têm duas colunas, e o texto corrido do `pdftotext` mistura-as. Com a posição de cada
+    linha, a ordem de leitura refaz-se depois, sem voltar a descarregar o PDF."""
+    pages = []
+    for width, height, content in _PAGE.findall(boxes):
+        lines = [
+            [*(round(float(value)) for value in position), " ".join(html.unescape(word) for word in _WORD.findall(words))]
+            for *position, words in _LINE.findall(content)
+        ]
+        pages.append({"width": round(float(width)), "height": round(float(height)), "lines": lines})
+    return pages
+
+
 def _pdf_entry(content: SourceContent) -> dict[str, Any]:
-    """O texto que o PDF já traz (as digitalizações do JO têm OCR da fonte), corrido e com a disposição da página."""
+    """O texto que o PDF já traz (as digitalizações do JO têm OCR da fonte), linha a linha, com a posição."""
     entry: dict[str, Any] = {"url": content.url, "sha256": content.sha256, "bytes": len(content.content)}
     tool = shutil.which("pdftotext")
     if not tool:
-        extracted = pdftext.extract(content.content)
-        return {**entry, "extractor": "pypdf", "text": extracted.text if extracted else ""}
+        raise MetadataError("Falta o pdftotext (poppler-utils), para guardar o texto dos PDF com a posição das linhas.")
     with tempfile.NamedTemporaryFile(suffix=".pdf") as handle:
         handle.write(content.content)
         handle.flush()
-        texts = []
-        for options in ([], ["-layout"]):
-            result = subprocess.run([tool, *options, handle.name, "-"], capture_output=True, timeout=120, check=False)
-            if result.returncode != 0:
-                raise MetadataError(f"O pdftotext não leu {content.url}: {result.stderr.decode('utf-8', 'replace')[:200]}")
-            texts.append(result.stdout.decode("utf-8", "replace"))
-    return {**entry, "extractor": "pdftotext", "text": texts[0], "layout": texts[1]}
+        result = subprocess.run([tool, "-bbox-layout", handle.name, "-"], capture_output=True, timeout=120, check=False)
+    if result.returncode != 0:
+        raise MetadataError(f"O pdftotext não leu {content.url}: {result.stderr.decode('utf-8', 'replace')[:200]}")
+    return {**entry, "pages": pdf_lines(result.stdout.decode("utf-8", "replace"))}
 
 
 def _expression(rows: list[dict[str, str]], celex: str, language: str) -> Expression | None:
