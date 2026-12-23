@@ -725,6 +725,18 @@ leis-portugal collect eurlex --celex 32016R0679
 
 `--from`/`--date` descobrem os regulamentos, diretivas e decisões publicados no Jornal Oficial nesse período (`--types RLD` para filtrar). `--referenced` recolhe os regulamentos, diretivas e decisões que documentos do acervo (portugueses ou da UE) citam, transpõem, alteram ou revogam e que ainda não estão no acervo, começando pelos mais referidos (`--min-references N` para só os referidos por pelo menos N documentos). Quando existe versão consolidada, é esse o texto guardado, tal como nos diplomas portugueses consolidados pelo DRE; `--no-consolidated` usa sempre o texto do JO.
 
+Atos da UE em falta, em lote (quase todos já fora de vigor). O primeiro comando lista o que o CELLAR tem e o acervo não, com a vigência e a língua em que há texto: português, ou então inglês e depois as outras. O segundo descarrega os atos da lista em bruto, 50 por consulta de metadados, e retoma onde parou:
+
+```bash
+leis-portugal collect eurlex-lista --saida ../ue/lista.jsonl --workers 3
+```
+
+```bash
+leis-portugal collect eurlex-lote --lista ../ue/lista.jsonl --destino ../ue/bruto --workers 3
+```
+
+O destino tem de ficar fora do repositório: os textos podem trazer nomes de pessoas e só entram depois da limpeza. Quando o HTML antigo perdeu quadros ou figuras, guarda-se também o texto do PDF. Contagens e ressalvas em [`reports/eurlex-fora-de-vigor.md`](reports/eurlex-fora-de-vigor.md).
+
 #### Histórico de versões
 
 Para cada diploma consolidado guarda-se, ao lado do registo, `<diploma>.versoes.json` com todas as versões por data de entrada em vigor: os atos que produziram cada versão, as modificações (Altera/Adita/Revoga…) e cada versão de cada artigo uma só vez. O registo `.md` fica com o texto em vigor hoje e um resumo em `version_history`.

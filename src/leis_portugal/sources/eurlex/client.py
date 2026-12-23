@@ -23,6 +23,8 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 """
 _TEXT_MEDIA_TYPES = {"application/xhtml+xml", "text/html", "application/xml"}
 
+# Marca interna do CELLAR nos atos de gestão corrente (preços, direitos niveladores, restituições).
+EPHEMERAL = "EPH"
 # Predicados CDM das relações, nos dois sentidos (o mapeamento para tipos está no mapper).
 OUTGOING_PREDICATES = (
     "resource_legal_amends_resource_legal",
@@ -65,6 +67,58 @@ class GraphRelation:
 def _doc_order(url: str) -> tuple[int, str]:
     match = re.search(r"DOC_(\d+)$", url)
     return (int(match.group(1)) if match else 0, url)
+
+
+def expression_from_rows(rows: list[dict[str, str]], celex: str, language: str) -> Expression:
+    """A expressão a partir das linhas do SPARQL (um ato, uma língua)."""
+    if not rows:
+        raise NoSourceText(f"Sem expressão na língua {language} para CELEX {celex}.")
+
+    def first(name: str) -> str | None:
+        return next((row[name] for row in rows if row.get(name)), None)
+
+    items: dict[str, list[str]] = {}
+    for row in rows:
+        if row.get("mtype") and row.get("item"):
+            items.setdefault(row["mtype"].lower(), []).append(row["item"])
+    pdf_type = next((name for name in ("pdfa2a", "pdfa1a", "pdfa2b", "pdfa1b", "pdf", "pdfx") if items.get(name)), None) or next(
+        (name for name in sorted(items) if name.startswith("pdf")), None
+    )
+    title = first("title")
+    if not title:
+        raise MetadataError(f"A expressão {language} de {celex} não tem título.")
+    return Expression(
+        uri=first("expr"),
+        title=re.sub(r"\s+", " ", title).strip(),
+        short_title=first("short"),
+        last_modified=first("modified"),
+        # Atos antigos do JO só têm HTML simples (sem classes oj-*).
+        text_items=sorted(set(items.get("xhtml") or items.get("html") or []), key=_doc_order),
+        pdf_url=sorted(set(items[pdf_type]), key=_doc_order)[0] if pdf_type else None,
+    )
+
+
+def values_from_rows(rows: list[dict[str, str]]) -> dict[str, list[str]]:
+    """Cada campo com todos os valores encontrados, pela ordem das linhas."""
+    values: dict[str, list[str]] = {}
+    for row in rows:
+        for key, value in row.items():
+            if value and value not in values.setdefault(key, []):
+                values[key].append(value)
+    return values
+
+
+def relations_from_rows(rows: list[dict[str, str]]) -> list[GraphRelation]:
+    return [
+        GraphRelation(
+            direction=row.get("direction") or "",
+            predicate=(row.get("relation") or "").rsplit("#", 1)[-1],
+            target_uri=row.get("target"),
+            target_celex=row.get("celex") or "",
+            date=(row.get("date") or "")[:10] or None,
+        )
+        for row in rows
+    ]
 
 
 class CellarClient:
@@ -128,38 +182,14 @@ SELECT ?expr ?title ?short ?modified ?mtype ?item WHERE {{
                              cdm:manifestation_type ?mtype .
              ?item cdm:item_belongs_to_manifestation ?manifestation . }}
 }}""")
-        if not rows:
-            raise NoSourceText(f"Sem expressão na língua {language} para CELEX {normalized}.")
-
-        def first(name: str) -> str | None:
-            return next((row[name] for row in rows if row.get(name)), None)
-
-        items: dict[str, list[str]] = {}
-        for row in rows:
-            if row.get("mtype") and row.get("item"):
-                items.setdefault(row["mtype"].lower(), []).append(row["item"])
-        pdf_type = next((name for name in ("pdfa2a", "pdfa1a", "pdfa2b", "pdfa1b", "pdf", "pdfx") if items.get(name)), None) or next(
-            (name for name in sorted(items) if name.startswith("pdf")), None
-        )
-        title = first("title")
-        if not title:
-            raise MetadataError(f"A expressão {language} de {normalized} não tem título.")
-        return Expression(
-            uri=first("expr"),
-            title=re.sub(r"\s+", " ", title).strip(),
-            short_title=first("short"),
-            last_modified=first("modified"),
-            # Atos antigos do JO só têm HTML simples (sem classes oj-*).
-            text_items=sorted(set(items.get("xhtml") or items.get("html") or []), key=_doc_order),
-            pdf_url=sorted(set(items[pdf_type]), key=_doc_order)[0] if pdf_type else None,
-        )
+        return expression_from_rows(rows, normalized, language)
 
     def work(self, celex: str) -> dict[str, Any]:
         """Metadados do ato (work), em bruto: cada campo com todos os valores encontrados."""
         normalized = normalize_celex(celex)
         rows = self.sparql(f"""
 SELECT ?work ?eli ?signature_date ?entry_date ?end_date ?in_force ?type_code ?year ?number
-       ?published ?oj_date ?act_date ?oj_id ?oj_number ?oj_act_number ?author WHERE {{
+       ?published ?oj_date ?act_date ?oj_id ?oj_number ?oj_act_number ?author ?comment WHERE {{
   VALUES ?celex {{ "{normalized}"^^xsd:string }}
   ?work cdm:resource_legal_id_celex ?celex .
   OPTIONAL {{ ?work cdm:resource_legal_eli ?eli . }}
@@ -178,15 +208,11 @@ SELECT ?work ?eli ?signature_date ?entry_date ?end_date ?in_force ?type_code ?ye
              OPTIONAL {{ ?oj cdm:publication_general_date_publication ?oj_date . }}
              OPTIONAL {{ ?oj cdm:official-journal_number ?oj_number . }} }}
   OPTIONAL {{ ?work cdm:work_created_by_agent ?author . }}
+  OPTIONAL {{ ?work cdm:resource_legal_comment_internal ?comment . FILTER(STR(?comment) = "{EPHEMERAL}") }}
 }} ORDER BY ?work ?signature_date ?entry_date""")
         if not rows:
             raise MetadataError(f"O SPARQL do CELLAR não devolveu metadados para CELEX {normalized}.")
-        values: dict[str, list[str]] = {}
-        for row in rows:
-            for key, value in row.items():
-                if value and value not in values.setdefault(key, []):
-                    values[key].append(value)
-        return values
+        return values_from_rows(rows)
 
     def relations(self, work_uri: str) -> list[GraphRelation]:
         outgoing = " ".join(f"cdm:{name}" for name in OUTGOING_PREDICATES)
@@ -205,16 +231,7 @@ SELECT ?direction ?relation ?target ?celex ?date WHERE {{
   ?target cdm:resource_legal_id_celex ?celex .
   OPTIONAL {{ ?target cdm:work_date_creation_legacy ?date . }}
 }} ORDER BY ?direction ?relation ?celex""")
-        return [
-            GraphRelation(
-                direction=row.get("direction") or "",
-                predicate=(row.get("relation") or "").rsplit("#", 1)[-1],
-                target_uri=row.get("target"),
-                target_celex=row.get("celex") or "",
-                date=(row.get("date") or "")[:10] or None,
-            )
-            for row in rows
-        ]
+        return relations_from_rows(rows)
 
     def eurovoc(self, work_uri: str, *, language: str = "pt") -> list[str]:
         rows = self.sparql(f"""

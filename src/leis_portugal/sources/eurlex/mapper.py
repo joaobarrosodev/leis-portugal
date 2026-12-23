@@ -23,7 +23,7 @@ from leis_portugal.domain.record import (
     utc_now,
 )
 from leis_portugal.sources.content import SourceContent, SourceDocument
-from leis_portugal.sources.eurlex.client import Expression, GraphRelation
+from leis_portugal.sources.eurlex.client import EPHEMERAL, Expression, GraphRelation
 from leis_portugal.sources.eurlex.xhtml import CellarXhtmlMarkdownConverter
 
 
@@ -37,6 +37,11 @@ DOCUMENT_TYPES = {
     "D": ("decision", "Decisão"),
     "E": ("treaty", "Tratado"),
 }
+# Contado no CELLAR a 23/12/2026: dos 9.109 atos com esta marca e com vigência indicada, 9.108 já não vigoram.
+EPHEMERAL_NOTE = (
+    "O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), "
+    "e por isso é dado como já não estando em vigor."
+)
 # Subtipo a partir do ELI (`reg_del`, `dir_impl`, ...).
 ELI_SUBTYPES = {"del": "Delegado", "impl": "de Execução"}
 OUTGOING_TYPES = {
@@ -216,8 +221,11 @@ class EurLexMapper:
             legal_status = "in_force"
         elif in_force is not None:
             legal_status = "repealed" if any(item.type == "repealed_by" for item in relations) else "not_in_force"
+        elif EPHEMERAL in work.get("comment", []):
+            legal_status = "not_in_force"
         else:
             legal_status = "unknown"
+        status_note = [EPHEMERAL_NOTE] if in_force is None and legal_status == "not_in_force" else []
 
         type_code = _first(work, "type_code") or parts.document_type_code
         document_type, label = DOCUMENT_TYPES.get(type_code, (f"eu_{type_code.lower()}", None))
@@ -275,7 +283,7 @@ class EurLexMapper:
             entry_into_force_dates=sorted(work.get("entry_date", [])),
             end_of_validity_date=_first(work, "end_date"),
             legal_status=legal_status,
-            notes=[number_note] if number_note else [],
+            notes=[*([number_note] if number_note else []), *status_note],
             language=language,
             version=Version(
                 kind="consolidated" if consolidated_celex else "original",

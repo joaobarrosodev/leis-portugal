@@ -185,6 +185,14 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
 - **Lacunas conferidas:** uma falha nova não tem `nota`, e a execução fica a vermelho até alguém abrir a página, confirmar que é a fonte e escrever a nota (`reports/*_failures.jsonl`). É de propósito.
 - **3 só existem no sitemap** (o Regulamento n.º 470-A/2015, uma Declaração de Rectificação n.º 7/2022 `…-180477395` e o Decreto n.º 2069-D/1916, que é o 2609-D): não se sabe se existem; ficam com nota.
 
+## Atos da UE já fora de vigor: lista e coletor prontos, por descarregar (23/12)
+
+Faltam 131.853 atos (`reports/eurlex-fora-de-vigor.md`): 72.076 com texto em português, 44.481 em inglês e 15.214 quase só em francês.
+
+- **Regra do João (23/12):** português quando existe; senão, a versão inglesa, traduzida depois. Os que nem inglês têm ficam em francês até ele decidir.
+- **Descarga:** `collect eurlex-lote`, com duas sessões no máximo, depois de acabar a recolha do Tribunal de Justiça da UE, que usa a mesma fonte.
+- **Falta:** cortar os atos do texto dos PDF, limpar os nomes de pessoas e medir o que escapa, e só depois gravar no `data/`. A tradução espera pela proposta com o custo.
+
 ## Numeração dos artigos
 
 - A recolha do DRE corrige as gralhas isoladas dos registos novos, mas não os números repetidos. Se um dos 34 repetidos (`reports/numeracao_artigos_corrigidos.jsonl`) voltar a ser recolhido, perde a correção: corre-se outra vez `scripts/corrigir_numeracao.py --repetidos --escrever`.

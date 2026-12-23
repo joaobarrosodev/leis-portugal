@@ -55,6 +55,13 @@ def test_retries_server_errors_and_network_failures_then_succeeds():
     assert sleeps == [2, 4]
 
 
+def test_an_accepted_request_without_an_answer_is_retried():
+    """O CELLAR responde às vezes 202, sem dados, quando está carregado."""
+    client, session, _ = _client([FakeResponse(202, text=""), FakeResponse(200, {"ok": True})], max_retries=1)
+    assert client.get("https://example.org").json() == {"ok": True}
+    assert len(session.requests) == 2
+
+
 def test_client_errors_are_not_retried():
     client, session, _ = _client([FakeResponse(404)], max_retries=3)
     with pytest.raises(FetchError, match="HTTP 404"):
