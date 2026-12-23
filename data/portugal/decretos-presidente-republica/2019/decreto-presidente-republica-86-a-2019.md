@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:127442550:por
 title: Decreto do Presidente da República n.º 86-A/2019
 short_title: null
-summary: É indultado da pena acessória de expulsão pelo período de cinco anos, aplicada a António Pereira Semedo no Proc.º
-  n.º 10/03.6PESTB, por razões humanitárias
+summary: É indultado da pena acessória de expulsão pelo período de cinco anos, aplicada a [nome] no Proc.º n.º [número], por
+  razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 20 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado da pena acessória de expulsão pelo período de cinco anos, aplicada a António Pereira Semedo no Proc.º n.º 10/03.6PESTB, por razões humanitárias.
+É indultado da pena acessória de expulsão pelo período de cinco anos, aplicada a [nome] no Proc.º n.º [número], por razões humanitárias.
 
 Assinado em 20 de dezembro de 2019.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:374027:por
 title: Decreto do Presidente da República n.º 62-AL/2001
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Evaristo Fernandes Gonçalves
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País, aplicada a Evaristo Fernandes Gonçalves, de 28 anos de idade, no processo n.º 191/96.3GCLSB da 2.ª Vara Mista do Tribunal Judicial da Comarca de Loures é revogada, por indulto.
+A pena acessória de expulsão do País, aplicada a [nome], de 28 anos de idade, no processo n.º [número] da 2.ª Vara Mista do Tribunal Judicial da Comarca de Loures é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

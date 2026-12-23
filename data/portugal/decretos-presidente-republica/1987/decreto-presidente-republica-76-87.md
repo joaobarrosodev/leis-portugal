@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305434:por
 title: Decreto do Presidente da República n.º 76/87
 short_title: null
-summary: Reduz, por indulto, em dois anos de prisão a pena residual de prisão aplicada a Manuel José Gertrudes no processo
-  n.º 271/81 da 2.ª Secção do Tribunal Judicial de Loulé
+summary: Reduz, por indulto, em dois anos de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número] da
+  2.ª Secção do Tribunal Judicial de Loulé
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Manuel José Gertrudes, de 24 anos de idade, no processo n.º 271/81 da 2.ª Secção do Tribunal Judicial de Loulé é reduzida, por indulto, em dois anos de prisão.
+A pena residual de prisão aplicada a [nome], de 24 anos de idade, no processo n.º [número] da 2.ª Secção do Tribunal Judicial de Loulé é reduzida, por indulto, em dois anos de prisão.
 
 Assinado em 22 de Dezembro de 1987.
 

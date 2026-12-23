@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597531:por
 title: Decreto do Presidente da República n.º 71-AU/2005
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Carlos Alberto Pereira Costa
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Carlos Alberto Pereira Costa, de 33 anos de idade, no processo n.º 118/01.2PTSTB, do 1.º Juízo de Competência Criminal do Tribunal Judicial de Setúbal, por razões humanitárias.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 33 anos de idade, no processo n.º [número], do 1.º Juízo de Competência Criminal do Tribunal Judicial de Setúbal, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

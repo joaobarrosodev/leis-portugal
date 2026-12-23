@@ -95,7 +95,7 @@ I – Relatório
 
 4. Veio então o recorrente responder ao convite de aperfeiçoamento, referindo pretender:
 
-«1. A apreciação da ilegalidade ao abrigo do artigo 379.º, n.º 1, al. b) do CPP, porquanto o recorrente foi condenado por factos diversos do descritos na acusação, fora dos casos e condições previstas nos arts. 358.º e 359.º do CPP, no tocante ao crime de violência doméstica cometido contra a ofendida, sua filha, Inês Mariana.
+«1. A apreciação da ilegalidade ao abrigo do artigo 379.º, n.º 1, al. b) do CPP, porquanto o recorrente foi condenado por factos diversos do descritos na acusação, fora dos casos e condições previstas nos arts. 358.º e 359.º do CPP, no tocante ao crime de violência doméstica cometido contra a ofendida, sua filha, [nome].
 
 2. E isto, sempre colocando o recorrente à apreciação do Tribunal Constitucional, a constitucionalidade da norma do artigo 412.º, n.º 3 e 4 do CPP, na interpretação que levou ao não conhecimento do recurso quanto à matéria de facto, com a amplitude desejada.
 
@@ -131,7 +131,7 @@ Permanecendo o objeto do recurso indeterminado, o Tribunal Constitucional não p
 
 2. Incidindo sobre a constitucionalidade da norma do artigo 412º, n.º 3 e 4 do CPP, na interpretação que levou ao não conhecimento do recurso quanto à matéria de facto, com a amplitude desejada e que diga-se urgia e urge ser apreciada.
 
-3. A apreciação da ilegalidade ao abrigo do artigo 379º, n.º 1 al. b) do CPP, porquanto o recorrente foi condenado por factos diversos dos descritos na acusação, fora dos casos e condições previstas nos arts. 358º e 359º, do CPP, no tocante ao crime de violência doméstica alegadamente cometido contra a ofendida, sua filha, Inês Mariana.
+3. A apreciação da ilegalidade ao abrigo do artigo 379º, n.º 1 al. b) do CPP, porquanto o recorrente foi condenado por factos diversos dos descritos na acusação, fora dos casos e condições previstas nos arts. 358º e 359º, do CPP, no tocante ao crime de violência doméstica alegadamente cometido contra a ofendida, sua filha, [nome].
 
 4. E isto, sempre colocando o recorrente à apreciação do Tribunal Constitucional, a constitucionalidade da norma do artigo 412.º, n.º 3 e 4 do CPP, na interpretação que levou ao não conhecimento do recurso quanto à matéria de facto, com a amplitude desejada, como se disse.
 

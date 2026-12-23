@@ -14,7 +14,7 @@ from __future__ import annotations
 import re
 import unicodedata
 from collections import Counter
-from collections.abc import Iterable
+from collections.abc import Callable, Iterable, Mapping
 from typing import NamedTuple
 
 from . import anonimizacao as anon
@@ -236,3 +236,178 @@ def private_only(findings: Iterable[Finding], holders: set[str]) -> list[Finding
         return finding.kind == "nome" and any(words <= name and len(words) >= 2 for name in known)
 
     return [finding for finding in findings if not is_holder(finding)]
+
+
+# Num ato com particulares saem também os números e as moradas que a separação deixa passar por serem comuns em quadros.
+_KEPT_NUMBERS = {"cartao", "codigo_postal", "ip"}
+_RESIDENCE = re.compile(r"(?i:\b(?:residente|morador[a]?|domiciliad[oa])s?\s+(?:em|n[ao]s?|[àa])\s+)([^,;.\n]{3,80})")
+# Onde vive alguém: a rua da casa, mesmo sem «residente», e as moradas de emigrantes.
+_DWELLING = re.compile(
+    r"(?i:\b(?:habita[çc][ãa]o|moradia|casa|fogo|apartamento)\b[^.;:]{0,60}?\b(?:sit[oa]|situad[oa]|localizad[oa])\s+(?:em|n[ao]|[àa]|ao)\s+)"
+    r"((?i:rua|avenida|travessa|largo|canada|caminho|estrada|bairro|beco|urbaniza[çc][ãa]o|loteamento|lugar)\b[^,;.\n]{0,70}"
+    r"(?:,?\s*n\.?\s?[º°o.]*\s*\d+[-\w]*)?)"
+)
+_FOREIGN_ADDRESS = re.compile(
+    r"\b(\d{1,5}[\s,]+(?:[A-Z][\w.'-]*\s+){1,4}(?:St|Street|Ave|Avenue|Rd|Road|Dr|Drive|Ln|Lane|Ct|Court|Blvd|Way|Place|Crescent|Cres)\b[^;\n]{0,45})"
+)
+# Mapas de proprietários, moradas de emigrantes e texto com as letras espaçadas («J o ã o»): a regra não os lê bem.
+_OWNERS_TABLE = re.compile(
+    r"(?i)\btitular(?:es)?\s+inscrit|\b(?:mapa|planta|lista|rela[çc][ãa]o|identifica[çc][ãa]o)\s+(?:\w+\s+){0,4}(?:expropria|propriet[áa]ri|interessad|parcelas)"
+    r"|\bmoradas?\s*(?::|d[aeo]s?\s+propriet)|\bpropriet[áa]ri[oa]s?\s*(?:/|e|ou)\s*(?:outros\s+)?(?:titular|interessad|usufrut)"
+)
+_ABROAD = re.compile(
+    r"\b(?i:street|avenue|road|ontario|ont[áa]rio|toronto|mississauga|calif[óo]rnia|massachusetts|rhode\s+island|bermuda)\b"
+    r"|\b[A-Z]{2}\.?\s*\d{5}\b|\d\s+[A-Z][\w ]+\bAV\."
+)
+_SPACED = re.compile(r"(?:\b[^\W\d_] ){4,}|\b[B-DF-NP-Z] [a-zà-ÿ]{3,}")
+_RESIDENCE_LEFT = re.compile(
+    r"(?i)resid(?:ente|ência|encia)s?\s+(?:em|n[ao])\s+(?!\.\.\.|regi[ãa]o|a[çc]ores|ilha|território|concelho|freguesia|país)"
+)
+# «Norte – …; Sul – Zulmo xarepe Zambujo»: quem está a seguir ao ponto cardeal é um vizinho, escrito como estiver.
+_NEIGHBOUR = re.compile(r"\b(?i:norte|sul|nascente|poente|leste|oeste)\s*[-–—:;,]\s*(?:com\s+)?([A-ZÀ-Ü][a-zà-ÿ]{2,}[^;,.:\n]{2,60})")
+MAX_PASSES = 4
+
+
+def exact_holders(counts: Mapping[str, int]) -> set[str]:
+    """Titulares que ficam nos atos com particulares: só o nome completo, com três palavras ou mais. Aqui, na dúvida, corta-se."""
+    return {name for name, acts in counts.items() if acts >= HOLDER_ACTS and len(name.split()) >= 3}
+
+
+_PAIR = re.compile(r"(?<![\w.])([^\W\d_][\w'’-]+)[\s.]+(?:(?:d[aeo]s?|e|D[AEO]S?|E)\s+)?([^\W\d_][\w'’-]+)")
+_BESIDE_INITIALS = re.compile(
+    r"(?:(?<=[A-ZÀ-Ü]\.\.\.)[\s.,]{1,3}(?:(?:[a-zà-ÿ]{1,4}|D[AEO]S?|E)\s+){0,3}([A-ZÀ-Ü][\wÀ-ÿ'’-]{2,})"
+    r"|(?<!\w)([A-ZÀ-Ü][\wÀ-ÿ'’-]{2,})(?=\s+(?:(?i:d[aeo]s?|e)\s+)?[A-ZÀ-Ü]\.\.\.))"
+)
+KNOWN_PAIR_ACTS = 5
+# Um currículo identifica a pessoa mesmo sem o nome; e uma firma «Zulmo Xarepe & Herdeiros» é o nome de alguém.
+_CURRICULUM = re.compile(
+    r"(?i)\bestado\s+civil\s*:|\bdata\s+de\s+nascimento\s*:|\bcurr[íi]cul(?:um|o)\s+vit(?:ae|[æ])|\b(?:nota|s[íi]ntese)\s+curricular\b"
+)
+_HEIRS = re.compile(r"((?:[A-ZÀ-Ü][\wÀ-ÿ'’-]+\s+(?:d[aeo]s?\s+)?){2,6})(?=(?:&|e)\s*,?\s*(?:Her|Suc|Irm|Viúva))")
+
+
+def capital_pairs(text: str) -> set[tuple[str, str]]:
+    """Os pares de palavras seguidas com maiúscula: «Vila Franca», «Mota Amaral»."""
+    words = [(match.start(), match.end(), match.group(0)) for match in re.finditer(r"[^\W\d_][\w'’-]+", text)]
+    words = [item for item in words if item[2].lower() not in {"da", "de", "do", "das", "dos"}]
+    return {
+        (first[2].lower(), second[2].lower())
+        for first, second in zip(words, words[1:], strict=False)
+        if first[2][0].isupper()
+        and second[2][0].isupper()
+        and second[0] - first[1] <= 6
+        and not re.search(r"[,;:()\d]", text[first[1] : second[0]])
+    }
+
+
+def _is_listed(word: str) -> bool:
+    return word.capitalize() in anon.SURNAMES or _is_first_name(word.capitalize())
+
+
+def _cut_unknown_pairs(text: str, known: set[tuple[str, str]]) -> tuple[str, int]:
+    """Segunda rede, para os nomes que o OCR estragou: «Zulrno Xarepe» não começa por um nome próprio da lista.
+
+    Corta os pares com maiúscula em que uma palavra é um apelido ou um nome da lista e que não aparecem nos atos sem
+    particulares, e os apelidos encostados a iniciais. Também corta alguns lugares e firmas pouco falados."""
+    unknown = {
+        pair
+        for pair in capital_pairs(text)
+        if pair not in known and any(map(_is_listed, pair)) and not _BREAK & {w.capitalize() for w in pair}
+    }
+    total = 0
+    for first, second in sorted(unknown):
+        pattern = rf"(?<!\w)({re.escape(first)})([\s.]+(?:d[aeo]s?\s+)?)({re.escape(second)})(?!\w)"
+
+        def cut(match: re.Match[str]) -> str:
+            if not (match[1][0].isupper() and match[3][0].isupper()) or _COMPANY.search(match.string[match.end() : match.end() + 60]):
+                return match[0]
+            return f"{match[1][0]}...{match[2]}{match[3][0]}..."
+
+        changed = re.sub(pattern, cut, text, flags=re.I)
+        total += changed != text
+        text = changed
+
+    def cut_beside(match: re.Match[str]) -> str:
+        word = match[1] or match[2]
+        if not _is_listed(word) or word.capitalize() in _BREAK | _NOT_PERSON:
+            return match[0]
+        return match[0][: -len(word)] + word[0] + "..."
+
+    for _ in range(MAX_PASSES):  # «J... Xarepe do Zambujo»: cada volta corta mais um
+        changed = _BESIDE_INITIALS.sub(cut_beside, text)
+        if changed == text:
+            break
+        total, text = total + 1, changed
+    return re.sub(r"(\.\.\.\s+)[A-ZÀ-Ü][\w'’-]+(,?\s+n\.?\s?[º°o]\s*)\d+", r"\1...\2...", text), total
+
+
+def clean(
+    text: str, entities_of: Callable[[str], list[tuple[int, int, str]]], holders: set[str], known_pairs: set[tuple[str, str]]
+) -> tuple[str | None, int]:
+    """O texto sem os particulares (nomes em iniciais, números e moradas em reticências) e quantos cortes levou.
+
+    Repete até uma leitura nova não encontrar ninguém. Devolve `None` se ainda sobrar alguém, se o ato disser onde
+    fica a casa de uma pessoa ou se trouxer um currículo ou um mapa de
+    proprietários: esses não se limpam por regra."""
+    text, cuts = joined(text), 0
+    if any(pattern.search(text) for pattern in (_CURRICULUM, _OWNERS_TABLE, _ABROAD)) or len(_SPACED.findall(text)) >= 3:
+        return None, cuts
+    text, cuts = _HEIRS.subn(lambda match: anon.initials(match[1].strip()) + " ", text)
+    for _ in range(MAX_PASSES):
+        entities = entities_of(text)
+        findings, _ = scan(text, entities)
+        if any(
+            finding.kind == "residencia" and finding.value.lower().startswith(("atribu", "dr", "eng", "prof", "sr")) for finding in findings
+        ):
+            return None, cuts
+        names = {finding.value for finding in findings if finding.kind == "nome" and _key(finding.value) not in holders}
+        if not names:
+            text, more = _cut_unknown_pairs(text, known_pairs)
+            return (None if _numbers_left(text) or _RESIDENCE_LEFT.search(text) else text), cuts + more
+        for name in sorted(names, key=len, reverse=True):
+            pattern = r"(?<!\w)" + r"\s+".join(map(re.escape, name.split())) + r"(?!\w)"
+            text, count = re.subn(pattern, anon.initials(name).replace("\\", r"\\"), text)
+            cuts += count
+        replaced: list[anon.Replacement] = []
+        text = anon._replace_after_initials(text, replaced)
+        text = anon._replace_loose_surnames(text, dict.fromkeys(names, "papel"), entities_of(text), replaced)
+        text, numbers = _cut_numbers(text)
+        cuts += len(replaced) + numbers
+    return None, cuts
+
+
+def _cut_neighbour(match: re.Match[str]) -> str:
+    words = match[1].split()
+    if not _is_first_name(words[0]) or _NOT_PERSON & set(words):
+        return match[0]
+    return match[0][: -len(match[1])] + "..."
+
+
+def _cut_numbers(text: str) -> tuple[str, int]:
+    total = 0
+    text = _NEIGHBOUR.sub(_cut_neighbour, text)
+    own = [("morada", _FOREIGN_ADDRESS), ("residencia", _RESIDENCE), ("casa", _DWELLING)]
+    patterns = own + [(kind, pattern) for kind, pattern in anon._IDENTIFIERS if kind not in _KEPT_NUMBERS]
+    for kind, pattern in patterns:
+
+        def cut(match: re.Match[str], kind: str = kind) -> str:
+            nonlocal total
+            group = 1 if match.lastindex else 0
+            if not _is_private(kind, match.group(group), match.string[max(0, match.start() - 60) : match.start()]):
+                return match.group(0)
+            total += 1
+            start, end = match.start(group) - match.start(), match.end(group) - match.start()
+            return match.group(0)[:start] + "..." + match.group(0)[end:]
+
+        text = pattern.sub(cut, text)
+    return text, total
+
+
+def _numbers_left(text: str) -> bool:
+    """Um número de identificação que a regra não cortou («titular do bilhete … emitido … 1234567»)."""
+    return any(
+        re.search(r"\d[\d .]{5,}\d", text[match.end() : match.end() + 80])
+        for kind, pattern in _PERSONAL_DATA
+        if kind == "identificacao"
+        for match in pattern.finditer(text)
+    )

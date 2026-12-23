@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2265072:por
 title: Deliberação n.º 8/2009/A
 short_title: null
-summary: Nomeação - Ana Luísa de Freitas Silva Meireles Monteiro
+summary: Nomeação - [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,6 +85,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E.P.E, de 19 de Novembro de 2008, foi autorizada a passagem ao regime de Técnica de Radiologia de 1.ªClasse, Escalão I, Índice 128.
 
-Ana Luísa de Freitas Silva Meireles Monteiro
+[nome]
 
 18 de Dezembro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

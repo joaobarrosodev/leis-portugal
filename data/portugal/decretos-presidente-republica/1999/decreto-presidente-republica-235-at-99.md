@@ -4,8 +4,8 @@ id: pt:dre:380683:por
 title: Decreto do Presidente da República n.º 235-AT/99
 short_title: null
 summary: Comuta, por indulto, na pena determinada de oito anos e quatro meses de prisão a pena de prisão relativamente indeterminada
-  aplicada a António José Correia Madeira no processo n.º 173/85 do Tribunal de Loulé e revoga, por indulto, a pena aplicada
-  no processo n.º 725/85 do Tribunal de Grândola
+  aplicada a [nome] Madeira no processo n.º [número] do Tribunal de Loulé e revoga, por indulto, a pena aplicada no processo
+  n.º [número] do Tribunal de Grândola
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -89,9 +89,9 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena de prisão relativamente indeterminada aplicada a António José Correia Madeira, de 46 anos de idade, no processo n.º 173/85 do Tribunal de Loulé é comutada, por indulto, na pena determinada de oito anos e quatro meses de prisão.
+A pena de prisão relativamente indeterminada aplicada a [nome] Madeira, de 46 anos de idade, no processo n.º [número] do Tribunal de Loulé é comutada, por indulto, na pena determinada de oito anos e quatro meses de prisão.
 
-Por outro lado, a pena aplicada no processo n.º 725/85 do Tribunal de Grândola é revogada, por indulto.
+Por outro lado, a pena aplicada no processo n.º [número] do Tribunal de Grândola é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

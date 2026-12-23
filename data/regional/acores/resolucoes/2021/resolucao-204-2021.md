@@ -4,7 +4,7 @@ id: pt:dre:169531657:por
 title: Resolução n.º 204/2021
 short_title: null
 summary: Resolve o contrato n.º 51/DRA/2016 para a “Concessão de Exploração do Parque de Campismo e Caravanismo das Sete Cidades,
-  em São Miguel", celebrado, em 16 de setembro de 2016, entre a Região Autónoma do Açores e Dário Dinis da Sousa Ponte.
+  em São Miguel", celebrado, em 16 de setembro de 2016, entre a Região Autónoma do Açores e [nome].
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 Resolução do Conselho do Governo n.º 204/2021 de 10 de agosto de 2021
 
-Através da Resolução do Conselho do Governo n.º 128/2016, de 26 de julho, publicada no Jornal Oficial, I Série, n.º 95, de 26 de julho de 2016, o Conselho do Governo, no âmbito do procedimento de contratação pública para a “Concessão de Exploração do Parque de Campismo e Caravanismo das Sete Cidades, em São Miguel”, tomou a decisão de adjudicar o procedimento ao adjudicatário Dário Dinis da Sousa Ponte, pelo prazo de vinte anos, compreendendo a execução da solução quatro constante do n.º 2 da cláusula 5.ª do Caderno de Encargos patenteado no procedimento.
+Através da Resolução do Conselho do Governo n.º 128/2016, de 26 de julho, publicada no Jornal Oficial, I Série, n.º 95, de 26 de julho de 2016, o Conselho do Governo, no âmbito do procedimento de contratação pública para a “Concessão de Exploração do Parque de Campismo e Caravanismo das Sete Cidades, em São Miguel”, tomou a decisão de adjudicar o procedimento ao adjudicatário [nome], pelo prazo de vinte anos, compreendendo a execução da solução quatro constante do n.º 2 da cláusula 5.ª do Caderno de Encargos patenteado no procedimento.
 
 Nessa sequência, em 16 de setembro de 2016, foi celebrado o contrato n.º 51/DRA/2016 para a “CONCESSÃO DE EXPLORAÇÃO DO PARQUE DE CAMPISMO E CARAVANISMO DAS SETE CIDADES, EM SÃO MIGUEL", o qual iniciou a sua produção de efeitos à data da sua assinatura, sendo que o concessionário dispunha de noventa dias, a contar daquela data, para apresentar o projeto de execução e de sessenta dias, após a notificação da aprovação do projeto pelo concedente, para apresentar os licenciamentos necessários, bem como iniciar a execução da obra.
 
@@ -109,7 +110,7 @@ Pelo exposto, verifica-se a existência de uma deficiência grave, quer na organ
 
 Assim, nos termos das alíneas a), d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo das disposições conjugadas do artigo 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 4/2015, de 7 de janeiro, e, ainda, do n.º 1 do artigo 109.º e da alínea e) do n.º 1 do artigo 423.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação em vigor, o Conselho do Governo resolve o seguinte:
 
-1 - Resolver o contrato n.º 51/DRA/2016 para a “Concessão de Exploração do Parque de Campismo e Caravanismo das Sete Cidades, em São Miguel", celebrado, em 16 de setembro de 2016, entre a Região Autónoma do Açores e Dário Dinis da Sousa Ponte, pelo prazo de vinte anos.
+1 - Resolver o contrato n.º 51/DRA/2016 para a “Concessão de Exploração do Parque de Campismo e Caravanismo das Sete Cidades, em São Miguel", celebrado, em 16 de setembro de 2016, entre a Região Autónoma do Açores e [nome], pelo prazo de vinte anos.
 
 2 - Reverter os bens entregues ao concedente, através do Auto de Entrega de 30 de junho de 2017, nomeadamente o imóvel rústico denominado “Cerrado Novo – Faial – Rua e Baltar”, com a área de 33.678 m2, inscrito na matriz predial rústica da freguesia das Setes Cidades, concelho de Ponta Delgada, sob o artigo 30, Secção TAT7, e descrito na Conservatória do Registo Predial de Ponta Delgada sob o n.º 00041/310192.
 

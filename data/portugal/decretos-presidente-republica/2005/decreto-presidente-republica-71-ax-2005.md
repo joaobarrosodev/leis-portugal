@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597533:por
 title: Decreto do Presidente da República n.º 71-AX/2005
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Paulo José Fialho Augusto
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Paulo José Fialho Augusto, de 32 anos de idade, no processo n.º 687/99.5SDLSB, da 1.ª Secção da 2.ª Vara Criminal de Lisboa, é reduzida, por indulto, em 2 anos de prisão, por razões de socialização.
+A pena residual de prisão aplicada a [nome], de 32 anos de idade, no processo n.º [número], da 1.ª Secção da 2.ª Vara Criminal de Lisboa, é reduzida, por indulto, em 2 anos de prisão, por razões de socialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

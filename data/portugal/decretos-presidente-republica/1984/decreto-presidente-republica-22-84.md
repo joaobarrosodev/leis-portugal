@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:660762:por
 title: Decreto do Presidente da República n.º 22/84
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Serafim de Jesus Cardoso
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 25 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos da alínea e) do n.º 1 do artigo 137.º da Constituição, o seguinte:
 
-A pena residual de 6 anos, 1 mês e 10 dias de prisão aplicada a Serafim de Jesus Cardoso no processo n.º 151/82 do Tribunal Judicial de Estremoz é reduzida, por indulto, em 18 meses de prisão.
+A pena residual de 6 anos, 1 mês e 10 dias de prisão aplicada a [nome] no processo n.º [número] do Tribunal Judicial de Estremoz é reduzida, por indulto, em 18 meses de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

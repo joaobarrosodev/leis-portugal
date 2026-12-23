@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:275821:por
 title: Decreto do Presidente da República n.º 138-X/2006
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a José Carlos Teixeira Fernandes
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a José Carlos Teixeira Fernandes, de 29 anos de idade, no processo n.º 1492/00.3PULSB, da 3.ª Secção da 1.ª Vara Criminal de Lisboa, é reduzida, por indulto, em 2 anos de prisão, por razões de ressocialização.
+A pena residual de prisão aplicada a [nome], de 29 anos de idade, no processo n.º [número], da 3.ª Secção da 1.ª Vara Criminal de Lisboa, é reduzida, por indulto, em 2 anos de prisão, por razões de ressocialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

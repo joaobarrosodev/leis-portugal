@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 841/2000 (2.ª série)
 
-Edital n.º 841/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital de Lisboa, no processo disciplinar n.º 83/D/99, foi aplicada ao Dr. Luís Filipe Costa da Silva Ferreira, que usa o nome profissional de Luís Filipe Ferreira, a pena disciplinar de um ano de suspensão da sua inscrição, por violação do disposto nos n.os 1 e 3 do artigo 76.º, no artigo 83.º, n.º 1, alíneas d), g), h) e j), todos do Estatuto da Ordem dos Advogados. O cumprimento da pena teve início a 13 de Dezembro de 2000.
+Edital n.º 841/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital de Lisboa, no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que usa o nome profissional de [nome], a pena disciplinar de um ano de suspensão da sua inscrição, por violação do disposto nos n.os 1 e 3 do artigo 76.º, no artigo 83.º, n.º 1, alíneas d), g), h) e j), todos do Estatuto da Ordem dos Advogados. O cumprimento da pena teve início a 13 de Dezembro de 2000.
 
 15 de Dezembro de 2000. - O Bastonário, António Pires de Lima.

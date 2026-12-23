@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 1388/2003 (2.ª série)
 
-Edital n.º 1388/2003 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 16 de Junho de 2003, é dada sem efeito a suspensão da inscrição do Dr. Bento Ribeiro (cédula profissional n.º 10 916-L) que consta no despacho n.º 10 460/97 (2.ª série), publicado no Diário da República, 2.ª série, n.º 255, de 4 de Novembro de 1997, tendo sido nesta data efectuados todos os averbamentos e comunicações.
+Edital n.º 1388/2003 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 16 de Junho de 2003, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]) que consta no despacho n.º 10 460/97 (2.ª série), publicado no Diário da República, 2.ª série, n.º 255, de 4 de Novembro de 1997, tendo sido nesta data efectuados todos os averbamentos e comunicações.
 
 11 de Novembro de 2003. - O Bastonário, José Miguel Júdice.

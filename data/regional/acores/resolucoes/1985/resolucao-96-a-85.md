@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30977608:por
 title: Resolução n.º 96-A/85
 short_title: null
-summary: "Adjudica à Firma Custódio Cardoso Pereira o fornecimento de quatro instrumentais para as bandas, incluindo a gravação\
-  \ da Sigla DRAC e respectiva numeração.\0"
+summary: Adjudica à Firma [nome] o fornecimento de quatro instrumentais para as bandas, incluindo a gravação da Sigla DRAC
+  e respectiva numeração.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380570:por
 title: Decreto do Presidente da República n.º 235-AF/99
 short_title: null
-summary: Reduz, por indulto, em dois anos de prisão a pena residual de prisão aplicada a Alcino Manuel Parente
+summary: Reduz, por indulto, em dois anos de prisão a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Alcino Manuel Parente, de 38 anos de idade, no processo n.º 78/99 da 2.ª Vara Mista do Tribunal Judicial de Vila Nova de Gaia é reduzida, por indulto, em dois anos de prisão.
+A pena residual de prisão aplicada a [nome], de 38 anos de idade, no processo n.º [número] da 2.ª Vara Mista do Tribunal Judicial de Vila Nova de Gaia é reduzida, por indulto, em dois anos de prisão.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

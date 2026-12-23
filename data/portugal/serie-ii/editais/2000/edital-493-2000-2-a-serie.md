@@ -86,6 +86,6 @@ validation:
 
 # Edital n.º 493/2000 (2.ª série)
 
-Edital n.º 493/2000 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 15 de Junho do corrente e com efeitos a partir da mesma data, e ao abrigo do artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e do artigo 11.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, foi levantada a suspensão da inscrição do Dr. Luís da Costa Tavares, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 493/2000 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 15 de Junho do corrente e com efeitos a partir da mesma data, e ao abrigo do artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e do artigo 11.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, foi levantada a suspensão da inscrição do Dr. [nome], tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 23 de Junho de 2000. - Pelo Bastonário, (Assinatura ilegível.)

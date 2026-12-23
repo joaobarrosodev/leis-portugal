@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:426526:por
 title: Decreto do Presidente da República n.º 60-U/93
 short_title: null
-summary: Indulta a pena remanescente de prisão aplicada a António Manuel Serra Castanheira no processo n.º 24/89 do Tribunal
-  de Círculo de Castelo Branco
+summary: Indulta a pena remanescente de prisão aplicada a [nome] no processo n.º [número] do Tribunal de Círculo de Castelo
+  Branco
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-É indultada a pena remanescente de prisão aplicada a António Manuel Serra Castanheira, de 41 anos de idade, no processo n.º 24/89 do Tribunal de Círculo de Castelo Branco.
+É indultada a pena remanescente de prisão aplicada a [nome], de 41 anos de idade, no processo n.º [número] do Tribunal de Círculo de Castelo Branco.
 
 Assinado em 22 de Dezembro de 1993.
 

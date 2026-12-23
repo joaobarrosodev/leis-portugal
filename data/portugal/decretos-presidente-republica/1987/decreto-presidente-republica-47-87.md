@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305428:por
 title: Decreto do Presidente da República n.º 47/87
 short_title: null
-summary: Reduz, por indulto, em quatro meses de prisão a pena residual de prisão aplicada a Juan Humberto Herrera Marinkovich
-  no processo n.º 1548/85 do 3.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
+summary: Reduz, por indulto, em quatro meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número]
+  do 3.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Juan Humberto Herrera Marinkovich, de 25 anos de idade, no processo n.º 1548/85 do 3.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa é reduzida, por indulto, em quatro meses de prisão.
+A pena residual de prisão aplicada a [nome], de 25 anos de idade, no processo n.º [número] do 3.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa é reduzida, por indulto, em quatro meses de prisão.
 
 Assinado em 22 de Dezembro de 1987.
 

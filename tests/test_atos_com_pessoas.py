@@ -155,3 +155,8 @@ def test_texto_vazio():
 def test_sem_as_listas_da_erro(tmp_path):
     with pytest.raises(FileNotFoundError):
         atos_com_pessoas.load_lists(tmp_path)
+
+
+def test_um_cabecalho_com_iva_nao_e_um_nome():
+    text = "| Entidades | 2024 |\n| --- | --- |\n| Sem IVA | Com IVA |"
+    assert atos_com_pessoas.clean(text) == (text, [])

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:638338:por
 title: Decreto do Presidente da República n.º 62-F/2003
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a José Varela Brito
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a José Varela Brito, de 42 anos de idade, no processo n.º 56/98, da 2.ª Vara Criminal de Lisboa, 3.ª Secção, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 42 anos de idade, no processo n.º [número], da 2.ª Vara Criminal de Lisboa, 3.ª Secção, é revogada, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

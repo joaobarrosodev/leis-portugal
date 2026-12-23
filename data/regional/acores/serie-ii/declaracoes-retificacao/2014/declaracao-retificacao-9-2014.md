@@ -4,8 +4,7 @@ id: pt:dre:65974576:por
 title: Declaração de Rectificação n.º 9/2014
 short_title: null
 summary: Retifica o Despacho n.º 1876/2014, de 6 de outubro, publicado na II Série do Jornal Oficial n.º 192, que determina
-  que André Filipe Pereira da Silva Contente, Engenheiro Civil, assegure funções de apoio técnico ao gabinete do Secretário
-  Regional do Mar, Ciência e Tecnologia.
+  que [nome], Engenheiro Civil, assegure funções de apoio técnico ao gabinete do Secretário Regional do Mar, Ciência e Tecnologia.
 jurisdiction: regional
 territory: acores
 document_type: declaracao-retificacao
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

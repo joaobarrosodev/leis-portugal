@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:114399464:por
 title: Decreto do Presidente da República n.º 155-E/2017
 short_title: null
-summary: É indultada, parcialmente, na medida de dois anos, a pena de prisão aplicada a Débora Andreia Oliveira Lopes no Proc.º
-  n.º 1640/16.1YRLSB (execução de sentença estrangeira)
+summary: É indultada, parcialmente, na medida de dois anos, a pena de prisão aplicada a [nome] no Proc.º n.º [número] (execução
+  de sentença estrangeira)
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, parcialmente, na medida de dois anos, a pena de prisão aplicada a Débora Andreia Oliveira Lopes no Proc.º n.º 1640/16.1YRLSB (execução de sentença estrangeira).
+É indultada, parcialmente, na medida de dois anos, a pena de prisão aplicada a [nome] no Proc.º n.º [número] (execução de sentença estrangeira).
 
 Assinado em 22 de dezembro de 2017.
 

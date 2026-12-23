@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:31086632:por
 title: Resolução n.º 107/2002
 short_title: null
-summary: "Autoriza permuta do imóvel, constituído por casa de moradia de rés-do-chão e 1º andar, sito à Rua Padre Adriano\
-  \ Furtado Mendonça, 2, edificado no lote nº 1, freguesia de Arrifes, concelho de Ponta Delgada por casa alta de habitação,\
-  \ sita à Rua da Saúde, 43 A, freguesia de Arrifes, concelho de Ponta Delgada.\0"
+summary: Autoriza permuta do imóvel, constituído por casa de moradia de rés-do-chão e 1º andar, [morada] por casa alta de
+  habitação, [morada].
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

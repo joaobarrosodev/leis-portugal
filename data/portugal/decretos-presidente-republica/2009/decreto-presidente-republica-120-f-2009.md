@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:416798:por
 title: Decreto do Presidente da República n.º 120-F/2009
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a António Dias Moreira Tavares
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a António Dias Moreira Tavares, de 44 anos de idade, no processo n.º 4582/04.0TDLSB, da 3.ª Secção da 3.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 44 anos de idade, no processo n.º [número], da 3.ª Secção da 3.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões humanitárias.
 
 Assinado em 22 de Dezembro de 2009.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:205199893:por
 title: Decreto do Presidente da República n.º 176-B/2022
 short_title: null
-summary: É indultada do remanescente da pena de 5 anos de prisão, aplicada a Rubia Abreu Fernandes no processo n.º 3/20.9GAELV
-  do Tribunal Judicial da Comarca de Portalegre, por razões humanitárias
+summary: É indultada do remanescente da pena de 5 anos de prisão, aplicada a [nome] no processo n.º [número] do Tribunal Judicial
+  da Comarca de Portalegre, por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -89,7 +89,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada do remanescente da pena de 5 anos de prisão, aplicada a Rubia Abreu Fernandes no processo n.º 3/20.9GAELV do Tribunal Judicial da Comarca de Portalegre, por razões humanitárias.
+É indultada do remanescente da pena de 5 anos de prisão, aplicada a [nome] no processo n.º [número] do Tribunal Judicial da Comarca de Portalegre, por razões humanitárias.
 
 Assinado em 22 de dezembro de 2022.
 

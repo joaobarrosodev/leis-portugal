@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:275808:por
 title: Decreto do Presidente da República n.º 138-I/2006
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a António Abel da Piedade dos Santos
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a António Abel da Piedade dos Santos, de 62 anos de idade, no processo n.º 261/02.OGBAND, do 1.º Juízo do Tribunal Judicial de Anadia, por razões humanitárias.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 62 anos de idade, no processo n.º [número], do 1.º Juízo do Tribunal Judicial de Anadia, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

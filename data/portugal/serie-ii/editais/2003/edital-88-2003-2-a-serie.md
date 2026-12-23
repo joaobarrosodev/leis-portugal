@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 88/2003 (2.ª série)
 
-Edital n.º 88/2003 (2.ª série). - Para os legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 7 de Janeiro de 2003, é dada sem efeito a suspensão da Dr.ª Maria Helena B. Camacho, edital n.º 1317/2002, publicado no Diário da República, 2.ª série, n.º 251, de 30 de Outubro de 2002, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 88/2003 (2.ª série). - Para os legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 7 de Janeiro de 2003, é dada sem efeito a suspensão da Dr.ª [nome], edital n.º 1317/2002, publicado no Diário da República, 2.ª série, n.º 251, de 30 de Outubro de 2002, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 7 de Janeiro de 2003. - O Bastonário, José Miguel Júdice.

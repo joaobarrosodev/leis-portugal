@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 577/2005 (2.ª série)
 
-Edital n.º 577/2005 (2.ª série). - Rogério Alves, bastonário da Ordem dos Advogados, faz saber que, por acórdão de 25 de Maio de 2004, proferido pela 4.ª Secção do Conselho de Deontologia de Lisboa, no processo disciplinar n.º 190/D/2003, foi aplicada à Dr.ª Graça Maria de Ornelas Nunes, que também usa e assina Graça Ornelas Nunes, titular da cédula profissional n.º 9961 L, a pena disciplinar de um ano de suspensão da sua inscrição, prevista na alínea e) do n.º 1 do artigo 101.º do Estatuto da Ordem dos Advogados, por violação do disposto nos artigos 76.º, n.os 1 e 2, 78.º, alínea a), e 79.º, todos do Estatuto da Ordem dos Advogados.
+Edital n.º 577/2005 (2.ª série). - Rogério Alves, bastonário da Ordem dos Advogados, faz saber que, por acórdão de 25 de Maio de 2004, proferido pela 4.ª Secção do Conselho de Deontologia de Lisboa, no processo disciplinar n.º [número], foi aplicada à Dr.ª [nome], que também usa e assina [nome], titular da cédula profissional n.º [número], a pena disciplinar de um ano de suspensão da sua inscrição, prevista na alínea e) do n.º 1 do artigo 101.º do Estatuto da Ordem dos Advogados, por violação do disposto nos artigos 76.º, n.os 1 e 2, 78.º, alínea a), e 79.º, todos do Estatuto da Ordem dos Advogados.
 
 O cumprimento da presente pena terá início a partir do dia imediato ao do levantamento da suspensão, situação que presentemente se encontra.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:132636092:por
 title: Decreto do Presidente da República n.º 20-C/2020
 short_title: null
-summary: É indultada do remanescente da pena de três anos e seis meses de prisão, aplicada a Amarilde Dias Pires Fernandes
-  no âmbito do processo n.º 146/13.5GBABT, por razões humanitárias
+summary: É indultada do remanescente da pena de três anos e seis meses de prisão, aplicada a [nome] no âmbito do processo
+  n.º [número], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -92,7 +92,7 @@ de 27 de abril
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição e do artigo 3.º da [Lei n.º 9/2020](https://diariodarepublica.pt/dr/detalhe/lei/9-2020-131338919), de 10 de abril, o seguinte:
 
-É indultada do remanescente da pena de três anos e seis meses de prisão, aplicada a Amarilde Dias Pires Fernandes no âmbito do processo n.º 146/13.5GBABT, por razões humanitárias.
+É indultada do remanescente da pena de três anos e seis meses de prisão, aplicada a [nome] no âmbito do processo n.º [número], por razões humanitárias.
 
 Assinado em 27 de abril de 2020.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:672859:por
 title: Decreto do Presidente da República n.º 97/88
 short_title: null
-summary: Reduz, por indulto, em doze meses de prisão a pena residual de prisão aplicada a José Manuel Alves Borges no processo
-  n.º 1689/85 do 2.º Juízo do Tribunal Judicial da Comarca de Vila Real
+summary: Reduz, por indulto, em doze meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número]
+  do 2.º Juízo do Tribunal Judicial da Comarca de Vila Real
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a José Manuel Alves Borges, de 40 anos de idade, no processo n.º 1689/85 do 2.º Juízo do Tribunal Judicial da Comarca de Vila Real é reduzida, por indulto, em doze meses de prisão.
+A pena residual de prisão aplicada a [nome], de 40 anos de idade, no processo n.º [número] do 2.º Juízo do Tribunal Judicial da Comarca de Vila Real é reduzida, por indulto, em doze meses de prisão.
 
 Assinado em 22 de Dezembro de 1988.
 

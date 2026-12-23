@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 575/2005 (2.ª série)
 
-Edital n.º 575/2005 (2.ª série). - Rogério Alves, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Superior de 17 de Dezembro de 2004, proferido nos autos do processo disciplinar n.º 29/D/2000, do Conselho de Deontologia de Coimbra, foi aplicada ao Dr. José Alberto Mendes Saraiva, titular da cédula profissional n.º 1137-C, a pena disciplinar de censura com publicidade, prevista nos artigos 101.º, n.º 1, alínea b), e 111.º, n.º 1, do Estatuto da Ordem dos Advogados, por violação do disposto nos artigos 79.º, alínea a), 86.º, n.º 1, alínea a), e 89.º, todos os Estatuto da Ordem dos Advogados.
+Edital n.º 575/2005 (2.ª série). - Rogério Alves, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Superior de 17 de Dezembro de 2004, proferido nos autos do processo disciplinar n.º [número], do Conselho de Deontologia de Coimbra, foi aplicada ao Dr. [nome], titular da cédula profissional n.º [número], a pena disciplinar de censura com publicidade, prevista nos artigos 101.º, n.º 1, alínea b), e 111.º, n.º 1, do Estatuto da Ordem dos Advogados, por violação do disposto nos artigos 79.º, alínea a), 86.º, n.º 1, alínea a), e 89.º, todos os Estatuto da Ordem dos Advogados.
 
 15 de Abril de 2005. - O Bastonário, Rogério Alves.

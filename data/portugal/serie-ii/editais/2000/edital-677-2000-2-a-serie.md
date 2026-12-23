@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 677/2000 (2.ª série)
 
-Edital n.º 677/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados faz saber que, por acórdão do Conselho Distrital do Porto proferido em 25 de Fevereiro de 2000, foi aplicada ao Dr. Joaquim Augusto da Rocha Ferreira, advogado, inscrito pela comarca de Paredes, a pena de suspensão da actividade de advocacia por dois anos, em conformidade com o disposto na alínea e) do artigo 103.º do Estatuto da Ordem dos Advogados, por violação do disposto nos n.os 1 e 3 do artigo 76.º e nas alíneas d), g) e h) do artigo 23.º de Estatuto da Ordem dos Advogados.
+Edital n.º 677/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados faz saber que, por acórdão do Conselho Distrital do Porto proferido em 25 de Fevereiro de 2000, foi aplicada ao Dr. [nome], advogado, inscrito pela comarca de Paredes, a pena de suspensão da actividade de advocacia por dois anos, em conformidade com o disposto na alínea e) do artigo 103.º do Estatuto da Ordem dos Advogados, por violação do disposto nos n.os 1 e 3 do artigo 76.º e nas alíneas d), g) e h) do artigo 23.º de Estatuto da Ordem dos Advogados.
 
 O cumprimento da pena teve início a 27 de Julho de 2000.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597548:por
 title: Decreto do Presidente da República n.º 71-E/2005
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Luz Haidy Moffy
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Luz Haidy Moffy, de 26 anos de idade, no processo n.º 20/03.3ABPRT, do 4.º Juízo do Tribunal Judicial da Maia, é reduzida, por indulto, em 1 ano de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 26 anos de idade, no processo n.º [número], do 4.º Juízo do Tribunal Judicial da Maia, é reduzida, por indulto, em 1 ano de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

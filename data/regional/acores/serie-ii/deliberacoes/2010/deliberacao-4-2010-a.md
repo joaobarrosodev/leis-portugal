@@ -4,7 +4,7 @@ id: pt:dre:761449:por
 title: Deliberação n.º 4/2010/A
 short_title: null
 summary: Celebração de contrato em regime de relação jurídica de emprego público por tempo indeterminado com o assistente
-  graduado da carreira especial médica José Luís Pinto Ferreira Faustino
+  graduado da carreira especial médica [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade de Saúde de Ilha do Pico, de 22 de Junho de 2010.
 
-Vai esta instituição celebrar contrato, com José Luís Pinto Ferreira Faustino, em regime de relação jurídica de emprego público por tempo indeterminado, para exercer as funções inerentes à Carreira Especial Médica, categoria de Assistente Graduado do Quadro Regional de Ilha do Pico, afecto à Unidade de Saúde de Ilha do Pico, escalão 4, índice 175, com efeitos à data de 01 de Julho de 2010, na sequência do desfecho do procedimento concursal comum, aberto por deliberação do Conselho de Administração desta Unidade de Saúde de 07 de Janeiro de 2010, e autorizado por despacho de 19 de Dezembro de 2009 de S. Ex.ª o Vice--Presidente do Governo Regional.
+Vai esta instituição celebrar contrato, com [nome], em regime de relação jurídica de emprego público por tempo indeterminado, para exercer as funções inerentes à Carreira Especial Médica, categoria de Assistente Graduado do Quadro Regional de Ilha do Pico, afecto à Unidade de Saúde de Ilha do Pico, escalão 4, índice 175, com efeitos à data de 01 de Julho de 2010, na sequência do desfecho do procedimento concursal comum, aberto por deliberação do Conselho de Administração desta Unidade de Saúde de 07 de Janeiro de 2010, e autorizado por despacho de 19 de Dezembro de 2009 de S. Ex.ª o Vice--Presidente do Governo Regional.
 
 Não é objecto de fiscalização prévia do Tribunal de Contas por força da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.
 

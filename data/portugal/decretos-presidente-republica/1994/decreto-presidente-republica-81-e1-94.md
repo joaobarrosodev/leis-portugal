@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:478793:por
 title: Decreto do Presidente da República n.º 81-E1/94
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Arlindo Furtado Borges no processo n.º 879/92
-  da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Loulé
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 2.ª Secção
+  do 1.º Juízo do Tribunal Judicial da Comarca de Loulé
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,9 +88,9 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Arlindo Furtado Borges, de 36 anos de idade, no processo
+A pena acessória de expulsão do País aplicada a [nome], de 36 anos de idade, no processo
 
-n.º 879/92 da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Loulé é revogada, por indulto.
+n.º [número] da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Loulé é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1994.
 

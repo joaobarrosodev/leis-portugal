@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:205199895:por
 title: Decreto do Presidente da República n.º 176-D/2022
 short_title: null
-summary: É indultado do remanescente da pena de prisão, aplicada a Adão Mendes Dias Ferreira no processo n.º 44/10.4PJOER
-  do Tribunal Judicial da Comarca de Lisboa Oeste, Juízo Local Criminal de Oeiras, por razões humanitárias
+summary: É indultado do remanescente da pena de prisão, aplicada a [nome] no processo n.º [número] do Tribunal Judicial da
+  Comarca de Lisboa Oeste, Juízo Local Criminal de Oeiras, por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -89,7 +89,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado do remanescente da pena de prisão, aplicada a Adão Mendes Dias Ferreira no processo n.º 44/10.4PJOER do Tribunal Judicial da Comarca de Lisboa Oeste, Juízo Local Criminal de Oeiras, por razões humanitárias.
+É indultado do remanescente da pena de prisão, aplicada a [nome] no processo n.º [número] do Tribunal Judicial da Comarca de Lisboa Oeste, Juízo Local Criminal de Oeiras, por razões humanitárias.
 
 Assinado em 22 de dezembro de 2022.
 

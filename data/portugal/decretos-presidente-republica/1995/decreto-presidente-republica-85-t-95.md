@@ -4,8 +4,8 @@ id: pt:dre:461021:por
 title: Decreto do Presidente da República n.º 85-T/95
 short_title: null
 summary: Revoga, por indulto, tendo em conta possibilitar o restabelecimento do equilíbrio familiar, a pena acessória de expulsão
-  do País aplicada a Irene Gomes Sequeira, de 41 anos de idade, no processo n.º 107/93 da 3.ª Secção da 8.ª Vara do Tribunal
-  Criminal de Lisboa
+  do País aplicada a [nome], de 41 anos de idade, no processo n.º [número] da 3.ª Secção da 8.ª Vara do Tribunal Criminal
+  de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -89,7 +89,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Irene Gomes Sequeira, de 41 anos de idade, no processo n.º 107/93 da 3.ª Secção da 8.ª Vara do Tribunal Criminal de Lisboa é revogada, por indulto, tendo em conta possibilitar o restabelecimento do equilíbrio familiar.
+A pena acessória de expulsão do País aplicada a [nome], de 41 anos de idade, no processo n.º [número] da 3.ª Secção da 8.ª Vara do Tribunal Criminal de Lisboa é revogada, por indulto, tendo em conta possibilitar o restabelecimento do equilíbrio familiar.
 
 Assinado em 22 de Dezembro de 1995.
 

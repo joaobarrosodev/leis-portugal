@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597529:por
 title: Decreto do Presidente da República n.º 71-AS/2005
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Pedro João Leal da Conceição Virgílio
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Pedro João Leal da Conceição Virgílio, de 23 anos de idade, no processo n.º 1582/00.2PASNT, da 2.ª Vara Mista do Tribunal Judicial de Sintra, é revogada, por indulto, por razões de socialização.
+A pena acessória de expulsão do País aplicada a [nome], de 23 anos de idade, no processo n.º [número], da 2.ª Vara Mista do Tribunal Judicial de Sintra, é revogada, por indulto, por razões de socialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

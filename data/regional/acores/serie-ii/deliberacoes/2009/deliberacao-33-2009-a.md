@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1804737:por
 title: Deliberação n.º 33/2009/A
 short_title: null
-summary: Deliberação técnico especialista de neurofisiologia de 1.ª classe Carlos Alberto Forte Casalta
+summary: Deliberação técnico especialista de neurofisiologia de 1.ª classe [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 33/2009/A
 
-Por deliberação do Conselho de administração do Hospital Divino Espírito Santo de Ponta Delgada E.P.E., de 18 de Fevereiro de 2009, foi nomeado Técnico Especialista de Neurofisiologia de 1ª Classe, Escalão 1, Índice 195, Carlos Alberto Forte Casalta.
+Por deliberação do Conselho de administração do Hospital Divino Espírito Santo de Ponta Delgada E.P.E., de 18 de Fevereiro de 2009, foi nomeado Técnico Especialista de Neurofisiologia de 1ª Classe, Escalão 1, Índice 195, [nome].
 
 19 de Fevereiro de 2009. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

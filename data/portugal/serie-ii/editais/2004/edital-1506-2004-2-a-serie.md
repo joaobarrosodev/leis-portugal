@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 1506/2004 (2.ª série)
 
-Edital n.º 1506/2004 (2.ª série). - Para os devidos efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 25 de Junho de 2004, é dada sem efeito a suspensão da inscrição da Dr.ª Adélia Moreira (cédula profissional n.º 8035-P), que consta no edital n.º 704/2004 (2.ª série), publicado no Diário da República, 2.ª série, n.º 159, de 8 de Julho de 2004, tendo sido nesta data efectuados todos os averbamentos e comunicações.
+Edital n.º 1506/2004 (2.ª série). - Para os devidos efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 25 de Junho de 2004, é dada sem efeito a suspensão da inscrição da Dr.ª [nome] (cédula profissional n.º [número]), que consta no edital n.º 704/2004 (2.ª série), publicado no Diário da República, 2.ª série, n.º 159, de 8 de Julho de 2004, tendo sido nesta data efectuados todos os averbamentos e comunicações.
 
 26 de Julho de 2004. - O Bastonário, José Miguel Júdice.

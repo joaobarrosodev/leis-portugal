@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 492/2003 (2.ª série)
 
-Edital n.º 492/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por Acórdão proferido pelo conselho de deontologia de Coimbra, em 12 de Julho de 2002, nos autos de processo de inquérito à idoneidade profissional n.º 01/2000, foi aplicada ao Dr. Manuel Pereira São Bento, que também usa Pereira São Bento, titular da cédula profissional n.º 1351-C, a pena disciplinar de cancelamento da inscrição, por falta de idoneidade moral para o exercício da profissão, nos termos do disposto no n.º 2 do artigo 156.º do Estatuto da Ordem dos Advogados.
+Edital n.º 492/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por Acórdão proferido pelo conselho de deontologia de Coimbra, em 12 de Julho de 2002, nos autos de processo de inquérito à idoneidade profissional n.º [número]/2000, foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de cancelamento da inscrição, por falta de idoneidade moral para o exercício da profissão, nos termos do disposto no n.º 2 do artigo 156.º do Estatuto da Ordem dos Advogados.
 
 O cumprimento da presente medida teve início em 20 de Dezembro de 2002.
 

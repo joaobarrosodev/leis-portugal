@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 320/2005 (2.ª série)
 
-Edital n.º 320/2005 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 18 de Janeiro de 2005, é dada sem efeito a suspensão da inscrição do Dr. José de Jesus Jacinto (cédula profissional n.º 5264-L), que consta do edital n.º 136/2005, publicado no Diário da República, 2.ª série, n.º 12, de 18 de Janeiro de 2005, tendo sido nesta data efectuados todos os averbamentos e comunicações.
+Edital n.º 320/2005 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 18 de Janeiro de 2005, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), que consta do edital n.º 136/2005, publicado no Diário da República, 2.ª série, n.º 12, de 18 de Janeiro de 2005, tendo sido nesta data efectuados todos os averbamentos e comunicações.
 
 25 de Janeiro de 2005. - O Bastonário, Rogério Alves.

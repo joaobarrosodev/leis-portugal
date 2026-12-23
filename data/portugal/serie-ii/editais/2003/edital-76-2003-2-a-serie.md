@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 76/2003 (2.ª série)
 
-Edital n.º 76/2003 (2.ª série). - Para os legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 2 de Janeiro de 2003, é dada sem efeito a suspensão da Dr.ª Elisa Fonseca, edital n.º 418/98, publicado no Diário da República, 2.ª série, n.º 146, de 27 de Junho de 1998, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 76/2003 (2.ª série). - Para os legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 2 de Janeiro de 2003, é dada sem efeito a suspensão da Dr.ª [nome], edital n.º 418/98, publicado no Diário da República, 2.ª série, n.º 146, de 27 de Junho de 1998, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 6 de Janeiro de 2003. - O Bastonário, José Miguel Júdice.

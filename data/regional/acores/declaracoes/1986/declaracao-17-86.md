@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30982058:por
 title: Declaração n.º 17/86
 short_title: null
-summary: "Rectifica a Resolução nº 245/86, publicada no Jornal Oficial nº 45, I Série, de 11 de Novembro, que adjudica a José\
-  \ Manuel Vieira de Sousa, os serviços de limpeza da aerogare civil das Lajes, no período de 1 de Janeiro a 31 de Dezembro\
-  \ de 1986.\0"
+summary: Rectifica a Resolução nº 245/86, publicada no Jornal Oficial nº 45, I Série, de 11 de Novembro, que adjudica a [nome],
+  os serviços de limpeza da aerogare civil das Lajes, no período de 1 de Janeiro a 31 de Dezembro de 1986.
 jurisdiction: regional
 territory: acores
 document_type: declaracao
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

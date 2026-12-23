@@ -105,7 +105,7 @@ Porém, no caso em apreço mostra-se que o ofendido, em audiência de julgamento
 
 A tal desistência de queixa não se opôs o arguido (art. 116.º, n.º 2 do Código Penal).
 
-Pelo exposto, sendo certo que o ilícito em questão tem natureza semi-pública (cfr. n.º 3 do artigo 203.º do C. P.), homologo a desistência de queixa apresentada pelo ofendido Manuel Luís Pereira Costa e, consequentemente, declaro extinto o procedimento criminal.”
+Pelo exposto, sendo certo que o ilícito em questão tem natureza semi-pública (cfr. n.º 3 do artigo 203.º do C. P.), homologo a desistência de queixa apresentada pelo ofendido [nome] e, consequentemente, declaro extinto o procedimento criminal.”
 
 Notificado da sentença, o Ministério Público recorreu para o Tribunal da Relação de Lisboa que decidiu, por acórdão de 25 de Janeiro de 2006, de fls. 216, "conceder provimento ao recurso, revogando (…) a sentença recorrida e condenando o arguido, como autor material de um crime de furto qualificado, p. e p. nos arts. 203.º e 204.º, n.º 2 alínea e), com referência ao art. 202.º als d) e e), todos do Código Penal, na pena de dois anos de prisão, com execução da mesma suspensa pelo período de 1 ano."
 
@@ -145,7 +145,7 @@ Assim, porque inexistem causas que excluam a ilicitude do acto ou a culpa do arg
 
 B) Segunda questão – Natureza pública do crime de furto qualificado que não permite desistência de queixa
 
-O crime de furto qualificado previsto e punido pelos artigos 203.º, n.º 1, 204.º., n.º 2 alínea e), do aludido compêndio substantivo, reveste natureza pública não dependendo da vontade do ofendido o prosseguimento do processo, pelo que a declaração de desistência de queixa apresentada pelo ofendido Manuel Luís Pereira Costa, não produz qualquer efeito, atendendo aos actos provados."
+O crime de furto qualificado previsto e punido pelos artigos 203.º, n.º 1, 204.º., n.º 2 alínea e), do aludido compêndio substantivo, reveste natureza pública não dependendo da vontade do ofendido o prosseguimento do processo, pelo que a declaração de desistência de queixa apresentada pelo ofendido [nome], não produz qualquer efeito, atendendo aos actos provados."
 
 2. Inconformado, A. interpôs recurso para o Tribunal Constitucional, nos seguintes termos:
 

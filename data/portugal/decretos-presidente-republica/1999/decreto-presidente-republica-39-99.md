@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493533:por
 title: Decreto do Presidente da República n.º 39/99
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Eni Assunção
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Eni Assunção, de 36 anos de idade, no processo n.º 308/97 da 3.ª Vara Criminal do Porto.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 36 anos de idade, no processo n.º [número] da 3.ª Vara Criminal do Porto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

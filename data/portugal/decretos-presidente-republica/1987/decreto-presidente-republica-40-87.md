@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305406:por
 title: Decreto do Presidente da República n.º 40/87
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Luís Manuel Faria Cruz no processo n.º 8236
-  da 2.ª Secção do 1.º Juízo do Tribunal Judicial de Santo Tirso
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 2.ª Secção
+  do 1.º Juízo do Tribunal Judicial de Santo Tirso
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Luís Manuel Faria Cruz, de 21 anos de idade, no processo n.º 8236 da 2.ª Secção do 1.º Juízo do Tribunal Judicial de Santo Tirso é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 21 anos de idade, no processo n.º [número] da 2.ª Secção do 1.º Juízo do Tribunal Judicial de Santo Tirso é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1987.
 

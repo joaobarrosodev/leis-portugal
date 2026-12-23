@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:72963275:por
 title: Decreto do Presidente da República n.º 132-E/2015
 short_title: null
-summary: Revoga, na parte não cumprida, a pena de prisão aplicada a Fábio Manuel Tavares César
+summary: Revoga, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Fábio Manuel Tavares César, de 31 anos de idade, no Proc.º n.º 2155/09.0PBPDL, da Comarca dos Açores - Ponta Delgada - Inst. Local - Secção Criminal - J2, por razões humanitárias.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 31 anos de idade, no Proc.º n.º [número], da Comarca dos Açores - Ponta Delgada - Inst. Local - Secção Criminal - J2, por razões humanitárias.
 
 Assinado em 22 de dezembro de 2015.
 

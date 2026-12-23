@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597547:por
 title: Decreto do Presidente da República n.º 71-D/2005
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Hélder Luciano Cruz Brito Soares
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Hélder Luciano Cruz Brito Soares, de 23 anos de idade, no processo n.º 958/02.5GCALM, do 3.º Juízo Criminal do Tribunal Judicial de Almada, é reduzida, por indulto, em 6 meses de prisão, por razões de socialização.
+A pena residual de prisão aplicada a [nome], de 23 anos de idade, no processo n.º [número], do 3.º Juízo Criminal do Tribunal Judicial de Almada, é reduzida, por indulto, em 6 meses de prisão, por razões de socialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

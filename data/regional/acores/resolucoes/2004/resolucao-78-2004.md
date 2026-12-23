@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:31189461:por
 title: Resolução n.º 78/2004
 short_title: null
-summary: "Autoriza a permuta de prédio urbano, propriedade da Região Autónoma dos Açores, com a área de 409 m2, sito à Rua\
-  \ do Outeiro, Loteamento do Granel, freguesia e concelho da Madalena, pelo prédio urbano, propriedade de César Eugénio Matos\
-  \ Pereira da Rosa, com a área de 1118 m2, sito à Rua do Valverde, da mesma freguesia e concelho.\0"
+summary: Autoriza a permuta de prédio urbano, propriedade da Região Autónoma dos Açores, com a área de 409 m2, sito à Rua
+  do Outeiro, Loteamento do Granel, freguesia e concelho da Madalena, pelo prédio urbano, propriedade de [nome], com a área
+  de 1118 m2, [morada], da mesma freguesia e concelho.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

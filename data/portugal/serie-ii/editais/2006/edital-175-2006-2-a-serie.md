@@ -86,7 +86,7 @@ validation:
 
 # Edital n.º 175/2006 (2.ª série)
 
-Edital n.º 175/2006 (2.ª série). - António Horta Pinto, advogado e presidente do conselho de deontologia de Coimbra da Ordem dos Advogados, faz saber que, por Acórdão de 24 de Junho de 2005, que transitou em julgado, proferido nos autos do processo disciplinar n.º 08/03, em que é arguido o Dr. Aníbal Francisco dos Santos Cabral, advogado com escritório em Viseu, foi o mesmo condenado na pena de suspensão da inscrição pelo período de três anos e na sanção acessória de restituição ao participante da quantia de Euro 2297,47, por infracção do disposto nos artigos 76.º, n.os 1, 2 e 3, 79.º, alínea a), e 83.º, n.º 1, alíneas g) e h), todos do Estatuto da Ordem dos Advogados ([Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841)).
+Edital n.º 175/2006 (2.ª série). - [nome], advogado e presidente do conselho de deontologia de Coimbra da Ordem dos Advogados, faz saber que, por Acórdão de 24 de Junho de 2005, que transitou em julgado, proferido nos autos do processo disciplinar n.º [número], em que é arguido o Dr. [nome], advogado com escritório em [morada], foi o mesmo condenado na pena de suspensão da inscrição pelo período de três anos e na sanção acessória de restituição ao participante da quantia de Euro 2297,47, por infracção do disposto nos artigos 76.º, n.os 1, 2 e 3, 79.º, alínea a), e 83.º, n.º 1, alíneas g) e h), todos do Estatuto da Ordem dos Advogados ([Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841)).
 
 O cumprimento desta pena terá início no dia seguinte ao levantamento da suspensão da inscrição, situação em que actualmente se encontra.
 

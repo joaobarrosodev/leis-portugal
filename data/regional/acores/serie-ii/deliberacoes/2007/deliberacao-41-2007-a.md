@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1417574:por
 title: Deliberação n.º 41/2007/A
 short_title: null
-summary: Licença sem vencimento da enfermeira Maria de Fátima Resendes
+summary: Licença sem vencimento da enfermeira [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 41/2007/A
 
-Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 22 de Agosto de 2007 e do Secretário Regional dos Assuntos Sociais de 21 de Setembro de 2007, foi autorizado o pedido de licença sem vencimento de longa duração da enfermeira graduada Maria de Fátima Teixeira Resendes, com início a 1 de Setembro de 2007.
+Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 22 de Agosto de 2007 e do Secretário Regional dos Assuntos Sociais de 21 de Setembro de 2007, foi autorizado o pedido de licença sem vencimento de longa duração da enfermeira graduada [nome], com início a 1 de Setembro de 2007.
 
 8 de Outubro de 2007. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:275792:por
 title: Decreto do Presidente da República n.º 138-AC/2006
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Henrique Francisco da Silva
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Henrique Francisco da Silva, de 38 anos de idade, no processo n.º 278/02.5TAPTG, do 1.º Juízo do Tribunal Judicial de Portalegre, por razões de ressocialização.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 38 anos de idade, no processo n.º [número], do 1.º Juízo do Tribunal Judicial de Portalegre, por razões de ressocialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

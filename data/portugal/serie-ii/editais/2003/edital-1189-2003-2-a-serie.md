@@ -84,12 +84,13 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-12T19:36:26Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
 # Edital n.º 1189/2003 (2.ª série)
 
-Edital n.º 1189/2003 (2.ª série). - Fica notificada a Dr.ª Raquel Martinho (C. P. n.º 4827-L), advogada na Comarca de Lisboa, que, por despacho de 9 de Outubro de 2003 do bastonário da Ordem dos Advogados, ao abrigo do disposto no artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, alterado e republicado pela [Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841), de 20 de Julho, e no artigo 10.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, publicado no Diário da República, 2.ª série, n.º 139, de 19 de Junho de 2002, fica suspensa do exercício da advocacia, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 1189/2003 (2.ª série). - Fica notificada a Dr.ª [nome] (C. P. n.º [número]), advogada na Comarca de Lisboa, que, por despacho de 9 de Outubro de 2003 do bastonário da Ordem dos Advogados, ao abrigo do disposto no artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, alterado e republicado pela [Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841), de 20 de Julho, e no artigo 10.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, publicado no Diário da República, 2.ª série, n.º 139, de 19 de Junho de 2002, fica suspensa do exercício da advocacia, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 9 de Outubro de 2003. - O Bastonário, José Miguel Júdice.

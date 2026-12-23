@@ -40,3 +40,7 @@ As regras foram afinadas em 4.500 atos de 2023 a 2025. Cada ronda foi feita em a
 - Um texto que conta o percurso ou a situação de alguém fica, sem o nome, quando não vem como nota curricular.
 - **Corta de mais:** algumas escolas, hospitais e prémios com nome de pessoa, expressões em inglês, marcas, arquitetos de edifícios classificados e, às vezes, quem assina quando a linha da assinatura vem fora do formato habitual.
 - `collect dre --ref` traz o texto original e repõe os nomes.
+
+## Ensaio com o DRE
+
+A 23/12, numa pasta à parte, com os números de 21 e 22 de dezembro de 2026: 12 atos listados, 12 gravados, 4 deles com cortes, 0 por publicar, 0 falhas, em 72 segundos. Li os 12 e não ficou nenhum dado de particulares. Um tinha um corte a mais («Sem IVA», no cabeçalho de uma tabela), já corrigido. Com o filtro anterior, 5 destes 12 ficavam de fora.

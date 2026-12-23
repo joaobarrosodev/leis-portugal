@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:275806:por
 title: Decreto do Presidente da República n.º 138-G/2006
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a José Manuel Paíga
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a José Manuel Paíga, de 46 anos de idade, no processo n.º 886/01.1TAAMT, do 2.º Juízo do Tribunal Judicial de Amarante, é reduzida, por indulto, em 1 ano de prisão, por razões de ressocialização.
+A pena residual de prisão aplicada a [nome], de 46 anos de idade, no processo n.º [número], do 2.º Juízo do Tribunal Judicial de Amarante, é reduzida, por indulto, em 1 ano de prisão, por razões de ressocialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

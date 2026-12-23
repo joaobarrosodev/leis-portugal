@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:600918:por
 title: Decreto n.º 12/82
 short_title: null
-summary: Comuta a pena de 16 anos de prisão maior imposta a Valdemar dos Santos
+summary: Comuta a pena de 16 anos de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -87,7 +87,7 @@ de 26 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de 16 anos de prisão maior imposta a Valdemar dos Santos, em 25 de Novembro de 1977, no processo de querela n.º 1140 do 1.º Juízo do Tribunal de Vila Nova de Gaia para a pena de 13 anos de prisão maior.
+É comutada a pena de 16 anos de prisão maior imposta a [nome], em 25 de Novembro de 1977, no processo de querela n.º [número] do 1.º Juízo do Tribunal de Vila Nova de Gaia para a pena de 13 anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1981.
 

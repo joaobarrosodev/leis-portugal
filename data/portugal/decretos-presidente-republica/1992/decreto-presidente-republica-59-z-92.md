@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:159174:por
 title: Decreto do Presidente da República n.º 59-Z/92
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Evaristo Gonçalves Pereira no processo n.º 12/91 da 1.ª
-  Secção do Tribunal de Círculo de Santo Tirso
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome] no processo n.º [número] da 1.ª Secção do Tribunal
+  de Círculo de Santo Tirso
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Evaristo Gonçalves Pereira, de 38 anos de idade, no processo n.º 12/91 da 1.ª Secção do Tribunal de Círculo de Santo Tirso.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 38 anos de idade, no processo n.º [número] da 1.ª Secção do Tribunal de Círculo de Santo Tirso.
 
 Assinado em 22 de Dezembro de 1992.
 

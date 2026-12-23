@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493538:por
 title: Decreto do Presidente da República n.º 45/99
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Ana Margarida Rodrigues Carvalho Serrão
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Ana Margarida Rodrigues Carvalho Serrão, de 28 anos de idade, no processo n.º 112/93 da 1.ª Secção da 3.ª Vara Criminal de Lisboa, sob condição de proceder ao pagamento da multa a que também foi condenada no referido processo.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 28 anos de idade, no processo n.º [número] da 1.ª Secção da 3.ª Vara Criminal de Lisboa, sob condição de proceder ao pagamento da multa a que também foi condenada no referido processo.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

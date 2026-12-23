@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:374037:por
 title: Decreto do Presidente da República n.º 62-F/2001
 short_title: null
-summary: Indulta, na parte não cumprida, pelas provas dadas de reinserção social, a pena de prisão aplicada a Sónia Maria
-  Marques Pratas
+summary: Indulta, na parte não cumprida, pelas provas dadas de reinserção social, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Sónia Maria Marques Pratas, de 23 anos de idade, no processo n.º 271/97.8GBMTJ do 1.º Juízo do Tribunal Judicial da Comarca do Montijo, pelas provas dadas de reinserção social.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 23 anos de idade, no processo n.º [número] do 1.º Juízo do Tribunal Judicial da Comarca do Montijo, pelas provas dadas de reinserção social.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

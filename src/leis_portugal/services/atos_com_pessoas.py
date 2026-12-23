@@ -66,7 +66,7 @@ _PLACE_BEFORE = re.compile(
     r"[ \t]+(?:(?:d[aeo]s?|e|Dra?\.ª?|Prof\.ª?|Eng\.º?|Doutora?|Professora?|Rainha|Rei|Infante|D\.|Dona?)[ \t]+)*[«\"“]?$"
 )
 # Instituições com nome de pessoa, e outras expressões que aparecem muito.
-_INSTITUTION = re.compile(r"(?:(?<=Biomédicas )Abel Salazar|(?<=Oncologia )Francisco Gentil|Next Generation EU|Dão[- ]Lafões|Cabo Delgado)(?!\s+(?:d[aeo]s?\s+)?[A-ZÀ-Þ][a-zà-ÿ])")
+_INSTITUTION = re.compile(r"(?:(?<=Biomédicas )Abel Salazar|(?<=Oncologia )Francisco Gentil|Next Generation EU|(?:Sem|Com) IVA|Dão[- ]Lafões|Cabo Delgado)(?!\s+(?:d[aeo]s?\s+)?[A-ZÀ-Þ][a-zà-ÿ])")
 # Palavras com maiúscula que nestes atos não são nomes de ninguém, mesmo que a lista de nomes as tenha.
 _WORDS = set(
     """Abril Acesso Acordo Administração Administrativo Administrativa Agência Alta Alto Ambiente Anexo Anual Apoio Área Artigo Assembleia Assistente Associação Autónoma

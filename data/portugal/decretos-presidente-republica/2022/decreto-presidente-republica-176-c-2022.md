@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:205199894:por
 title: Decreto do Presidente da República n.º 176-C/2022
 short_title: null
-summary: É indultado do remanescente da pena de 4 anos e 6 meses de prisão, aplicada a Jacinto Manuel Ramos Guerreiro no processo
-  n.º 671/20.1T8PTM do Tribunal Judicial da Comarca de Faro, Juízo Central Criminal de Portimão, por razões humanitárias
+summary: É indultado do remanescente da pena de 4 anos e 6 meses de prisão, aplicada a [nome] no processo n.º [número] do
+  Tribunal Judicial da Comarca de Faro, Juízo Central Criminal de Portimão, por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -89,7 +89,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado do remanescente da pena de 4 anos e 6 meses de prisão, aplicada a Jacinto Manuel Ramos Guerreiro no processo n.º 671/20.1T8PTM do Tribunal Judicial da Comarca de Faro, Juízo Central Criminal de Portimão, por razões humanitárias.
+É indultado do remanescente da pena de 4 anos e 6 meses de prisão, aplicada a [nome] no processo n.º [número] do Tribunal Judicial da Comarca de Faro, Juízo Central Criminal de Portimão, por razões humanitárias.
 
 Assinado em 22 de dezembro de 2022.
 

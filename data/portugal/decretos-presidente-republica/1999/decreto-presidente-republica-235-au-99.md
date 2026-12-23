@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380684:por
 title: Decreto do Presidente da República n.º 235-AU/99
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Bernardino Mendes Teixeira
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Bernardino Mendes Teixeira, de 44 anos de idade, no processo n.º 152/96 do 2.º Juízo do Tribunal Judicial de Loulé é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 44 anos de idade, no processo n.º [número] do 2.º Juízo do Tribunal Judicial de Loulé é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

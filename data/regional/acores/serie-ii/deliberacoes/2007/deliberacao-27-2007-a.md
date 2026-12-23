@@ -4,7 +4,7 @@ id: pt:dre:1108853:por
 title: Deliberação n.º 27/2007/A
 short_title: null
 summary: Autoriza a cessação do regime de trabalho em dedicação exclusiva ao assistente em clínica geral e medicina familiar
-  Rui Patrício Duarte Rios Correia da Costa
+  [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,6 +85,6 @@ validation:
 
 # Deliberação n.º 27/2007/A
 
-Por deliberação do conselho de administração do Centro de Saúde de Ponta Delgada, de 16 de Março de 2007, foi autorizada a cessação do regime de trabalho em dedicação exclusiva com horário de quarenta e duas horas semanais e o início do regime de trabalho a tempo completo de trinta e cinco horas semanais ao assistente em clínica geral e medicina familiar, Rui Patrício Duarte Rios Correia da Costa, com efeitos à data de 18 de Março de 2007.
+Por deliberação do conselho de administração do Centro de Saúde de Ponta Delgada, de 16 de Março de 2007, foi autorizada a cessação do regime de trabalho em dedicação exclusiva com horário de quarenta e duas horas semanais e o início do regime de trabalho a tempo completo de trinta e cinco horas semanais ao assistente em clínica geral e medicina familiar, [nome], com efeitos à data de 18 de Março de 2007.
 
 2 de Julho de 2007. - O Presidente do Conselho de Administração, João Carlos Martins de Fontes e Sousa.

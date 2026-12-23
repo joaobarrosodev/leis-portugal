@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores | dre-serie2 | dre-serie2-diaria"""
+"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-lote-gravar | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores | dre-serie2 | dre-serie2-diaria"""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ from leis_portugal.domain.identifiers import pt_record_id
 from leis_portugal.errors import NoSourceText
 from leis_portugal.infrastructure.repository import ENTITIES_SCOPE, PARLIAMENT_SCOPE
 from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
-from leis_portugal.services import dre_ocr, dre_serie2_diaria, eu_translation, joacores_registos
+from leis_portugal.services import dre_ocr, dre_serie2_diaria, eu_translation, eurlex_lote, joacores_registos
 from leis_portugal.services.common import carry_failures, confirmed_gap, failures_to_treat, within_access_grace, within_source_grace
 from leis_portugal.services.coverage import TypeCoverage, sitemap_coverage, write_coverage
 from leis_portugal.services.decisions import CnpdIngestion, DecisionRunSummary, ParlamentoIngestion, TcIngestion, ids_without_text
@@ -111,6 +111,31 @@ def register(commands) -> None:
     eurlex.add_argument("--no-consolidated", action="store_true", help="Usar sempre o texto do JO, mesmo que exista versão consolidada.")
     eurlex.add_argument("--language", default="por", help="Língua da expressão CELLAR (por omissão: por).")
     eurlex.set_defaults(handler=collect_eurlex)
+
+    eu_list = sources.add_parser(
+        "eurlex-lista", help="Listar os atos da UE que o CELLAR tem e o acervo não, com a vigência e a língua disponível."
+    )
+    eu_list.add_argument("--saida", type=Path, required=True, help="Ficheiro .jsonl a escrever; as respostas ficam ao lado, em <nome>.partes/, para retomar.")
+    eu_list.add_argument("--de", type=int, default=1950, help="Primeiro ano (por omissão: 1950).")
+    eu_list.add_argument("--ate", type=int, default=date.today().year, help="Último ano (por omissão: o atual).")
+    eu_list.add_argument("--passagens", type=int, default=2, help="Vezes que se faz cada consulta (por omissão: 2).")
+    eu_list.add_argument("--workers", type=int, default=1, help="Consultas em paralelo (no máximo 4).")
+    eu_list.set_defaults(handler=collect_eurlex_list)
+
+    eu_batch = sources.add_parser(
+        "eurlex-lote", help="Descarregar em bruto os atos de uma lista de eurlex-lista, em grupos de 50. Retoma onde parou."
+    )
+    eu_batch.add_argument("--lista", type=Path, required=True, help="Ficheiro .jsonl de eurlex-lista.")
+    eu_batch.add_argument("--destino", type=Path, required=True, help="Pasta fora do repositório: os textos podem trazer nomes de pessoas.")
+    eu_batch.add_argument("--grupos", type=int, default=None, help="Tratar no máximo N grupos.")
+    eu_batch.add_argument("--workers", type=int, default=1, help="Descargas em paralelo (no máximo 4).")
+    eu_batch.set_defaults(handler=collect_eurlex_batch)
+
+    eu_store = sources.add_parser("eurlex-lote-gravar", help="Gravar no acervo atos descarregados por eurlex-lote, depois da triagem de nomes. Sem rede.")
+    eu_store.add_argument("--origem", type=Path, required=True, help="Pasta de destino de eurlex-lote.")
+    eu_store.add_argument("--celex", type=Path, required=True, help="Ficheiro com os CELEX a gravar, um por linha: só os que passaram a triagem.")
+    eu_store.add_argument("--workers", type=int, default=4, help="Processos em paralelo (por omissão: 4).")
+    eu_store.set_defaults(handler=store_eurlex_batch)
 
     without_pt = sources.add_parser(
         "eurlex-sem-pt",
@@ -675,6 +700,49 @@ def _collect_eurlex_dates(args, repository, service: EurLexIngestion) -> int:
             f"falha ao fim de {args.source_grace} dias."
         )
     return 1 if to_treat else 0
+
+
+def collect_eurlex_list(args) -> int:
+    present = {record_id.split(":")[2] for record_id in acervo(args).index() if record_id.startswith("eu:celex:")}
+    found = eurlex_lote.list_missing(
+        present,
+        args.de,
+        args.ate,
+        passes=args.passagens,
+        cache=args.saida.with_suffix(".partes"),
+        workers=min(args.workers, 4),
+        progress=progress,
+    )
+    args.saida.parent.mkdir(parents=True, exist_ok=True)
+    args.saida.write_text("".join(json.dumps(item, ensure_ascii=False) + "\n" for item in found), encoding="utf-8")
+    print(f"Atos da UE em falta: {len(found)}, em {args.saida}")
+    return 0
+
+
+def collect_eurlex_batch(args) -> int:
+    root = acervo(args).root.resolve()
+    if args.destino.resolve().is_relative_to(root):
+        print("O destino tem de ficar fora do repositório: os textos ainda não passaram pela limpeza de nomes.", file=sys.stderr)
+        return 2
+    items = [json.loads(line) for line in args.lista.read_text(encoding="utf-8").splitlines() if line.strip()]
+    summary = eurlex_lote.download(items, args.destino, limit_groups=args.grupos, workers=min(args.workers, 4), progress=progress)
+    languages = ", ".join(f"{key}: {count}" for key, count in sorted(summary.languages.items())) or "—"
+    print(f"Descarregados: {summary.done} ({languages}); já existiam: {summary.skipped}; falhas: {len(summary.failures)}")
+    args.destino.mkdir(parents=True, exist_ok=True)
+    write_failures(args.destino / "falhas.jsonl", summary.failures, sort_key="celex")
+    return 1 if summary.failures else 0
+
+
+def store_eurlex_batch(args) -> int:
+    celex_list = args.celex.read_text(encoding="utf-8").split()
+    summary = eurlex_lote.store(acervo(args), args.origem, celex_list, workers=args.workers, progress=progress)
+    print(
+        f"Gravados: {summary.written}; já existiam: {summary.present}; não descarregados: {len(summary.not_downloaded)}; "
+        f"falhas: {len(summary.failures)}"
+    )
+    for item in summary.failures[:20]:
+        print(f"  {item['celex']}: {item['error']}", file=sys.stderr)
+    return 1 if summary.failures or summary.not_downloaded else 0
 
 
 def collect_eurlex_without_pt(args) -> int:

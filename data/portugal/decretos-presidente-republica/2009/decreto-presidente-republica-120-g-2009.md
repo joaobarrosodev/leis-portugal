@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:416799:por
 title: Decreto do Presidente da República n.º 120-G/2009
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Ricardo Luís Gomes Martins
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Ricardo Luís Gomes Martins, de 37 anos de idade, no processo n.º 472/95.3TCFUN, da 2.ª Secção Varas de Competência Mista do Funchal, por razões de ressocialização.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 37 anos de idade, no processo n.º [número], da 2.ª Secção Varas de Competência Mista do Funchal, por razões de ressocialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

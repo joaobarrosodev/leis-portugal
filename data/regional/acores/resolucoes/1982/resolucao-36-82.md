@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30992983:por
 title: Resolução n.º 36/82
 short_title: null
-summary: "Autoriza Manuel Caçoilo Fidalgo, na situação de aposentado, a exercer funções no Departamento Regional de Estudos\
-  \ e Planeamento dos Açores.\0"
+summary: Autoriza [nome], na situação de aposentado, a exercer funções no Departamento Regional de Estudos e Planeamento dos
+  Açores.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:660523:por
 title: Decreto do Presidente da República n.º 34/84
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Francisco José Garrido
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 8 de Fevereiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos da alínea e) do n.º 1 do artigo 137.º da Constituição, o seguinte:
 
-A pena residual de 5 anos de prisão aplicada a Francisco José Garrido no processo n.º 470/83 da 2.ª Secção do Tribunal Judicial de Bragança é reduzida, por indulto, em 18 meses e 2 dias de prisão.
+A pena residual de 5 anos de prisão aplicada a [nome] no processo n.º [número] da 2.ª Secção do Tribunal Judicial de Bragança é reduzida, por indulto, em 18 meses e 2 dias de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

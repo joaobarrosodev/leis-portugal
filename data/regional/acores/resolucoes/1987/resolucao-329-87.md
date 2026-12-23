@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30966302:por
 title: Resolução n.º 329/87
 short_title: null
-summary: "Adjudica a empreitada de arruamentos, redes de água, esgotos e de instalação eléctrica, e arranjos exteriores do\
-  \ loteamento do Livramento - concelho de Ponta Delgada, para 74 fogos, em regime de auto-construção à firma António Ribeiro\
-  \ Casanova.\0"
+summary: Adjudica a empreitada de arruamentos, redes de água, esgotos e de instalação eléctrica, e arranjos exteriores do
+  loteamento do Livramento - concelho de Ponta Delgada, para 74 fogos, em regime de auto-construção à firma [nome].
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -229,7 +229,7 @@ No caso vertente, como resulta dos autos, o falecimento do pai do arguido já er
 
 Facto esse que não foi, e bem, tido por suficiente para afastar, nem pouco atenuar, o perigo de continuação da atividade criminosa já existente.
 
-Na verdade, ainda que tenha sido o pai do arguido a vítima direta dos maus tratos físicos e psíquicos infligidos por este, a sua progenitora, a ofendida Gracinda Morgado, foi também, reflexamente, vítima dos mesmos.
+Na verdade, ainda que tenha sido o pai do arguido a vítima direta dos maus tratos físicos e psíquicos infligidos por este, a sua progenitora, a ofendida [nome], foi também, reflexamente, vítima dos mesmos.
 
 Como resulta dos factos indiciados, as situações descritas foram presenciadas por esta que a tudo assistiu sem conseguir intervir ou socorrer o seu marido, provocando-lhe medo e inquietação, designadamente que o arguido dirigisse a sua violência pessoalmente contra si, temendo pela sua integridade física e até a sua vida, uma vez que os comportamentos do arguido se foram intensificando, revelando aquele cada vez maior agressividade e descontrolo, manifestando total desrespeito pelos ofendidos, seus pais, pela sua avançada idade e condição física.
 

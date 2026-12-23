@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:638327:por
 title: Decreto do Presidente da República n.º 62-AI/2003
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a António Orlando Carnaval Barbosa
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a António Orlando Carnaval Barbosa, de 34 anos de idade, no processo n.º 167/99, da 3.ª Secção da 6.ª Vara Criminal de Lisboa, é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 34 anos de idade, no processo n.º [número], da 3.ª Secção da 6.ª Vara Criminal de Lisboa, é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 2003.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1468207:por
 title: Deliberação n.º 22/2007/A
 short_title: null
-summary: Lista classificativa - assistente hospitalar de endocrinologia - Dr.ª Isabel Sousa
+summary: Lista classificativa - assistente hospitalar de endocrinologia - Dr.ª [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Por deliberação do conselho de administração do Hospital de 29 de Março de 2007, torna-se pública a lista de classificação final da candidata admitida ao concurso institucional interno geral para uma vaga de assistente hospitalar de endocrinologia e nutrição do quadro de pessoal do Hospital do Divino Espírito Santo, E. P. E, cujo aviso foi publicado no Diário da República, 2.ª série, n.º 229, de 28 de Novembro de 2006:
 
-Dr.ª Isabel Maria Rocha Sousa - 18,9 valores.
+Dr.ª [nome] - 18,9 valores.
 
 Da homologação cabe recurso, nos termos da secção VII da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro.
 

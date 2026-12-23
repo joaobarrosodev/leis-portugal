@@ -82,9 +82,9 @@ validation:
 
 # Edital n.º 432/2005 (2.ª série)
 
-Edital n.º 432/2005 (2.ª série). - Rogério Alves, bastonário da Ordem dos Advogados, faz saber que, por acórdão no processo R/112/04, de 29 de Outubro de 2004, do conselho Superior da Ordem dos Advogados Portugueses, que confirmou o Acórdão do Conselho de Deontologia do Porto de 14 de Novembro de 2003, no processo disciplinar n.º 249/D/2001, foi aplicada ao Dr. Alfredo Manuel de Faria da Cunha Lima, que também usa Manuel Cunha Lima, titular da cédula profissional n.º 2638-P, a pena disciplinar de quatro anos de suspensão do exercício da advocacia cumulativamente com as sanções acessórias de:
+Edital n.º 432/2005 (2.ª série). - Rogério Alves, bastonário da Ordem dos Advogados, faz saber que, por acórdão no processo R/112/04, de 29 de Outubro de 2004, do conselho Superior da Ordem dos Advogados Portugueses, que confirmou o Acórdão do Conselho de Deontologia do Porto de 14 de Novembro de 2003, no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de quatro anos de suspensão do exercício da advocacia cumulativamente com as sanções acessórias de:
 
-a) Restituição aos participantes Maria Fernanda Ribeiro da Cunha e marido da quantia em euros equivalente a 300 000$;
+a) Restituição aos participantes [nome] e marido da quantia em euros equivalente a 300 000$;
 
 b) Restituição à participante TRANSPÚBLICO - Transportes Públicos, Lda., de toda a documentação por esta entregue; e
 

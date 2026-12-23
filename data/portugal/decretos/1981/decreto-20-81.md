@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:570356:por
 title: Decreto n.º 20/81
 short_title: null
-summary: Comuta a pena de três anos de suspensão dos direitos políticos imposta a Luís José Mendes Teixeira da Fonseca
+summary: Comuta a pena de três anos de suspensão dos direitos políticos imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 9 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de três anos de suspensão dos direitos políticos imposta a Luís José Mendes Teixeira da Fonseca pelo Acórdão de 24 de Outubro de 1978 do Tribunal Militar Territorial de Coimbra, que é reduzida para dois anos.
+É comutada a pena de três anos de suspensão dos direitos políticos imposta a [nome] pelo Acórdão de 24 de Outubro de 1978 do Tribunal Militar Territorial de Coimbra, que é reduzida para dois anos.
 
 Assinado em 22 de Dezembro de 1980.
 

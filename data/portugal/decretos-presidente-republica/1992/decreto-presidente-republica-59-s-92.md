@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:159167:por
 title: Decreto do Presidente da República n.º 59-S/92
 short_title: null
-summary: Reduz, por indulto, em 11 meses e 4 meses de prisão, respectivamente, as penas residuais de prisão aplicadas a Sérgio
-  António Mata da Silva no processo n.º 2957/87 da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Sintra e no
-  processo n.º 3494/90 da 1.ª Secção do 2.º Juízo do mesmo Tribunal
+summary: Reduz, por indulto, em 11 meses e 4 meses de prisão, respectivamente, as penas residuais de prisão aplicadas a [nome]
+  no processo n.º [número] da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Sintra e no processo n.º [número]
+  da 1.ª Secção do 2.º Juízo do mesmo Tribunal
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -89,7 +89,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-As penas residuais de prisão aplicadas a Sérgio António Mata da Silva, de 33 anos de idade, no processo n.º 2957/87 da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Sintra e no processo n.º 3494/90 da 1.ª Secção do 2.º Juízo do mesmo Tribunal são reduzidas, por indulto, em 11 meses e 4 meses de prisão, respectivamente, por razões humanitárias.
+As penas residuais de prisão aplicadas a [nome], de 33 anos de idade, no processo n.º [número] da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Sintra e no processo n.º [número] da 1.ª Secção do 2.º Juízo do mesmo Tribunal são reduzidas, por indulto, em 11 meses e 4 meses de prisão, respectivamente, por razões humanitárias.
 
 Assinado em 22 de Dezembro de 1992.
 

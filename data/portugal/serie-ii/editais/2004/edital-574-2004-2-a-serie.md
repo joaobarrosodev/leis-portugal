@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 574/2004 (2.ª série)
 
-Edital n.º 574/2004 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por Acórdão do Conselho de Deontologia de Coimbra de 6 de Fevereiro de 2004, proferido nos autos de processo disciplinar n.º 7/01, foi aplicada ao Dr. Aníbal Francisco dos Santos Cabral, que também usa e assina Aníbal Cabral, portador da cédula profissional n.º 2178-C, a pena de suspensão do exercício da advocacia pelo período de três anos e seis meses, por violação do disposto nos artigos 76.º, 79.º, alínea a), e 83.º, n.º 1, alíneas g) e h), todos do Estatuto da Ordem dos Advogados.
+Edital n.º 574/2004 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por Acórdão do Conselho de Deontologia de Coimbra de 6 de Fevereiro de 2004, proferido nos autos de processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa e assina [nome], portador da cédula profissional n.º [número], a pena de suspensão do exercício da advocacia pelo período de três anos e seis meses, por violação do disposto nos artigos 76.º, 79.º, alínea a), e 83.º, n.º 1, alíneas g) e h), todos do Estatuto da Ordem dos Advogados.
 
 O cumprimento da presente pena terá início no dia seguinte ao do levantamento da suspensão da inscrição, situação em que actualmente se encontra.
 

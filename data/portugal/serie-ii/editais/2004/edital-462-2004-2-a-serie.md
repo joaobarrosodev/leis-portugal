@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 462/2004 (2.ª série)
 
-Edital n.º 462/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 22 de Janeiro de 2004, é dada sem efeito a suspensão da inscrição do Dr. Mário Caldeira (cédula profissional n.º 9626-L), que consta no edital n.º 208/2004, publicado no Diário da República, 2.ª série, n.º 39, de 16 de Fevereiro de 2004, tendo sido nesta data efectuados todos os averbamentos e comunicações.
+Edital n.º 462/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 22 de Janeiro de 2004, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), que consta no edital n.º 208/2004, publicado no Diário da República, 2.ª série, n.º 39, de 16 de Fevereiro de 2004, tendo sido nesta data efectuados todos os averbamentos e comunicações.
 
 4 de Março de 2004. - O Bastonário, José Miguel Júdice.

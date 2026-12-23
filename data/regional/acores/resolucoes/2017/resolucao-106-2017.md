@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:108277577:por
 title: Resolução n.º 106/2017
 short_title: null
-summary: Cede ao Município das Lajes das Flores os bens que integram a herança de Maurício Caetano Brindeiro, declarada vaga
-  a favor do Estado.
+summary: Cede ao Município das Lajes das Flores os bens que integram a herança de [nome], declarada vaga a favor do Estado.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

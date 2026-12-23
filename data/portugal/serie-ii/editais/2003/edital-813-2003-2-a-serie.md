@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 813/2003 (2.ª série)
 
-Edital n.º 813/2003 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 17 de Junho de 2003, é dado sem efeito a suspensão da inscrição do Dr. Aureliano Albano Fernandes (cédula profissional n.º 2906-P), que consta no edital n.º 124/97, publicado no Diário da República, 2.ª série, n.º 142, de 23 de Junho de 1997, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 813/2003 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 17 de Junho de 2003, é dado sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), que consta no edital n.º 124/97, publicado no Diário da República, 2.ª série, n.º 142, de 23 de Junho de 1997, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 25 de Junho de 2003. - O Bastonário, José Miguel Júdice.

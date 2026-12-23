@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30968258:por
 title: Resolução n.º 36/84
 short_title: null
-summary: "Atribui ao Arquitecto Mário Fernando Ramos Gonçalves, da Secretaria Regional dos Transportes e Turismo, um andar\
-  \ para alojamento na cidade da Horta.\0"
+summary: Atribui ao Arquitecto [nome], da Secretaria Regional dos Transportes e Turismo, um andar para alojamento na cidade
+  da Horta.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

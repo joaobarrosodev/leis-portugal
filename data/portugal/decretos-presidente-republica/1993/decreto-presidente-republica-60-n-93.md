@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:426519:por
 title: Decreto do Presidente da República n.º 60-N/93
 short_title: null
-summary: Revoga, por indulto, a pena acessória de inibição da faculdade de conduzir veículos automóveis aplicada a Maria Isabel
-  do Espírito Santo Sousa no processo n.º 255/87 do Tribunal Judicial da Comarca de Montemor-o-Velho
+summary: Revoga, por indulto, a pena acessória de inibição da faculdade de conduzir veículos automóveis aplicada a [nome]
+  no processo n.º [número] do Tribunal Judicial da Comarca de Montemor-o-Velho
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de inibição da faculdade de conduzir veículos automóveis aplicada a Maria Isabel do Espírito Santo Sousa, de 44 anos de idade, no processo n.º 255/87 do Tribunal Judicial da Comarca de Montemor-o-Velho é revogada, por indulto.
+A pena acessória de inibição da faculdade de conduzir veículos automóveis aplicada a [nome], de 44 anos de idade, no processo n.º [número] do Tribunal Judicial da Comarca de Montemor-o-Velho é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1993.
 

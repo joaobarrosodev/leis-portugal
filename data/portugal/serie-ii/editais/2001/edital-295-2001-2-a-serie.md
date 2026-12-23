@@ -80,12 +80,13 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-12T22:28:21Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
 # Edital n.º 295/2001 (2.ª série)
 
-Edital n.º 295/2001 (2.ª série). - Fica notificado o Dr. Antunes Almeida (C. P. 2647 C), advogado na comarca de Oliveira do Hospital, de que, por despacho de 14 de Março de 2001 do bastonário da Ordem dos Advogados e ao abrigo do disposto no artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e no artigo 10.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, fica suspenso do exercício da advocacia, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 295/2001 (2.ª série). - Fica notificado o Dr. [nome] (C. P. [número]), advogado na comarca de Oliveira do Hospital, de que, por despacho de 14 de Março de 2001 do bastonário da Ordem dos Advogados e ao abrigo do disposto no artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e no artigo 10.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, fica suspenso do exercício da advocacia, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 17 de Abril de 2001. - O Bastonário, António Pires de Lima.

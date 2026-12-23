@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:676775:por
 title: Decreto n.º 136-M/82
 short_title: null
-summary: Comuta a pena de prisão maior aplicada a Manuel Rodrigues Palma
+summary: Comuta a pena de prisão maior aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -92,7 +92,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de 13 anos de prisão maior, aplicada a Manuel Rodrigues Palma pelo Acórdão de 18 de Janeiro de 1977 do 2.º Tribunal Militar Territorial de Lisboa, proferido no processo n.º 130/76, para a pena de 13 meses de prisão simples, extinguindo-se os efeitos da condenação em pena maior.
+É comutada a pena de 13 anos de prisão maior, aplicada a [nome] pelo Acórdão de 18 de Janeiro de 1977 do 2.º Tribunal Militar Territorial de Lisboa, proferido no processo n.º [número], para a pena de 13 meses de prisão simples, extinguindo-se os efeitos da condenação em pena maior.
 
 Assinado em 22 de Dezembro de 1982.
 

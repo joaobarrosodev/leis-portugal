@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 1556/2002 (2.ª série)
 
-Edital n.º 1556/2002 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 9 de Outubro de 2002, é dada sem efeito a suspensão da Dr.ª Raquel Henriques Ferreira, publicada no Diário da República, 2.ª série, n.º 251, de 30 de Outubro de 2002, edital n.º 1330/2002, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 1556/2002 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 9 de Outubro de 2002, é dada sem efeito a suspensão da Dr.ª [nome], publicada no Diário da República, 2.ª série, n.º 251, de 30 de Outubro de 2002, edital n.º 1330/2002, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 13 de Novembro de 2002. - O Bastonário, José Miguel Júdice.

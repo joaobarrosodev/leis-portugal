@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305421:por
 title: Decreto do Presidente da República n.º 41/87
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Sertório Fernandes Nunes no processo n.º 146/86
-  da 2.ª Secção do 2.º Juízo do Tribunal Judicial de Pombal
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 2.ª Secção
+  do 2.º Juízo do Tribunal Judicial de Pombal
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Sertório Fernandes Nunes, de 21 anos de idade, no processo n.º 146/86 da 2.ª Secção do 2.º Juízo do Tribunal Judicial de Pombal é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 21 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal Judicial de Pombal é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1987.
 

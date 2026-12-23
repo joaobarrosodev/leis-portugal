@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:401907:por
 title: Decreto do Presidente da República n.º 91-B/2011
 short_title: null
-summary: Indulta a pena de prisão aplicada a Manuel Moreira dos Louros
+summary: Indulta a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -92,7 +92,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada a pena de prisão aplicada a Manuel Moreira dos Louros, de 40 anos de idade, no processo n.º 426/06.6GTBRG, da Secção Única do Tribunal Judicial de Póvoa de Lanhoso, por razões de ressocialização.
+É indultada a pena de prisão aplicada a [nome], de 40 anos de idade, no processo n.º [número], da Secção Única do Tribunal Judicial de Póvoa de Lanhoso, por razões de ressocialização.
 
 A concessão do presente indulto fica sujeita às seguintes condições, sob pena de revogação do indulto nos termos do artigo 228.º, n.º 1, alínea b), do Código de Execução das Penas e Medidas Privativas de Liberdade, aprovado pela [Lei n.º 115/2009](https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690), de 12 de Outubro:
 

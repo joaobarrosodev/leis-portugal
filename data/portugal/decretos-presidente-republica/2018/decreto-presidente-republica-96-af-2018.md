@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:117471269:por
 title: Decreto do Presidente da República n.º 96-AF/2018
 short_title: null
-summary: É indultado, parcialmente, na medida de um ano da pena de prisão de seis anos aplicada a Igor Pojar no Proc.º n.º
-  1766/08.5JDLSB
+summary: É indultado, parcialmente, na medida de um ano da pena de prisão de seis anos aplicada a [nome] no Proc.º n.º [número]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 20 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado, parcialmente, na medida de um ano da pena de prisão de seis anos aplicada a Igor Pojar no Proc.º n.º 1766/08.5JDLSB.
+É indultado, parcialmente, na medida de um ano da pena de prisão de seis anos aplicada a [nome] no Proc.º n.º [número].
 
 Assinado em 20 de dezembro de 2018.
 

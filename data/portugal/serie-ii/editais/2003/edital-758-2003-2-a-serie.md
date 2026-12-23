@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 758/2003 (2.ª série)
 
-Edital n.º 758/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por despacho de 2 de Junho, foi levantada a suspensão da inscrição do advogado Dr. Jorge Passos, titular da cédula profissional n.º 1830, com efeitos a partir de 2 de Fevereiro de 2003, por ter cumprido a pena aplicada no processo disciplinar n.º 29/D/99.
+Edital n.º 758/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por despacho de 2 de Junho, foi levantada a suspensão da inscrição do advogado Dr. [nome], titular da cédula profissional n.º [número], com efeitos a partir de 2 de Fevereiro de 2003, por ter cumprido a pena aplicada no processo disciplinar n.º [número].
 
 5 de Junho de 2003. - O Bastonário, José Miguel Júdice.

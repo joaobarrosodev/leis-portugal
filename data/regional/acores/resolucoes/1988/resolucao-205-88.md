@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:30939109:por
 title: Resolução n.º 205/88
 short_title: null
-summary: "Autoriza a cessão da posição contratual do contrato celebrado entre a Região Autónoma dos Açores e António Manuel\
-  \ Paiva Furtado, para a execução da empreitada de construção de um edifício escolar primário tipo P3, na freguesia da Ribeira\
-  \ Seca - concelho da Ribeira Grande\0"
+summary: Autoriza a cessão da posição contratual do contrato celebrado entre a Região Autónoma dos Açores e [nome], para a
+  execução da empreitada de construção de um edifício escolar primário tipo P3, na freguesia da Ribeira Seca - concelho da
+  Ribeira Grande
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

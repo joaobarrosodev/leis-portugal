@@ -4,7 +4,7 @@ id: pt:dre:143727:por
 title: Decreto do Presidente da República n.º 17/85
 short_title: null
 summary: Reduz, por indulto, a pena residual que, após o benefício do perdão concedido pela Lei n.º 17/82, de 2 de Julho se
-  encontra fixada para Domingos Antunes
+  encontra fixada para [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -92,7 +92,7 @@ de 10 de Janeiro
 
 Ouvido o Governo, o Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-A pena residual que, após o benefício do perdão concedido pela [Lei n.º 17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho, se encontra fixada para Domingos Antunes, de 62 anos de idade, no processo n.º 62/82 do Tribunal Judicial da Comarca de Boticas, é reduzida, por indulto, em 5 anos de prisão.
+A pena residual que, após o benefício do perdão concedido pela [Lei n.º 17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho, se encontra fixada para [nome], de 62 anos de idade, no processo n.º [número] do Tribunal Judicial da Comarca de Boticas, é reduzida, por indulto, em 5 anos de prisão.
 
 Assinado em 22 de Dezembro de 1984.
 

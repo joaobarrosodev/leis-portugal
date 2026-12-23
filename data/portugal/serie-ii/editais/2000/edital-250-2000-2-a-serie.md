@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 250/2000 (2.ª série)
 
-Edital n.º 250/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital de Lisboa, no processo disciplinar n.º 386/D/96 e apenso n.º 387/D/96, transitado em julgado, foi aplicada ao Dr. Joaquim Rogério Santos Barroso, que usa o nome abreviado de Rogério Barroso, portador da cédula profissional n.º 6156 L, a pena disciplinar de 10 anos de suspensão, por violação dos deveres previstos nas alíneas a), c), g) e h) do artigo 83.º do Estatuto da Ordem dos Advogados.
+Edital n.º 250/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital de Lisboa, no processo disciplinar n.º [número] e apenso n.º [número], transitado em julgado, foi aplicada ao Dr. [nome], que usa o nome abreviado de [nome], portador da cédula profissional n.º [número], a pena disciplinar de 10 anos de suspensão, por violação dos deveres previstos nas alíneas a), c), g) e h) do artigo 83.º do Estatuto da Ordem dos Advogados.
 
 A contagem da pena tem início a 27 de Novembro de 1998.
 

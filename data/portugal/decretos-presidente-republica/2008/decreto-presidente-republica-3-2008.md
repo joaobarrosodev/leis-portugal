@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:386850:por
 title: Decreto do Presidente da República n.º 3/2008
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País a Aires Tavares Gomes
+summary: Revoga, por indulto, a pena acessória de expulsão do País a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 9 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Aires Tavares Gomes, de 30 anos de idade, no processo n.º 51/03.3PAAMD, da 3.ª Secção da 4.ª Vara Criminal do Tribunal da Comarca de Lisboa, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 30 anos de idade, no processo n.º [número], da 3.ª Secção da 4.ª Vara Criminal do Tribunal da Comarca de Lisboa, é revogada, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

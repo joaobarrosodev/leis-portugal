@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:461003:por
 title: Decreto do Presidente da República n.º 85-D/95
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a João Semedo Tavares, de 23 anos de idade, no
-  processo n.º 5639/90 da 2.ª Secção da 1.ª Vara do Tribunal Criminal de Lisboa
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome], de 23 anos de idade, no processo n.º
+  [número] da 2.ª Secção da 1.ª Vara do Tribunal Criminal de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a João Semedo Tavares, de 23 anos de idade, no processo n.º 5639/90 da 2.ª Secção da 1.ª Vara do Tribunal Criminal de Lisboa é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 23 anos de idade, no processo n.º [número] da 2.ª Secção da 1.ª Vara do Tribunal Criminal de Lisboa é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1995.
 

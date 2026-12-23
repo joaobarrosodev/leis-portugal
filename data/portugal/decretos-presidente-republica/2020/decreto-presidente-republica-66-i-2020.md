@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:152015964:por
 title: Decreto do Presidente da República n.º 66-I/2020
 short_title: null
-summary: É indultado, parcialmente, em metade do remanescente da pena de prisão de 15 anos e 6 meses, aplicada a João António
-  da Silva Cabeças no processo n.º 806/09.5JAPRT, por razões humanitárias
+summary: É indultado, parcialmente, em metade do remanescente da pena de prisão de 15 anos e 6 meses, aplicada a [nome] no
+  processo n.º [número], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -89,7 +89,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado, parcialmente, em metade do remanescente da pena de prisão de 15 anos e 6 meses, aplicada a João António da Silva Cabeças no processo n.º 806/09.5JAPRT, por razões humanitárias.
+É indultado, parcialmente, em metade do remanescente da pena de prisão de 15 anos e 6 meses, aplicada a [nome] no processo n.º [número], por razões humanitárias.
 
 Assinado em 22 de dezembro de 2020.
 

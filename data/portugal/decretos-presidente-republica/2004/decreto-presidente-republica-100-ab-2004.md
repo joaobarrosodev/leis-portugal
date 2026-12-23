@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:292695:por
 title: Decreto do Presidente da República n.º 100-AB/2004
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Augusto Fortes Furtado
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Augusto Fortes Furtado, de 36 anos de idade, no processo n.º 110/02.0PAAMD, da 5.ª Vara Criminal de Lisboa, 3.ª Secção, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 36 anos de idade, no processo n.º [número], da 5.ª Vara Criminal de Lisboa, 3.ª Secção, é revogada, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1121888:por
 title: Deliberação n.º 30/2009/A
 short_title: null
-summary: Assistentes principais (área de farmácia) - escalão 1, índice 135, Ana Cristina Mota Pimentel, Sandy Garcia Veríssimo,
-  Madalena Arruda da Silva Melo
+summary: Assistentes principais (área de farmácia) - escalão 1, índice 135, [nome], [nome], [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -85,10 +85,10 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital Divino Espírito Santo de Ponta Delgada E.P.E., de 15 de Janeiro de 2009, foram nomeadas Assistentes Principais (área de Farmácia), Escalão 1, Índice 135:
 
-Ana Cristina Mota Pimentel
+[nome]
 
-Sandy Garcia Veríssimo
+[nome]
 
-Madalena Arruda da Silva Melo
+[nome]
 
 26 de Janeiro de 2009. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

@@ -115,7 +115,7 @@ A - Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Ca
 
 1.º
 
-Os presentes autos resultaram de uma queixa apresentada por três indivíduos, de nome Jorge Miguel Baptista Vieira, António Fernandes de Araújo e Manuel Agostinho Cruz Magalhães, os quais «tendo [...] aceitado] encontros “amorosos”» (facto 9 da matéria provada em julgamento)», desde o «início» quiseram ter e tiveram «namoro» (facto 18 da matéria provada em julgamento) e «relacionamento sexual», em «muitos encontros ocorridos» com as arguidas (facto 13 da matéria provada em julgamento).
+Os presentes autos resultaram de uma queixa apresentada por três indivíduos, de nome [nome], [nome] e [nome], os quais «tendo [...] aceitado] encontros “amorosos”» (facto 9 da matéria provada em julgamento)», desde o «início» quiseram ter e tiveram «namoro» (facto 18 da matéria provada em julgamento) e «relacionamento sexual», em «muitos encontros ocorridos» com as arguidas (facto 13 da matéria provada em julgamento).
 
 2.°
 
@@ -123,15 +123,15 @@ Esses indivíduos instigaram mesmo à prática do crime de aborto, então previs
 
 3.º
 
-O certo é que, ao cabo de cerca de um mês, o namoro e «relacionamento sexual», em «muitos encontros ocorridos» (facto 13 da matéria provada em julgamento) entre a Palmira e o queixoso Vieira teve problemas e a ora requerente foi solicitada a servir de «mediadora do conflito» entre esse par de namorados (queixa apresentada pelo Vieira e pelo Araújo em 12 de Agosto de 1999) e, honrando o compromisso que assumiu, a arguida ora requerente «sempre se comportou como líder» (facto 24 da matéria provada em julgamento) na solução desse conflito e teve, aliás que insistir para que o contrato que veio a ser celebrado fosse cumprido (facto 29 da matéria provada em julgamento).
+O certo é que, ao cabo de cerca de um mês, o namoro e «relacionamento sexual», em «muitos encontros ocorridos» (facto 13 da matéria provada em julgamento) entre a Palmira e o queixoso [nome] teve problemas e a ora requerente foi solicitada a servir de «mediadora do conflito» entre esse par de namorados (queixa apresentada pelo [nome] e pelo [nome] em 12 de Agosto de 1999) e, honrando o compromisso que assumiu, a arguida ora requerente «sempre se comportou como líder» (facto 24 da matéria provada em julgamento) na solução desse conflito e teve, aliás que insistir para que o contrato que veio a ser celebrado fosse cumprido (facto 29 da matéria provada em julgamento).
 
 4.º
 
-O queixoso Vieira, dos «todos casados, com vida familiar estável, e homens de sólida condição sócio-económica» (facto 9 da matéria provada em julgamento), quis «sossegar a Palmira e evitar que revelasse o relacionamento sexual» que ele mantinha com essa namorada, também arguida.
+O queixoso [nome], dos «todos casados, com vida familiar estável, e homens de sólida condição sócio-económica» (facto 9 da matéria provada em julgamento), quis «sossegar a Palmira e evitar que revelasse o relacionamento sexual» que ele mantinha com essa namorada, também arguida.
 
 5.º
 
-Depois de passar por «muitas peripécias» (facto 25 da matéria provada em julgamento), mas a contento de todos, designadamente do queixoso Vieira e da Palmira, a requerente, «guarda Eduarda, na qualidade de mediadora do conflito, acordou com os três indivíduos que o Araújo depositaria a quantia de 30.000.000$00 (trinta milhões de escudos) na conta da mesma» (queixa apresentada e assinada pelo Vieira e pelo Araújo, em 12 de Agosto de 1999).
+Depois de passar por «muitas peripécias» (facto 25 da matéria provada em julgamento), mas a contento de todos, designadamente do queixoso [nome] e da Palmira, a requerente, «guarda Eduarda, na qualidade de mediadora do conflito, acordou com os três indivíduos que o [nome] depositaria a quantia de 30.000.000$00 (trinta milhões de escudos) na conta da mesma» (queixa apresentada e assinada pelo [nome] e pelo [nome], em 12 de Agosto de 1999).
 
 6.°
 
@@ -139,31 +139,31 @@ Assim, houve um «acordo feito» (facto 34 da matéria provada em julgamento), c
 
 7.º
 
-Este «acordo feito» é um Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Casado, que é um contrato de Direito Civil, permitido pelo artigo 405.° do Código Civil Português e com a forma legal prevista no artigo 2l9.° do mesmo diploma, celebrado entre a arguida Palmira e o queixoso Vieira, com a mediação da ora requerente.
+Este «acordo feito» é um Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Casado, que é um contrato de Direito Civil, permitido pelo artigo 405.° do Código Civil Português e com a forma legal prevista no artigo 2l9.° do mesmo diploma, celebrado entre a arguida Palmira e o queixoso [nome], com a mediação da ora requerente.
 
 8.°
 
-Provadas na audiência de julgamento, as principais cláusulas desse Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Casado, de 2 de Agosto de 1999, celebrado ao abrigo do Direito Civil, são: Cláusula 1.ª - A Palmira compromete-se a não revelar «o relacionamento sexual mantido com o Jorge Vieira», com quem manteve um «namoro», prescindindo, nessa parte, do direito constitucional de informar a sua família e/ou a família do Vieira ou quaisquer terceiros acerca desse namoro e desse relacionamento sexual, e prescindindo também do direito constitucional de expressão sobre o mesmo namoro e o mesmo relacionamento sexual, nomeadamente não escrevendo crónica ou livro sobre o assunto (facto 25 da matéria provada em julgamento); Cláusula 2.ª - Em compensação por essa obrigação de silêncio perpétuo e supressão dessa eventual fonte de rendimento por direitos autorais para a Palmira, o Vieira compromete-se a pagar à Palmira, imediatamente e de uma só vez, a quantia de 30.000.000$00 (factos 25 e 26 das matéria provada em julgamento); Cláusula 3.ª - O pagamento é feito mediante depósito na conta da «guarda Eduarda, na qualidade de mediadora do conflito» (queixa apresentada e assinada pelo Vieira e pelo Araújo, em 12 de Agosto de 1999, e facto 29 da matéria provada em julgamento).
+Provadas na audiência de julgamento, as principais cláusulas desse Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Casado, de 2 de Agosto de 1999, celebrado ao abrigo do Direito Civil, são: Cláusula 1.ª - A Palmira compromete-se a não revelar «o relacionamento sexual mantido com o [nome]», com quem manteve um «namoro», prescindindo, nessa parte, do direito constitucional de informar a sua família e/ou a família do [nome] ou quaisquer terceiros acerca desse namoro e desse relacionamento sexual, e prescindindo também do direito constitucional de expressão sobre o mesmo namoro e o mesmo relacionamento sexual, nomeadamente não escrevendo crónica ou livro sobre o assunto (facto 25 da matéria provada em julgamento); Cláusula 2.ª - Em compensação por essa obrigação de silêncio perpétuo e supressão dessa eventual fonte de rendimento por direitos autorais para a Palmira, o [nome] compromete-se a pagar à Palmira, imediatamente e de uma só vez, a quantia de 30.000.000$00 (factos 25 e 26 das matéria provada em julgamento); Cláusula 3.ª - O pagamento é feito mediante depósito na conta da «guarda Eduarda, na qualidade de mediadora do conflito» (queixa apresentada e assinada pelo [nome] e pelo [nome], em 12 de Agosto de 1999, e facto 29 da matéria provada em julgamento).
 
 B — Contrato de Mútuo
 
 9.º
 
-O queixoso Vieira não tinha o dinheiro necessário para fazer o pagamento imediato a que se comprometera pelo Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Casado e, por isso, pediu o dinheiro emprestado ao outro queixoso, o Araújo (facto 27 da matéria provada em julgamento).
+O queixoso [nome] não tinha o dinheiro necessário para fazer o pagamento imediato a que se comprometera pelo Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Casado e, por isso, pediu o dinheiro emprestado ao outro queixoso, o [nome] (facto 27 da matéria provada em julgamento).
 
 10.º
 
-A este pedido de empréstimo feito pelo queixoso Vieira o queixoso Araújo disse «que sim», tendo passado a existir entre ambos o contrato de mútuo (facto 27 da matéria de facto provada em julgamento).
+A este pedido de empréstimo feito pelo queixoso [nome] o queixoso [nome] disse «que sim», tendo passado a existir entre ambos o contrato de mútuo (facto 27 da matéria de facto provada em julgamento).
 
 11.º
 
-Por isso, em 3 de Agosto de 1999, no âmbito das relações de contrato de mútuo entre os dois e sem a presença da requerente, o queixoso Vieira e o queixoso Araújo deslocaram-se à agência central da Caixa Geral de Depósitos, sita na Avenida Central, na cidade de Braga, e depositaram na conta da «guarda Eduarda, na qualidade de mediadora do conflito», a importância de 30.000.000$00, assim dando o Vieira cumprimento à Cláusula 3.ª do Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Casado, de 2 de Agosto de 1999, celebrado entre ele, Vieira, e a Palmira (facto 30 da matéria provada em julgamento).
+Por isso, em 3 de Agosto de 1999, no âmbito das relações de contrato de mútuo entre os dois e sem a presença da requerente, o queixoso [nome] e o queixoso [nome] deslocaram-se à agência central da Caixa Geral de Depósitos, sita na Avenida Central, na cidade de Braga, e depositaram na conta da «guarda Eduarda, na qualidade de mediadora do conflito», a importância de 30.000.000$00, assim dando o [nome] cumprimento à Cláusula 3.ª do Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Casado, de 2 de Agosto de 1999, celebrado entre ele, [nome], e a Palmira (facto 30 da matéria provada em julgamento).
 
 C - A má-fé
 
 12.°
 
-Os queixosos Vieira e Araújo são «gente de dinheiro, pois eram eles que pagavam sempre as contas de bons restaurantes que frequentavam, hotéis e tudo o mais, sem nunca regatearem despesas, passeando-se em bons automóveis e nunca lhes faltando dinheiro na carteira» (facto 17 da matéria provada em julgamento).
+Os queixosos [nome] e [nome] são «gente de dinheiro, pois eram eles que pagavam sempre as contas de bons restaurantes que frequentavam, hotéis e tudo o mais, sem nunca regatearem despesas, passeando-se em bons automóveis e nunca lhes faltando dinheiro na carteira» (facto 17 da matéria provada em julgamento).
 
 13.º
 
@@ -171,15 +171,15 @@ Apesar disso, estavam de má-fé nas suas relações com a Palmira, que não é 
 
 14.°
 
-Mais em concreto, pretendiam que o pagamento devido à Palmira, por força da Cláusula 3.ª do dito Contrato, fosse um pagamento a fingir e queriam que a mediadora devolvesse o dinheiro ao Araújo que este emprestou ao seu amigo Vieira, querendo que o dinheiro fosse apenas «para ser exibido à arguida Palmira» e não querendo que o mesmo lhe fosse entregue a título do cumprimento do referido Contrato (facto 30 da matéria provada em julgamento).
+Mais em concreto, pretendiam que o pagamento devido à Palmira, por força da Cláusula 3.ª do dito Contrato, fosse um pagamento a fingir e queriam que a mediadora devolvesse o dinheiro ao [nome] que este emprestou ao seu amigo [nome], querendo que o dinheiro fosse apenas «para ser exibido à arguida Palmira» e não querendo que o mesmo lhe fosse entregue a título do cumprimento do referido Contrato (facto 30 da matéria provada em julgamento).
 
 15.º
 
-Bem sabiam eles que a arguida ora requerente nada tem a ver com as relações entre os dois, Vieira e Araújo, nem com o empréstimo de 30.000.000$00 que o Araújo fez ao Vieira e não sabe nem tem a obrigação de saber de o Vieira já saldou o empréstimo que o Araújo lhe fez, em 3 de Agosto de 1999.
+Bem sabiam eles que a arguida ora requerente nada tem a ver com as relações entre os dois, [nome] e [nome], nem com o empréstimo de 30.000.000$00 que o [nome] fez ao [nome] e não sabe nem tem a obrigação de saber de o [nome] já saldou o empréstimo que o [nome] lhe fez, em 3 de Agosto de 1999.
 
 16.°
 
-Os arguidos só se queixaram, não por que fossem enganados, mas porque não conseguiram que a ora requerente colaborasse com eles no engano que pretendiam fazer à Palmira, namorada do Vieira (facto 35 da matéria provada em julgamento).
+Os arguidos só se queixaram, não por que fossem enganados, mas porque não conseguiram que a ora requerente colaborasse com eles no engano que pretendiam fazer à Palmira, namorada do [nome] (facto 35 da matéria provada em julgamento).
 
 17.º
 
@@ -199,11 +199,11 @@ No entanto, há manifesto lapso, porque o crime de burla, definido na lei portug
 
 21.º
 
-Ora, não existe enriquecimento ilegítimo de ninguém, a arguida não «provocou factos» sobre nada, não provou astuciosamente coisa nenhuma, e antes impediu que uma das parte fosse enganada pela «gente de dinheiro» que são os queixosos Vieira e Araújo, sendo ainda certo que a arguida ora requerente nada determinou, limitando-se a cumprir o seu solicitado papel de «mediadora do conflito» entre a Palmira e o Vieira.
+Ora, não existe enriquecimento ilegítimo de ninguém, a arguida não «provocou factos» sobre nada, não provou astuciosamente coisa nenhuma, e antes impediu que uma das parte fosse enganada pela «gente de dinheiro» que são os queixosos [nome] e [nome], sendo ainda certo que a arguida ora requerente nada determinou, limitando-se a cumprir o seu solicitado papel de «mediadora do conflito» entre a Palmira e o [nome].
 
 22.°
 
-Na verdade, muito singelamente, os factos são os seguintes: a arguida foi solicitada a servir de «mediadora do conflito» entre namorados, o queixoso Vieira e a arguida Palmira, donde resultou, a 2 de Agosto de 1999, um «acordo feito» entre ambos, que é um Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Casado, regido pelo Direito Civil, permitido pelo artigo 405.° do Código Civil Português e com a forma legal prevista no artigo 219.° do mesmo diploma, com as seguintes cláusulas: Cláusula 1.ª — A Palmira compromete-se a não revelar «o relacionamento sexual mantido com o Jorge Vieira», com quem manteve um «namoro», prescindindo, nessa parte, do direito constitucional de informar a sua família e/ou a família do queixoso ou quaisquer terceiros acerca desse namoro e desse relacionamento sexual, e prescindindo também do direito constitucional de expressão sobre o mesmo namoro e o mesmo relacionamento sexual, nomeadamente não escrevendo crónica ou livro sobre o assunto (facto 25 da matéria provada em julgamento); Cláusula 2.ª —Em compensação por essa obrigação de silêncio perpétuo e supressão dessa eventual fonte de rendimento por direitos autorais para a Palmira, o Vieira compromete-se a pagar à Palmira, imediatamente e de uma só vez, a quantia de 30.000.000$00 (factos 25 e 26 das matéria provada em julgamento); Cláusula 3.ª — O pagamento é feito mediante depósito na conta da «guarda Eduarda, na qualidade de mediadora do conflito» (queixa apresentada e assinada pelo Vieira e pelo Araújo, em 12 de Agosto de 1999, e facto 29 da matéria provada em julgamento). O Vieira não tinha logo o dinheiro para cumprir o contrato e pediu 30.000.000$00 emprestados ao Araújo que lhos emprestou.
+Na verdade, muito singelamente, os factos são os seguintes: a arguida foi solicitada a servir de «mediadora do conflito» entre namorados, o queixoso [nome] e a arguida Palmira, donde resultou, a 2 de Agosto de 1999, um «acordo feito» entre ambos, que é um Contrato de Confidencialidade de Namoro e Relacionamento Sexual com Homem Casado, regido pelo Direito Civil, permitido pelo artigo 405.° do Código Civil Português e com a forma legal prevista no artigo 219.° do mesmo diploma, com as seguintes cláusulas: Cláusula 1.ª — A Palmira compromete-se a não revelar «o relacionamento sexual mantido com o [nome]», com quem manteve um «namoro», prescindindo, nessa parte, do direito constitucional de informar a sua família e/ou a família do queixoso ou quaisquer terceiros acerca desse namoro e desse relacionamento sexual, e prescindindo também do direito constitucional de expressão sobre o mesmo namoro e o mesmo relacionamento sexual, nomeadamente não escrevendo crónica ou livro sobre o assunto (facto 25 da matéria provada em julgamento); Cláusula 2.ª —Em compensação por essa obrigação de silêncio perpétuo e supressão dessa eventual fonte de rendimento por direitos autorais para a Palmira, o [nome] compromete-se a pagar à Palmira, imediatamente e de uma só vez, a quantia de 30.000.000$00 (factos 25 e 26 das matéria provada em julgamento); Cláusula 3.ª — O pagamento é feito mediante depósito na conta da «guarda Eduarda, na qualidade de mediadora do conflito» (queixa apresentada e assinada pelo [nome] e pelo [nome], em 12 de Agosto de 1999, e facto 29 da matéria provada em julgamento). O [nome] não tinha logo o dinheiro para cumprir o contrato e pediu 30.000.000$00 emprestados ao [nome] que lhos emprestou.
 
 II— Quanto ao segundo pretenso crime de burla
 
@@ -387,7 +387,7 @@ Termos em que requer:
 
 Mais se dá conhecimento ao Tribunal
 
-— Que a arguida vai desencadear procedimento criminal apropriado contra os queixosos Vieira e Araújo;
+— Que a arguida vai desencadear procedimento criminal apropriado contra os queixosos [nome] e [nome];
 
 — Que a arguida vai requerer junto do Tribunal Europeu dos Direitos do Homem providência cautelar, em ordem a impedir que o Estado Português a prive da liberdade, no âmbito deste processo, como já a privou uma vez, por dias, ilegalmente, conforme decidiu o Supremo Tribunal de Justiça, em providência de Habeas Corpus;
 
