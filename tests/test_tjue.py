@@ -182,3 +182,8 @@ def test_o_catalogo_guardado_poupa_as_listagens(tmp_path):
     first = tjue.TjueClient(cellar, raw=tmp_path / "bruto").catalogue("CJ", 1970)
     cellar.sparql = None
     assert tjue.TjueClient(cellar, raw=tmp_path / "bruto").catalogue("CJ", 1970) == first
+
+
+def test_sumarios_e_resumos_nao_contam_como_acordaos():
+    cellar = FakeCellar({name: {"POR": SUMMARY} for name in ("62014CJ0274", "62014CJ0274(01)", "62014CJ0274_SUM", "62014CJ0274_RES")})
+    assert [entry.celex for entry in tjue.TjueClient(cellar).catalogue("CJ", 2014)] == ["62014CJ0274", "62014CJ0274(01)"]

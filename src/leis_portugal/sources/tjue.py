@@ -56,6 +56,9 @@ TEXT_FORMATS = ("xhtml", "html", "fmx4", "txt")
 SHORT_TEXT = 8000
 # Abaixo disto também o inglês pode ser um resumo: compara-se com a língua do processo e o francês.
 VERY_SHORT_TEXT = 3000
+# Um documento por processo: «62014CJ0362», ou «61955CJ0008(01)» quando o processo teve mais do que um. O
+# catálogo traz com o mesmo tipo os sumários e os resumos («_SUM», «_RES», «_INF»), que não são acórdãos.
+_DOCUMENT_CELEX = re.compile(r"^6\d{4}[A-Z]{2}\d{4}(?:\(\d+\))?$")
 # O catálogo guarda-se e serve durante estes dias: retomar a recolha não repete as listagens.
 CATALOGUE_DAYS = 7
 # Listagens falhadas seguidas a partir das quais se para: a fonte está a recusar pedidos.
@@ -353,8 +356,9 @@ class TjueClient:
         """Os documentos de um tipo e ano, do ficheiro guardado se for recente."""
         path = self.raw.parent / "catalogo" / f"{kind}-{year}.json" if self.raw else None
         if path and path.exists() and time.time() - path.stat().st_mtime < CATALOGUE_DAYS * 86400:
-            return [Entry(**item) for item in json.loads(path.read_text(encoding="utf-8"))]
-        entries = self._catalogue(kind, year)
+            entries = [Entry(**item) for item in json.loads(path.read_text(encoding="utf-8"))]
+            return [entry for entry in entries if _DOCUMENT_CELEX.match(entry.celex)]
+        entries = [entry for entry in self._catalogue(kind, year) if _DOCUMENT_CELEX.match(entry.celex)]
         if path:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps([asdict(entry) for entry in entries], ensure_ascii=False), encoding="utf-8")
