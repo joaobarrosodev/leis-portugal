@@ -60,6 +60,8 @@ _SIGNED = re.compile(r"pacos do|publique-se|cumpra-se|para ser publicad|\d{1,2} 
 _DATED = re.compile(r"\bem \d{1,2} d[eo] [a-z]+ d[eo] 1\W?9\W?\d\W?\d\W")
 MARGIN = 0.12
 MAX_REPEATED = 0.6
+MAX_TABLES = 0.5
+TABLE_NOTE = "[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]"
 
 
 @dataclass(frozen=True)
@@ -67,6 +69,7 @@ class Cut:
     text: str
     how: str  # «número», «número parecido» ou «sumário»
     similar: float  # parte das palavras do sumário que o texto tem
+    omitted: int = 0  # páginas de quadros que ficaram de fora
 
 
 def distance(a: str, b: str) -> int:
@@ -133,18 +136,30 @@ def _stands_out(summary: str, text: str, others: list[str]) -> bool:
     return score > 0 and all(score - sum(weight[word] for word in wanted & other) >= MARGIN * sum(weight.values()) for other in rest)
 
 
-def trusted(lines: list[Line]) -> bool:
-    """A ordem de leitura é de confiança (os mesmos limites de `ocr.diploma_text`)."""
-    if sum(ocr._column(line) == "w" for line in lines) > ocr.MAX_WIDE * len(lines):
-        return False
-    if ocr._side_by_side(lines) > ocr.MAX_SIDE_BY_SIDE * len(lines):
-        return False
-    for page in {line.page for line in lines}:
+def _page_trusted(lines: list[Line]) -> bool:
+    """Numa página, a ordem de leitura é de confiança (os limites de `ocr.diploma_text`)?"""
+    if len(lines) < 10:
+        return True
+    crossing = sum(line.x0 < 0.46 and line.x1 > 0.54 and line.width < ocr.WIDE for line in lines)
+    wide = sum(ocr._column(line) == "w" for line in lines)
+    side = ocr._side_by_side(lines)
+    return wide <= ocr.MAX_WIDE * len(lines) and side <= ocr.MAX_SIDE_BY_SIDE * len(lines) and crossing <= ocr.MAX_CROSSING * len(lines)
+
+
+def _without_tables(lines: list[Line]) -> list[Line] | None:
+    """Sem as páginas de quadros, que ficam só com um aviso; None se o princípio ou mais de metade não for de confiança."""
+    pages = sorted({line.page for line in lines})
+    bad = {page for page in pages if not _page_trusted([line for line in lines if line.page == page])}
+    if not bad:
+        return lines
+    if pages[0] in bad or len(bad) > MAX_TABLES * len(pages):
+        return None
+    kept: list[Line] = []
+    for page in pages:
         on_page = [line for line in lines if line.page == page]
-        crossing = sum(line.x0 < 0.46 and line.x1 > 0.54 and line.width < ocr.WIDE for line in on_page)
-        if len(on_page) >= 10 and crossing > ocr.MAX_CROSSING * len(on_page):
-            return False
-    return True
+        # O aviso acaba com ponto e ocupa uma linha recuada, para ficar num parágrafo só dele.
+        kept.extend([Line(page, 0.09, 0.1, 0.3, 0.11, TABLE_NOTE)] if page in bad else on_page)
+    return kept
 
 
 def _is_title(line: Line, bounds: dict[tuple[int, str], tuple[float, float]]) -> bool:
@@ -215,6 +230,7 @@ def _text(lines: list[Line]) -> str:
     text = ocr.fix_escudos("\n\n".join(ocr.paragraphs(lines)))
     # O «§» lê-se quase sempre «$»; o cifrão dos escudos vem depois de um algarismo.
     text = re.sub(r"(?<![\d$])\$ ?(?=único\b|\d{1,2}\.º)", "§ ", text)
+    text = re.sub(r"\s*" + re.escape(TABLE_NOTE) + r"\s*", f"\n\n{TABLE_NOTE}\n\n", text).strip()
     # A fórmula final é um parágrafo; o OCR cola-a às vezes ao último artigo.
     return re.sub(r"(?<=contrário\.) (?=Os? (?:Ministro|Presidente))", "\n\n", text)
 
@@ -266,6 +282,8 @@ def cut(tsv: str, number: str | None, summary: str, document_type: str | None = 
             return None, "título não encontrado"
         if chosen[1] < MIN_SIMILAR or not _stands_out(summary, chosen[2], [option[2] for option in others]):
             return None, "título mal lido e o sumário não o confirma"
-    if not trusted(chosen[3]):
+    lines = _without_tables(chosen[3])
+    if lines is None:
         return None, "ordem das linhas sem confiança"
-    return Cut(chosen[2], how, round(chosen[1], 2)), ""
+    omitted = sum(line.text == TABLE_NOTE for line in lines)
+    return Cut(_text(lines) if omitted else chosen[2], how, round(chosen[1], 2), omitted), ""

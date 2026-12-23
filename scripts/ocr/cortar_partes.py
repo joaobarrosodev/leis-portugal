@@ -39,6 +39,7 @@ from leis_portugal.sources.dre import corte  # noqa: E402
 _SIGNATURE = re.compile(r"(?:Pa[çc]os?\s+d[oa]|Dad[oa]\s+n[oa]s?\s+Pa[çc]o)[^\n]*(?:\n\n[^\n]{0,60}[—–-][^\n]*)?")
 # Um OCR de 1910 tem muitas palavras fora do dicionário de hoje («Govêrno», «sôbre»): o limite dos Açores (0,06) não serve.
 MAX_NOISE = 0.15
+COMMON_ACTS = 10
 
 _nlp = None
 
@@ -87,7 +88,13 @@ def _one(job: tuple[dict, dict[str, str]]) -> tuple[dict, list, set[str]]:
     out = {key: record[key] for key in ("id", "caminho", "tipo", "num", "data", "estado", "pdf", "nivel", "sumario")}
     if result is None:
         return out | {"motivo": reason}, [], set()
-    out |= {"texto": result.text, "corte": result.how, "parecido": result.similar, "paginas": read["paginas"]}
+    out |= {
+        "texto": result.text,
+        "corte": result.how,
+        "parecido": result.similar,
+        "paginas_omitidas": result.omitted,
+        "paginas": read["paginas"],
+    }
     text = nomes.joined(_SIGNATURE.sub(" ", result.text))
     entities = list(anon.person_entities(_nlp, text))
     findings, holders = nomes.scan(text, entities)
@@ -118,6 +125,11 @@ def main() -> None:
         results = list(pool.imap(_one, _jobs(args.pasta, set(args.partes.split(",")) if args.partes else None), chunksize=20))
     shas = json.loads((args.pasta / "sha256.json").read_text()) if (args.pasta / "sha256.json").exists() else {}
     holders = nomes.known_holders(names for _, _, names in results)
+    # Um nome que aparece em muitos atos é de um lugar, de uma escola ou de quem governa, não de um particular.
+    acts = Counter(key for _, findings, _ in results for key in {nomes._key(f.value) for f in findings if f.kind == "nome"})
+    common = {name for name, number in acts.items() if number >= COMMON_ACTS and len(name.split()) >= 2}
+    (args.saida / "nomes-comuns.txt").write_text("".join(f"{acts[name]}\t{name}\n" for name in sorted(common, key=lambda n: -acts[n])))
+    holders |= common
     counts: Counter[str] = Counter()
     files = {name: (args.saida / f"{name}.jsonl").open("w", encoding="utf-8") for name in ("prontos", "por-rever", "sem-texto")}
     for act, findings, _ in results:
@@ -131,6 +143,7 @@ def main() -> None:
             if reasons:
                 act = act | {"motivos": reasons, "achados": sorted({(finding.kind, finding.value) for finding in private})}
                 counts.update(reasons)
+            counts["com páginas de quadros omitidas"] += bool(act["paginas_omitidas"])
             counts[f"corte por {act['corte']}"] += 1
         counts[target] += 1
         act = act | {"pdf_sha256": shas.get(act["pdf"])}
