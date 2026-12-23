@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:289414:por
 title: Decreto n.º 17770
 short_title: null
-summary: Concede a D. Emília Bordalo Pinheiro, viúva do professor Columbano Bordalo Pinheiro, a pensão do Tesouro da importância
-  de 2000$00, a partir de 7 de Novembro de 1929
+summary: Concede a [nome], viúva do professor Columbano Bordalo Pinheiro, a pensão do Tesouro da importância de 2000$00, a
+  partir de 7 de Novembro de 1929
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

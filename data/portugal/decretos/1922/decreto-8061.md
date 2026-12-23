@@ -4,7 +4,7 @@ id: pt:dre:569479:por
 title: Decreto n.º 8061
 short_title: null
 summary: Fixa o dia 23 de Abril de 1922 para a realização da eleição de Senadores na assemblea eleitoral de Pôrto de Mós (distrito
-  de Leiria) ùnicamente para os candidatos José Duarte Dias de Andrade e Júlio Dantas
+  de Leiria) ùnicamente para os candidatos [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

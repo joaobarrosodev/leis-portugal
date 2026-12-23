@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:422613:por
 title: Decreto n.º 27503
 short_title: null
-summary: Autoriza a transferência para o Govêrno de Sua Majestade Britânica no Reino Unido da concessão feita a Herbert Hall
-  Hall pelo govêrno geral de Angola do talhão n.º 18 do quarteirão V da planta da cidade do Lobito
+summary: Autoriza a transferência para o Govêrno de Sua Majestade Britânica no Reino Unido da concessão feita a [nome] pelo
+  govêrno geral de Angola do talhão n.º 18 do quarteirão V da planta da cidade do Lobito
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

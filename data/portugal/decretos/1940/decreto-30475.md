@@ -4,9 +4,8 @@ id: pt:dre:180272:por
 title: Decreto n.º 30475
 short_title: null
 summary: Autoriza a troca de duas parcelas de terreno contíguo à cêrca do Seminário de Coimbra, situadas na freguesia da Sé
-  Velha, daquele concelho, e pertencentes a D. Geneviève Blanche Marie Robinet de Clery e D. Ellen Teresa Gacquin, com a condição
-  de as permutantes particulares construírem à sua custa um muro de separação entre os dois prédios, o qual ficará sendo propriedade
-  exclusiva do Estado
+  Velha, daquele concelho, e pertencentes a [nome], com a condição de as permutantes particulares construírem à sua custa
+  um muro de separação entre os dois prédios, o qual ficará sendo propriedade exclusiva do Estado
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:168030:por
 title: Decreto n.º 4225
 short_title: null
-summary: Decreto n.º 4225, reintegrando no exército os ex-segundos sargentos de artilharia João Moniz de Sá Borges, José Paiva
-  de Almeida, Alfredo Evangelista e Eduardo Pereira Coutinho e na guarda fiscal os ex-soldados da mesma guarda António Inácio,
-  João Marques Caratão e Manuel do Espírito Santo
+summary: Decreto n.º 4225, reintegrando no exército os ex-segundos sargentos de artilharia [nome] e na guarda fiscal os ex-soldados
+  da mesma guarda [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

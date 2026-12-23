@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:679256:por
 title: Decreto n.º 14579
 short_title: null
-summary: Concede uma pensão do Tesouro à viúva e filha do falecido director geral da Imprensa Nacional de Lisboa, Luís Derouet
+summary: Concede uma pensão do Tesouro à viúva e filha do falecido director geral da Imprensa Nacional de Lisboa, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

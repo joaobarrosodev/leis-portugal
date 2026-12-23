@@ -4,7 +4,7 @@ id: pt:dre:293544:por
 title: Portaria n.º 16110
 short_title: null
 summary: Manda emitir e pôr em circulação na província ultramarina de Angola selos de franquia postal comemorativos do 1.º
-  centenário do nascimento do padre José Maria Antunes
+  centenário do nascimento do padre [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

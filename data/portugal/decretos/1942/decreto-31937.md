@@ -4,8 +4,8 @@ id: pt:dre:167013:por
 title: Decreto n.º 31937
 short_title: null
 summary: Autoriza a 11.ª Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer uma importância à viúva
-  do tenente-coronel Henrique José da Silva Alves, que prestou serviço no Instituto Geográfico e Cadastral, como subsídio
-  referente às despesas de funeral de seu marido
+  do tenente-coronel [nome], que prestou serviço no Instituto Geográfico e Cadastral, como subsídio referente às despesas
+  de funeral de seu marido
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:581038:por
 title: Decreto n.º 25788
 short_title: null
-summary: Autoriza o pagamento da importância em dívida a António Tavares, conforme foi reconhecido por sentença proferida
-  pelo tribunal da 5.ª vara judicial do Pôrto
+summary: Autoriza o pagamento da importância em dívida a [nome], conforme foi reconhecido por sentença proferida pelo tribunal
+  da 5.ª vara judicial do Pôrto
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

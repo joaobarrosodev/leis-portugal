@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:192212:por
 title: Decreto n.º 30194
 short_title: null
-summary: Abre um crédito destinado a reembôlso a Laura Novais de diferença de imposto sôbre sucessões e doações, conforme
-  sentença de 27 de Fevereiro de 1939 do tribunal judicial da comarca de Celorico de Basto
+summary: Abre um crédito destinado a reembôlso a [nome] de diferença de imposto sôbre sucessões e doações, conforme sentença
+  de 27 de Fevereiro de 1939 do tribunal judicial da comarca de Celorico de Basto
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

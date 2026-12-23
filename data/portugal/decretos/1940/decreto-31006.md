@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:202032:por
 title: Decreto n.º 31006
 short_title: null
-summary: Abre um crédito destinado ao pagamento da indemnização a Dorotea da Conceição Dias Ribeiro arbitrada pelo Supremo
-  Tribunal de Justiça em acórdão de 20 de Julho de 1937
+summary: Abre um crédito destinado ao pagamento da indemnização a [nome] arbitrada pelo Supremo Tribunal de Justiça em acórdão
+  de 20 de Julho de 1937
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

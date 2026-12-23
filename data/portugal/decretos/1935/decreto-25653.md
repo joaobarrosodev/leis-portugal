@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:581421:por
 title: Decreto n.º 25653
 short_title: null
-summary: Mantém a nomeação, mediante contrato, de António Joaquim Pimenta para servente da Direcção de Finanças do distrito
-  do Pôrto
+summary: Mantém a nomeação, mediante contrato, de [nome] para servente da Direcção de Finanças do distrito do Pôrto
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

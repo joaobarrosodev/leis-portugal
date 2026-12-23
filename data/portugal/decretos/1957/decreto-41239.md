@@ -4,7 +4,7 @@ id: pt:dre:280558:por
 title: Decreto n.º 41239
 short_title: null
 summary: Concede uma pensão, por serviços excepcionalmente relevantes prestados ao País, à viúva e filha do cabo-de-mar e
-  patrão do salva-vidas Carvalho Araújo José Rabumba
+  patrão do salva-vidas [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

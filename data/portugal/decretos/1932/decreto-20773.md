@@ -4,8 +4,8 @@ id: pt:dre:522462:por
 title: Decreto n.º 20773
 short_title: null
 summary: Autoriza a Junta de Freguesia da Vitória, da cidade do Pôrto, a aceitar a importância de 9472$80, produto da venda
-  de diversos objectos legados por D. Maria Honorina Gomes de Sousa, a fim de o respectivo produto ser aplicado em vestuário
-  para as crianças pobres que freqüentam as escolas de ensino primário da referida freguesia da Vitória
+  de diversos objectos legados por [nome], a fim de o respectivo produto ser aplicado em vestuário para as crianças pobres
+  que freqüentam as escolas de ensino primário da referida freguesia da Vitória
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:509258:por
 title: Decreto n.º 7666
 short_title: null
-summary: Decreto n.º 7666, autorizando a entrega a Madame Ernestine Daehnhardt, mãe do ex-cônsul da Alemanha em Lisboa, Sr.
-  Daehnhardt, da sua propriedade situada na Rua da Penha de França, à Graça, n.º 238
+summary: Decreto n.º 7666, autorizando a entrega a [nome], mãe do ex-cônsul da Alemanha em Lisboa, Sr. [nome], da sua propriedade
+  situada na [morada]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

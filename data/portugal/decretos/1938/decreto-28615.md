@@ -4,7 +4,7 @@ id: pt:dre:234138:por
 title: Decreto n.º 28615
 short_title: null
 summary: Autoriza a 4.ª Repartição da Direcção Geral da Contabilidade Pública a pagar ao antigo cozinheiro das Cadeias Civis
-  de Lisboa, Jacinto Antunes, uma quantia relativa aos seus vencimentos de 19 de Junho de 1932 a 28 de Fevereiro de 1937
+  de Lisboa, [nome], uma quantia relativa aos seus vencimentos de 19 de Junho de 1932 a 28 de Fevereiro de 1937
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

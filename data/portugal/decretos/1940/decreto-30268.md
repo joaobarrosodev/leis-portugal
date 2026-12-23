@@ -4,8 +4,7 @@ id: pt:dre:190380:por
 title: Decreto n.º 30268
 short_title: null
 summary: Concede isenção de direitos a sete fardos e uma mala contendo tecidos de algodão e calçado para crianças, expedidos
-  do Rio de Janeiro por D. Ermelinda da Cruz Sobral, com destino à Sociedade Promotora de Institutos Sociais, com sede em
-  Lisboa
+  do Rio de Janeiro por [nome], com destino à Sociedade Promotora de Institutos Sociais, com sede em Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

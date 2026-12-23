@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:530465:por
 title: Decreto n.º 20032
 short_title: null
-summary: Converte em oficial a escola de ensino primário elementar mixta criada pelo legado do falecido cidadão João Borges
-  da Cunha na freguesia de Codal, concelho de Vale de Cambra
+summary: Converte em oficial a escola de ensino primário elementar mixta criada pelo legado do falecido cidadão [nome] na
+  freguesia de Codal, concelho de Vale de Cambra
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

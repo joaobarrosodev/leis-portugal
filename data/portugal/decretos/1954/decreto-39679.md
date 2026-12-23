@@ -4,7 +4,7 @@ id: pt:dre:635436:por
 title: Decreto n.º 39679
 short_title: null
 summary: Autoriza a Direcção-Geral dos Edifícios e Monumentos Nacionais a celebrar contrato para a execução do monumento,
-  a erigir na cidade de Castelo Branco, ao Dr. João Rodrigues, Amato Lusitano
+  a erigir na cidade de Castelo Branco, ao Dr. [nome], Amato Lusitano
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

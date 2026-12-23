@@ -5,8 +5,7 @@ title: Decreto-Lei n.º 42393
 short_title: null
 summary: Autoriza o Governo, pelo Ministro da Educação Nacional, a aceitar uma quantia para fundo de manutenção de uma cantina
   escolar anexa às escolas do núcleo de Ervedal, concelho de Avis, a qual terá a designação de «Cantina escolar instituída
-  por legado do Dr. Emídio Guilherme Garcia Mendes em memória de seus pais, D. Francisca Margarida Garcia Mendes e Casimiro
-  Esteves Mendes»
+  por legado do Dr. [nome] em memória de seus pais, [nome]»
 jurisdiction: portugal
 territory: null
 document_type: decreto-lei
@@ -28,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

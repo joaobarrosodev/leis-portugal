@@ -4,7 +4,7 @@ id: pt:dre:465824:por
 title: Portaria n.º 7852
 short_title: null
 summary: Manda anular a portaria do govêrno da colónia de Cabo Verde, publicada no respectivo Boletim Oficial n.º 15, que
-  coloca na situação de disponibilidade o sub-director dos serviços de administração civil, Alfredo da Silva Pinto Ferro
+  coloca na situação de disponibilidade o sub-director dos serviços de administração civil, [nome] Ferro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

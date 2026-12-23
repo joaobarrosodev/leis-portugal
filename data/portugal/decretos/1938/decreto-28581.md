@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:229682:por
 title: Decreto n.º 28581
 short_title: null
-summary: Abre um crédito destinado ao pagamento de indemnização a António Rodrigues, conforme sentença de 9 de Maio de 1936
-  do 10.º juízo criminal da comarca de Lisboa
+summary: Abre um crédito destinado ao pagamento de indemnização a [nome], conforme sentença de 9 de Maio de 1936 do 10.º juízo
+  criminal da comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:224822:por
 title: Decreto n.º 18272
 short_title: null
-summary: Extingue a pena a que foi condenado Aníbal dos Santos Barata, julgado à revelia, na qualidade de civil, pelo Tribunal
-  Militar Especial de Lisboa, e restitui o mesmo cidadão ao gôzo de todos os seus direitos
+summary: Extingue a pena a que foi condenado [nome], julgado à revelia, na qualidade de civil, pelo Tribunal Militar Especial
+  de Lisboa, e restitui o mesmo cidadão ao gôzo de todos os seus direitos
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

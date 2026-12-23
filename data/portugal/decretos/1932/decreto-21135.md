@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:523870:por
 title: Decreto n.º 21135
 short_title: null
-summary: Autoriza o Ministério da Justiça e dos Cultos a entregar, em pagamento dos terrenos expropriados a D. Helena Maria
-  de Sousa Holstein (Duquesa de Palmela), 11200 metros quadrados de terreno de mato, pertencente à Colónia Penal de António
-  Macieira, de Sintra, situados fora da área pràticamente por ela ocupada e existentes na parte de cima da estrada de Cascais
+summary: Autoriza o Ministério da Justiça e dos Cultos a entregar, em pagamento dos terrenos expropriados a [nome], 11200
+  metros quadrados de terreno de mato, pertencente à Colónia Penal de António Macieira, de Sintra, situados fora da área pràticamente
+  por ela ocupada e existentes na parte de cima da estrada de Cascais
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

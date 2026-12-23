@@ -3,10 +3,10 @@ schema_version: '1.0'
 id: pt:dre:322369:por
 title: Decreto n.º 27145
 short_title: null
-summary: Outorga a Florêncio Leite Pereira de Sousa Lôbo a concessão do aproveitamento hidro-eléctrico das águas do rio Ouro,
-  no lugar da Cefra, no trôço compreendido entre a secção do rio feita a 100 metros a jusante do açude da Portela e a secção
-  determinada pelo açude do Lameirinho, na freguesia de Santa Senhorinha de Basto, concelho de Cabeceiras de Basto, e aprova
-  o caderno de encargos relativo à mesma concessão
+summary: Outorga a [nome] a concessão do aproveitamento hidro-eléctrico das águas do rio Ouro, no lugar da Cefra, no trôço
+  compreendido entre a secção do rio feita a 100 metros a jusante do açude da Portela e a secção determinada pelo açude do
+  Lameirinho, na freguesia de Santa Senhorinha de Basto, concelho de Cabeceiras de Basto, e aprova o caderno de encargos relativo
+  à mesma concessão
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -29,7 +29,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

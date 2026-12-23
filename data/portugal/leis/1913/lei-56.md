@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:590691:por
 title: Lei n.º 56
 short_title: null
-summary: Lei n.º 56, fixando e isentando de impostos a pensão a conceder a João da Costa Cabedo
+summary: Lei n.º 56, fixando e isentando de impostos a pensão a conceder a [nome]
 jurisdiction: portugal
 territory: null
 document_type: lei
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

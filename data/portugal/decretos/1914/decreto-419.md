@@ -4,7 +4,7 @@ id: pt:dre:664283:por
 title: Decreto n.º 419
 short_title: null
 summary: Decreto n.º 419, resolvendo, sôbre consulta do Conselho Colonial, o recurso n.º 258, de 1912, em que era recorrente
-  Manuel Marques da Silva
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Por lapso o emissor não consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

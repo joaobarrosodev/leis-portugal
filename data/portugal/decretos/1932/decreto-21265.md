@@ -4,9 +4,9 @@ id: pt:dre:556191:por
 title: Decreto n.º 21265
 short_title: null
 summary: Isenta de direitos de importação e demais imposições aduaneiras, com excepção do mínimo do imposto do sêlo, cinqüenta
-  medalhas de ouro mandadas cunhar nos Estados Unidos da América do Norte por Bernard Mac Fadden com a sua efígie, destinadas
-  a ser oferecidas, como lembrança, às cinqüenta crianças que freqüentaram a colónia de educação física que durante seis meses
-  funcionou em S. João do Estoril a expensas do mesmo benemérito cidadão
+  medalhas de ouro mandadas cunhar nos Estados Unidos da América do Norte por [nome] com a sua efígie, destinadas a ser oferecidas,
+  como lembrança, às cinqüenta crianças que freqüentaram a colónia de educação física que durante seis meses funcionou em
+  S. João do Estoril a expensas do mesmo benemérito cidadão
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

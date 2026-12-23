@@ -4,7 +4,7 @@ id: pt:dre:581229:por
 title: Decreto n.º 25761
 short_title: null
 summary: Autoriza a Câmara Municipal de Figueira da Foz a expropriar, por utilidade pública urgente, para nêle estabelecer
-  a montureira municipal, um terreno pertencente a António Joaquim Azenha, situado junto à estrada de Mira
+  a montureira municipal, um terreno pertencente a [nome], situado junto à estrada de Mira
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -4,7 +4,7 @@ id: pt:dre:664950:por
 title: Decreto n.º 462
 short_title: null
 summary: Decreto n.º 462, resolvendo, sôbre consulta do Supremo Tribunal Administrativo, o recurso n.º 14344, em que era recorrente
-  D. Julion Fernandez y Soarez
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

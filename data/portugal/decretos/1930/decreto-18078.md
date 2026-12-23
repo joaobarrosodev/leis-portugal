@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:532408:por
 title: Decreto n.º 18078
 short_title: null
-summary: Dispensa D. Emília Bordalo Pinheiro do pagamento do imposto sôbre sucessões e doações relativo a vinte e quatro quadros
-  de alto valor artístico que a mesma senhora herdou de seu marido e se propõe doar aos Museu Nacional de Arte Contemporânea
-  e ao Museu Municipal do Pôrto
+summary: Dispensa [nome] do pagamento do imposto sôbre sucessões e doações relativo a vinte e quatro quadros de alto valor
+  artístico que a mesma senhora herdou de seu marido e se propõe doar aos Museu Nacional de Arte Contemporânea e ao Museu
+  Municipal do Pôrto
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

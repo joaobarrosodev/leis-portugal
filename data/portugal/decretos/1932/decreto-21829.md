@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:596688:por
 title: Decreto n.º 21829
 short_title: null
-summary: Autoriza a Câmara Municipal do concelho de Pinhel a ceder, a títuito gratuito, ao Dr. Abílio Monteiro da Fonseca
-  um trato de terreno a fim de nêle ser construído por aquele cidadão e oferecido à Administração Geral dos Correios e Telégrafos
-  um edifício destinado à instalação dos serviços da estação telégrafo-postal da freguesia de Freixedas, do mesmo concelho
+summary: Autoriza a Câmara Municipal do concelho de Pinhel a ceder, a títuito gratuito, ao Dr. [nome] um trato de terreno
+  a fim de nêle ser construído por aquele cidadão e oferecido à Administração Geral dos Correios e Telégrafos um edifício
+  destinado à instalação dos serviços da estação telégrafo-postal da freguesia de Freixedas, do mesmo concelho
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

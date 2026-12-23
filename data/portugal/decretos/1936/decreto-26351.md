@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:685265:por
 title: Decreto n.º 26351
 short_title: null
-summary: Considera cidadão português Manuel Schultz, ex-soldado n.º 559 da 9.ª companhia do regimento de infantaria n.º 15
+summary: Considera cidadão português [nome], ex-soldado n.º 559 da 9.ª companhia do regimento de infantaria n.º 15
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

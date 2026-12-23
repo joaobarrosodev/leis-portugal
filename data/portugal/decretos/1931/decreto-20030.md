@@ -4,7 +4,7 @@ id: pt:dre:530463:por
 title: Decreto n.º 20030
 short_title: null
 summary: Autoriza a Câmara Municipal do concelho de Figueira de Castelo Rodrigo a aceitar um legado deixado pelo falecido
-  cidadão Joaquim de Almeida Teixeira para conservação da escola de Barreiro, freguesia de Escalhão, daquele concelho
+  cidadão [nome] para conservação da escola de Barreiro, freguesia de Escalhão, daquele concelho
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

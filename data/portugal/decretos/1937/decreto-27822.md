@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:428871:por
 title: Decreto n.º 27822
 short_title: null
-summary: Autoriza o pagamento de uma verba para liquidação do débito ao construtor civil Zacarias Gomes de Lima, por obras
-  realizadas no Instituto Superior de Agronomia no ano económico de 1927-1928
+summary: Autoriza o pagamento de uma verba para liquidação do débito ao construtor civil [nome], por obras realizadas no Instituto
+  Superior de Agronomia no ano económico de 1927-1928
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

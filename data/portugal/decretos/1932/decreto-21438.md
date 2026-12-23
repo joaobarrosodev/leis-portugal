@@ -5,8 +5,8 @@ title: Decreto n.º 21438
 short_title: null
 summary: Autoriza a 2.ª Repartição da Direcção Geral da Contabilidade Pública a satisfazer as despesas com o transporte de
   carga do cabrestante para os armazéns da Alfândega do Funchal efectuado no mês de Junho de 1931 e com transportes em via
-  ordinária efectuados no mês de Agosto de 1930, processados a favor de Júlio Máximo de Brito e Costa, em serviço no concelho
-  de Moimenta da Beira
+  ordinária efectuados no mês de Agosto de 1930, processados a favor de [nome] e Costa, em serviço no concelho de Moimenta
+  da Beira
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

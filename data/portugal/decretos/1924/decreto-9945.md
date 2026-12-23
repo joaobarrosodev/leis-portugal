@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:547616:por
 title: Decreto n.º 9945
 short_title: null
-summary: Dá ao comissário de polícia de emigração do Funchal, Adolfo Alves de Brito, actualmente na situação de adido ao Comissariado
-  Geral dos Serviços de Emigração, a equiparação de chefe de secção que pertence ao secretário e inspectores do mesmo comissariado,
+summary: Dá ao comissário de polícia de emigração do Funchal, [nome], actualmente na situação de adido ao Comissariado Geral
+  dos Serviços de Emigração, a equiparação de chefe de secção que pertence ao secretário e inspectores do mesmo comissariado,
   em virtude do decreto n.º 9596
 jurisdiction: portugal
 territory: null
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

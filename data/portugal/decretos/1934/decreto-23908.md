@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:464063:por
 title: Decreto n.º 23908
 short_title: null
-summary: Eleva a 600$00 a pensão mensal que pelo legado instituído por Ventura Terra é paga a sua irmã Maria Rosa Terra Renda
+summary: Eleva a 600$00 a pensão mensal que pelo legado instituído por [nome] é paga a sua irmã [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

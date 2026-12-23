@@ -4,8 +4,8 @@ id: pt:dre:172357:por
 title: Decreto n.º 4422
 short_title: null
 summary: Decreto n.º 4422, determinando que a pensão de reforma estabelecida pelo decreto de 13 de Agosto de 1902 a favor
-  do vice-almirante César Augusto de Campos Rodrigues seja satisfeita pela Secretaria de Estado da Marinha, nos termos do
-  artigo 2.º do decreto n.º 4330, inserto no Diário n.º 119, de 31 de Maio de 1918
+  do vice-almirante [nome] seja satisfeita pela Secretaria de Estado da Marinha, nos termos do artigo 2.º do decreto n.º 4330,
+  inserto no Diário n.º 119, de 31 de Maio de 1918
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

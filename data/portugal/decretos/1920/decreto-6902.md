@@ -4,7 +4,7 @@ id: pt:dre:346312:por
 title: Decreto n.º 6902
 short_title: null
 summary: Decreto n.º 6902, abrindo um crédito especial destinado ao pagamento da pensão provisória de aposentação ao juiz
-  da Relação do Pôrto, José Pinto Ferreira Dias
+  da Relação do Pôrto, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:563428:por
 title: Decreto n.º 34095
 short_title: null
-summary: Concede isenção de direitos a roupas usadas remetidas pelo português Pinto Coelho, residente nos Estados Unidos da
-  América, à Cruz Vermelha Portuguesa, com a obrigação de esta proceder à sua distribuïção pelas classes pobres, nos termos
-  indicados pelo oferente
+summary: Concede isenção de direitos a roupas usadas remetidas pelo português [nome], residente nos Estados Unidos da América,
+  à Cruz Vermelha Portuguesa, com a obrigação de esta proceder à sua distribuïção pelas classes pobres, nos termos indicados
+  pelo oferente
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

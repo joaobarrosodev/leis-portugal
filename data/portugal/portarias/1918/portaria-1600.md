@@ -4,7 +4,7 @@ id: pt:dre:182603:por
 title: Portaria n.º 1600
 short_title: null
 summary: Portaria n.º 1600, mandando que seja entregue à Obra de Assistência 5 de Dezembro um edifício escolar na Rua de Fernandes
-  Guimarães, da cidade do Pôrto, mandado construír por conta do legado de António Maria dos Santos
+  Guimarães, da cidade do Pôrto, mandado construír por conta do legado de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

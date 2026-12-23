@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:534024:por
 title: Decreto n.º 18257
 short_title: null
-summary: Dispensa D. Eugénia Mendes de Loureiro Relvas do pagamento do imposto sôbre sucessões e doações relativo à transmissão
-  em usufruto de todo o recheio artístico da biblioteca, do mobiliário e demais elementos decorativos existentes na casa denominada
-  dos Patudos, legados em propriedade à Câmara Municipal do concelho de Alpiarça
+summary: Dispensa [nome] do pagamento do imposto sôbre sucessões e doações relativo à transmissão em usufruto de todo o recheio
+  artístico da biblioteca, do mobiliário e demais elementos decorativos existentes na casa denominada dos Patudos, legados
+  em propriedade à Câmara Municipal do concelho de Alpiarça
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Por lapso o emissor não consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
