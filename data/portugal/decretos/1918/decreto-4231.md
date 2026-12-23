@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:168036:por
 title: Decreto n.º 4231
 short_title: null
-summary: Decreto n.º 4231, considerando primeiro sargento desde 31 de Janeiro de 1891 o segundo sargento Albano, n.º 9 do
+summary: Decreto n.º 4231, considerando primeiro sargento desde 31 de Janeiro de 1891 o segundo sargento [nome], n.º 9 do
   Depósito Militar Colonial, como recompensa dos serviços de propaganda republicana e dos que prestou por ocasião do movimento
   de 31 de Janeiro de 1891 e da implantação da República, devendo ser promovido na arma de infantaria ao pôsto que lhe competir
   e passado à situação de reforma com o vencimento a que tiver direito
@@ -30,8 +30,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
-  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
-  ao título seguinte; pode ter erros. Faz fé o PDF.'
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -79,11 +81,11 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
-    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
-    pelo URL e SHA-256.
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:47:25Z'
+  checked_at: '2026-12-23T16:39:15Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -91,17 +93,17 @@ validation:
 
 # Decreto n.º 4231
 
-> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10000/06800680.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/10000/06800680.pdf)
 
-Atendendo ao que foi representado ao Governo pelo segundo sargento n.º 9, do Depósito Militar Colonial, Albano, acêrea dos serviços prestados à causa republicana, os quais devidamente comprovou mostrando a sua acção como propagandista e como combatente para a preparação o realização dos movimentos de 31 de Janeiro de 1891 o de 5 de Outubro de 1910;
+Atendendo ao que foi representado ao Governo pelo segundo sargento n.º 9, do Depósito Militar Colonial, A..., acêrea dos serviços prestados à causa republicana, os quais devidamente comprovou mostrando a sua acção como propagandista e como combatente para a preparação o realização dos movimentos de 31 de Janeiro de 1891 o de 5 de Outubro de 1910;
 
 Considerando que, por diversos decretos do Govêrno Provisório o leis do Congresso da República, foram realizadas promoções 6 concedidas outras vantagens a muitos militares por serviços prestados nas mesmas ocúsiões;
 
-Considerando quo alguns militares que prestaram serviços idênticos aos do sargento Albano c tinham a mesma gradúação possuem actualmente o pôsto do capitão;
+Considerando quo alguns militares que prestaram serviços idênticos aos do sargento A... c tinham a mesma gradúação possuem actualmente o pôsto do capitão;
 
 Em nomé da Nação, o Govêrno da República Portuguesa decreta, e ou promulgo, para valer como lei, o seguinte:
 
-Artigo 1.º Como recompensa dos serviços de propaganda republicana é dos que prestou por ocasião do movimento do 31 de Janeiro de 1891 e da implantação da República, é considerado primeiro sargento desde 31 de Juneiro de 1891 o segundo sargento Albano, n.º 9, do Depósito Militar Colonial, devendo ser promovido na arma de infantaria ao pôsto que lhe competir em virtudo do disposto neste artigo o passado à situação de reforma com o vencimento a que tiver direito, em harmonia com a legislação em vigor.
+Artigo 1.º Como recompensa dos serviços de propaganda republicana é dos que prestou por ocasião do movimento do 31 de Janeiro de 1891 e da implantação da República, é considerado primeiro sargento desde 31 de Juneiro de 1891 o segundo sargento A..., n.º 9, do Depósito Militar Colonial, devendo ser promovido na arma de infantaria ao pôsto que lhe competir em virtudo do disposto neste artigo o passado à situação de reforma com o vencimento a que tiver direito, em harmonia com a legislação em vigor.
 
 Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com iórça de lei pertencer, o cumpram 6 façam cumprir € guardar tam inteiramente como nele se contêm.
 
