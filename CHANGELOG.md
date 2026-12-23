@@ -10,6 +10,7 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - `scripts/ocr/aplicar_lidos.py` (novo) põe texto de OCR **sem correção** nos registos que só tinham o PDF. O corpo começa por «Texto obtido por OCR automático do PDF oficial, sem revisão»; nos que tinham nomes, moradas ou números de particulares, o aviso e a nota dizem que foram cortados (nomes em iniciais), e `article_structure.extraction_method` é «OCR automático do PDF oficial, sem revisão»: quem quiser só textos revistos filtra por aqui.
 - `source.content_url` e `integrity.source_sha256` passam a ser os do PDF.
 - `scripts/ocr/cortar_nomes.py` (novo) corta só o que é de particulares e deixa o resto do diploma. O `aplicar_lidos.py` recusa uma lista que não tenha passado por ele.
+- `scripts/ocr/corte_duro.py` (novo) dá um segundo corte aos retidos: tudo o que tem forma de nome e não se prova público passa a iniciais.
 - `cortar_partes.py`: a assinatura deixa de incluir o texto que o OCR lhe colou, onde podia haver nomes.
 - Os 49.219 textos prontos entraram no `data/` a 23/12 (`reports/ocr-dre-1910-1959.md`). Os retidos por nomes continuam só com a ligação ao PDF.
 
