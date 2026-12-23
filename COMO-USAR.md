@@ -168,11 +168,13 @@ O leis-portugal é gratuito. Paga-se só a API da Anthropic, por uso:
 - Com o modelo por omissão (Claude Opus 5.5: 4 dólares por milhão de tokens lidos e 20 por milhão escritos), **estimamos entre 5 e 15 cêntimos de dólar por pergunta**. É uma estimativa pelo tamanho do contexto, ainda não medida em uso real.
 - O gasto vê-se no [Console](https://platform.claude.com/), na parte de uso e faturação.
 
-Para gastar menos, há um modelo mais barato (Claude Sonnet 5.5, metade do preço), mas a qualidade medida foi com o Opus 5.5:
+Para gastar menos, há um modelo mais barato (Claude Sonnet 5.6, metade do preço), mas a qualidade medida foi com o Opus 5.5:
 
 ```bash
-RAG_MODELO=claude-sonnet-5-5 ./perguntar
+RAG_MODELO=claude-sonnet-5-6 ./perguntar
 ```
+
+O Claude Opus 5.6 (`RAG_MODELO=claude-opus-5-6`) custa o mesmo por token que o Opus 5.5, mas também não foi medido, e a Anthropic exige que a conta aceite guardar os pedidos durante 30 dias.
 
 ## Problemas comuns
 

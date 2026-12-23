@@ -9,6 +9,13 @@ Só o que está em aberto. O que já foi feito saiu daqui a 7/12/2026: fica no h
 - **Nada vai a um advogado, nem os casos, enquanto o produto não responder bem**, mesmo quando o advogado escreve de forma simples.
 - **Ordem a seguir:** fechar a auditoria, depois reconstruir o índice e depois publicá-lo.
 
+## Opus 5.6: por decidir se passa a ser o modelo da aplicação (João)
+
+Revisto a 23/12 contra o guia de migração da Anthropic. O Opus 5.5 **não está obsoleto**: continua ativo pelo menos até 22/9/2027. O código já aceita o 5.6, e as sessões e os pedidos novos da consolidação ficam registados com ele.
+- **A aplicação fica com o Opus 5.5 por omissão,** porque os resultados publicados são dele. O 5.6 e o Sonnet 5.6 podem escolher-se e levam o aviso de «não medido».
+- **Para mudar:** medir antes as respostas escritas com o 5.6, nas mesmas perguntas e às cegas.
+- **Retenção:** o 5.6 exige que a conta aceite guardar os pedidos 30 dias; o 5.5 não.
+
 ## OCR das leis do DRE só com PDF: escrito no `data/` a 7/12 e a 18/12
 
 São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado. Método: OCR (Tesseract; o Vision quando falha o título), corte do diploma e correção pelo Claude Opus a ler as páginas (`avaliacao/ocr-dre/CORRIGIR.md`). Cada registo diz isto na nota, na ficha e no aviso do texto.

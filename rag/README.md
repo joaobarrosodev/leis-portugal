@@ -1388,7 +1388,7 @@ Protótipo do uso sem instalar **sem servidor nosso** (`rag/navegador/estatico/`
 Nas compostas, o «em 1.º» não se aplica (são vários artigos); conta-se se todos estão nos 10 primeiros. Os agentes abriram em média 3,2 páginas por pergunta. Os 201 endereços dados vieram todos de páginas abertas na sessão.
 
 **Ressalvas, que pesam:**
-- **O assistente é o mais forte que há: Opus 5.5 com o esforço alto.** Não se mede com o Sonnet (decisão do João, 7/12): o número vale para o Opus 5.5 com o esforço alto, e em público diz-se assim. Com um assistente mais fraco, pode ser mais baixo.
+- **O assistente foi o Opus 5.5 com o esforço alto,** o Opus mais recente à data. Não se mede com o Sonnet (decisão do João, 7/12): o número vale para o Opus 5.5 com o esforço alto, e em público diz-se assim. Com um assistente mais fraco, pode ser mais baixo.
 - **O assistente sabe direito.** As perguntas foram escritas por sessões do Claude sobre o nosso acervo, e muitas citam o diploma. Um Opus sabe que diploma e que artigo procurar, e as páginas só lhe dão o texto. Com um assistente mais fraco, ou com perguntas reais sem o diploma, o número pode ser bem mais baixo. As perguntas reais não se usaram, porque não vão para lado nenhum.
 - **Os três lados não correram ao mesmo tempo:** a nossa pesquisa e a lexifina a 1/12, as páginas a 7/12, sobre o índice em uso.
 - n = 105 com fonte, uma corrida. A diferença de 88 para 87 não quer dizer nada: as páginas e a nossa pesquisa empatam nestas perguntas.
