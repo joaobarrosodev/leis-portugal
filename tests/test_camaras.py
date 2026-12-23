@@ -138,7 +138,8 @@ def test_lista_que_e_uma_pasta_so_desce_e_junta_as_outras_paginas():
     paginas = {
         f"{BASE}/robots.txt": "",
         pasta: """<a href="/documentos?folders_list_8_folder_id=57">Voltar</a><a href="/documentos/atas">Atas</a>
-        <a class="folder" href="/documentos?folders_list_8_folder_id=65">Mercado</a>""",
+        <a class="folder" href="/documentos?folders_list_8_folder_id=65">Mercado</a>
+        <a class="folder" href="/documentos?folders_list_29_folder_id=789">Atas 2025</a>""",
         f"{BASE}/documentos?folders_list_8_folder_id=65": TAXAS_2,
         outra: CONSULTA,
     }

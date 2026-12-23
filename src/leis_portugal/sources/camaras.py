@@ -297,7 +297,8 @@ def parse_page(content: str, url: str, lista: str | None = None) -> tuple[list[L
     host = urlsplit(url).netloc
     below = urlsplit(lista or url).path.rstrip("/") + "/"  # há câmaras com uma página por tema, abaixo da lista
     # Quando a lista é uma pasta de uma página com mais documentos, só se desce: a ligação para a pasta
-    # de cima levaria às atas, aos concursos e ao resto.
+    # de cima levaria às atas, aos concursos e ao resto. A mesma página pode ter outras listas de pastas,
+    # com outro número em «folders_list_<n>», que também não são dos regulamentos (Vimioso).
     inside_folder = _folder_id(lista or url) is not None
     documents: dict[str, Listed] = {}
     following: list[str] = []
@@ -311,9 +312,8 @@ def parse_page(content: str, url: str, lista: str | None = None) -> tuple[list[L
             if label and target not in documents:
                 documents[target] = Listed(url=target, titulo=label, pasta=None)
         elif inside_folder:
-            if _folder_id(target) and _same_list(url, parts.path) and (
-                "folder" in link.get("class", []) or _folder_id(target) == _folder_id(url)
-            ):
+            below_this = "folder" in link.get("class", []) and _folder_key(target) == _folder_key(lista or url)
+            if _folder_id(target) and _same_list(url, parts.path) and (below_this or _folder_id(target) == _folder_id(url)):
                 following.append(target)
         elif parts.path.startswith(below) or (_folder_id(target) and _same_list(url, parts.path)):
             following.append(target)
@@ -325,9 +325,14 @@ def parse_page(content: str, url: str, lista: str | None = None) -> tuple[list[L
     return list(documents.values()), list(dict.fromkeys(target.partition("#")[0] for target in following))
 
 
+def _folder_key(url: str) -> str | None:
+    """«folder_id» ou «folders_list_<n>_folder_id», conforme o que o endereço traz."""
+    return next((key for key in parse_qs(urlsplit(url).query) if _FOLDER_KEY.match(key)), None)
+
+
 def _folder_id(url: str) -> str | None:
-    """O número da pasta no endereço, com «folder_id» ou «folders_list_<n>_folder_id»."""
-    return next((values[0] for key, values in parse_qs(urlsplit(url).query).items() if _FOLDER_KEY.match(key)), None)
+    key = _folder_key(url)
+    return parse_qs(urlsplit(url).query)[key][0] if key else None
 
 
 def _same_list(url: str, path: str) -> bool:
