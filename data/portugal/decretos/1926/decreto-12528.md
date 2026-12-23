@@ -4,7 +4,7 @@ id: pt:dre:161549:por
 title: Decreto n.º 12528
 short_title: null
 summary: Coloca em qualquer comarca de 2 ª classe que esteja vaga ou venha a vagar o actual contador da comarca de Cabeceiras
-  de Basto, cidadão Martinho de Sousa Lôbo - Reintegra no lugar de contador da referida comarca o cidadão José Maria Pereira
+  de Basto, cidadão [nome] - Reintegra no lugar de contador da referida comarca o cidadão [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:229913:por
 title: Decreto n.º 28504
 short_title: null
-summary: Autoriza a 6.ª Repartição da Direcção Geral da Contabilidade Pública a satisfazer a Alfredo Gössmann a verba correspondente
+summary: Autoriza a 6.ª Repartição da Direcção Geral da Contabilidade Pública a satisfazer a [nome] a verba correspondente
   ao adicional de 20 por cento sôbre os direitos que em Dezembro de 1932 pagou à Alfândega de Lisboa pela importação de uma
   embarcação fornecida à brigada de marinheiros
 jurisdiction: portugal
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

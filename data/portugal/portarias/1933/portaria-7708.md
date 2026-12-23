@@ -4,7 +4,7 @@ id: pt:dre:329179:por
 title: Portaria n.º 7708
 short_title: null
 summary: Declara obrigatórias para a Companhia Nacional de Caminhos de Ferro e extensivas a todos os expedidores de artigos
-  da mesma natureza e nas mesmas condições exaradas no contrato com Ernesto Ferreira Sequeira as reduções nêle estipuladas
+  da mesma natureza e nas mesmas condições exaradas no contrato com [nome] as reduções nêle estipuladas
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

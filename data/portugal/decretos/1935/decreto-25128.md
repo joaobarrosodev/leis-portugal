@@ -4,7 +4,7 @@ id: pt:dre:379719:por
 title: Decreto n.º 25128
 short_title: null
 summary: Determina que possa ser prorrogado até três anos o prazo fixado para acabamento das obras do aproveitamento das águas
-  do rio Almonda, no sítio do Caldeirão, concedido a José Manuel Ferreira, de Tôrres Novas
+  do rio Almonda, no sítio do Caldeirão, concedido a [nome], de [morada]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

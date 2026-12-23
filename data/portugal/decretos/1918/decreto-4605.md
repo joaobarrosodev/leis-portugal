@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:171303:por
 title: Decreto n.º 4605
 short_title: null
-summary: Decreto n.º 4605, concedendo à viúva do Dr. João Duarte de Meneses a pensão anual de 1200$00
+summary: Decreto n.º 4605, concedendo à viúva do Dr. [nome] a pensão anual de 1200$00
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

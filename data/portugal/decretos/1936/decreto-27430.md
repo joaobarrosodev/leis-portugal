@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:399270:por
 title: Decreto n.º 27430
 short_title: null
-summary: Abre um crédito destinado ao pagamento de indemnização a José Artur Dâmaso, nos termos do acórdão do Supremo Tribunal
-  Administrativo de 13 de Março de 1936
+summary: Abre um crédito destinado ao pagamento de indemnização a [nome], nos termos do acórdão do Supremo Tribunal Administrativo
+  de 13 de Março de 1936
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -4,7 +4,7 @@ id: pt:dre:203842:por
 title: Decreto n.º 5520
 short_title: null
 summary: Decreto n.º 5520, mantendo no cargo de vogal permanente do Conselho de Administração da Exploração do Pôrto de Lisboa
-  o chefe de serviço do quadro aduaneiro Augusto José da Silva
+  o chefe de serviço do quadro aduaneiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

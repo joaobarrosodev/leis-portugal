@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:535824:por
 title: Decreto n.º 25863
 short_title: null
-summary: Abre um crédito destinado ao pagamento de uma indemnização a João Francisco Rasteiro Júnior, arbitrada pelo tribunal
-  colectivo criminal da comarca de Tôrres Vedras em acórdão de 26 de Janeiro de 1934
+summary: Abre um crédito destinado ao pagamento de uma indemnização a [nome], arbitrada pelo tribunal colectivo criminal da
+  comarca de Tôrres Vedras em acórdão de 26 de Janeiro de 1934
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

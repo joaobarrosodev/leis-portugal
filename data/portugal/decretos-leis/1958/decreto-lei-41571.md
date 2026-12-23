@@ -4,7 +4,7 @@ id: pt:dre:304698:por
 title: Decreto-Lei n.º 41571
 short_title: null
 summary: Cria no concelho da Covilhã uma fundação, denominada «Escola-Quinta da Lajeosa», destinada ao ensino prático da agricultura,
-  cujo património inicial é constituído pelos bens doados ao Estado pelo Dr. Júlio de Campos Melo e Matos
+  cujo património inicial é constituído pelos bens doados ao Estado pelo Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-lei
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

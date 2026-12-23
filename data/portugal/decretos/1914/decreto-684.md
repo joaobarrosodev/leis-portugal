@@ -4,7 +4,7 @@ id: pt:dre:487149:por
 title: Decreto n.º 684
 short_title: null
 summary: Decreto n.º 684, resolvendo, sôbre consulta do Supremo Tribunal Administrativo, o recurso n.º 14088, em que eram
-  recorrentes Manuel Joaquim Coelho Gonçalves e espôsa
+  recorrentes [nome] e espôsa
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

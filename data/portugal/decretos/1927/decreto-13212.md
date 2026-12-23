@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:458668:por
 title: Decreto n.º 13212
 short_title: null
-summary: Confere a António de Portugal de Faria o grau supranumerário de grã-cruz da Ordem Militar de Cristo
+summary: Confere a [nome] o grau supranumerário de grã-cruz da Ordem Militar de Cristo
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,6 +27,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

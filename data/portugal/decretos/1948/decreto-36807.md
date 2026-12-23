@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:151728:por
 title: Decreto n.º 36807
 short_title: null
-summary: Concede a Manuel da Silva Frazão, concessionário da nascente de águas minerais denominadas Termas Salgadas da Batalha,
-  a expropriação, por utilidade pública e urgente, de uma porção de terreno para o abastecimento de água potável às referidas
-  Termas e defesa da sua canalização
+summary: Concede a [nome], concessionário da nascente de águas minerais denominadas Termas Salgadas da Batalha, a expropriação,
+  por utilidade pública e urgente, de uma porção de terreno para o abastecimento de água potável às referidas Termas e defesa
+  da sua canalização
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

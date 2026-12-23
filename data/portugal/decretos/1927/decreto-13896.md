@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:688861:por
 title: Decreto n.º 13896
 short_title: null
-summary: Reconhece ao reverendo José Borges Casanova o direito de gozar, nos termos do artigo 13.º do decreto de 29 de Maio
-  de 1907, as regalias que usufruem os engenheiros agrónomos diplomados pelas nossas escolas agrícolas
+summary: Reconhece ao reverendo [nome] o direito de gozar, nos termos do artigo 13.º do decreto de 29 de Maio de 1907, as
+  regalias que usufruem os engenheiros agrónomos diplomados pelas nossas escolas agrícolas
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

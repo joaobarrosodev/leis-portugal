@@ -4,8 +4,8 @@ id: pt:dre:256179:por
 title: Decreto n.º 33155
 short_title: null
 summary: Autoriza a Casa da Moeda a celebrar contrato para o fornecimento de máquinas das casas Koenig & Bauer A. G., de Würzburg,
-  e Michael Kaempf, de Frankfurt, destinadas à sua oficina de impressão - Autoriza o mesmo estabelecimento fabril a celebrar
-  contrato para o transporte das referidas máquinas, sua montagem e adestramento do pessoal no seu manejo e funcionamento
+  e [nome], de [morada], destinadas à sua oficina de impressão - Autoriza o mesmo estabelecimento fabril a celebrar contrato
+  para o transporte das referidas máquinas, sua montagem e adestramento do pessoal no seu manejo e funcionamento
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

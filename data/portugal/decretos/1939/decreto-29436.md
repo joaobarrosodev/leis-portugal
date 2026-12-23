@@ -4,9 +4,8 @@ id: pt:dre:424952:por
 title: Decreto n.º 29436
 short_title: null
 summary: Concede isenção de direitos a 60 peças de tecidos de algodão procedentes de S. Paulo, Brasil, expedidas pela S. A.
-  Fábrica Votorantim à consignação de Alberto Pereira Inácio, de Baltar, destinadas exclusivamente à manufactura de vestuário
-  das crianças que freqüentam as escolas, cantina e creche «Portugal Novo» e dos pobres da «Humanitária», tudo com sede em
-  Baltar
+  Fábrica Votorantim à consignação de [nome], de [morada], destinadas exclusivamente à manufactura de vestuário das crianças
+  que freqüentam as escolas, cantina e creche «Portugal Novo» e dos pobres da «Humanitária», tudo com sede em Baltar
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

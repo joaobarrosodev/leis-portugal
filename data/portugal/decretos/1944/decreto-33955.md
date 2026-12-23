@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:565983:por
 title: Decreto n.º 33955
 short_title: null
-summary: Abre um crédito para pagamento a Manuel Gonçalves da indemnização arbitrada por acórdão do tribunal colectivo da
-  comarca de Ponte do Lima de 7 de Maio de 1943
+summary: Abre um crédito para pagamento a [nome] da indemnização arbitrada por acórdão do tribunal colectivo da comarca de
+  Ponte do Lima de 7 de Maio de 1943
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

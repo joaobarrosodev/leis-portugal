@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:686427:por
 title: Decreto-Lei n.º 26394
 short_title: null
-summary: Manda subsistir a pensão de sangue que, pelo decreto n.º 19495, foi concedida a Alda Amélia de Sacadura Freire Cabral
-  Ribeiro de Albuquerque, irmã do capitão de fragata Artur de Sacadura Freire Cabral
+summary: Manda subsistir a pensão de sangue que, pelo decreto n.º 19495, foi concedida a [nome], irmã do capitão de fragata
+  Artur de Sacadura Freire Cabral
 jurisdiction: portugal
 territory: null
 document_type: decreto-lei
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

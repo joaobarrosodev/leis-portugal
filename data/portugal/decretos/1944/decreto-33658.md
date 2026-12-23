@@ -4,8 +4,8 @@ id: pt:dre:548831:por
 title: Decreto n.º 33658
 short_title: null
 summary: Autoriza a Comissão Administrativa do Plano de Obras da Cidade Universitária de Coimbra a celebrar contrato com o
-  escultor António Duarte para os trabalhos de execução em maquette definitiva de dois grupos escultóricos destinados à fachada
-  do edifício da Biblioteca Central da referida Universidade
+  escultor [nome] para os trabalhos de execução em maquette definitiva de dois grupos escultóricos destinados à fachada do
+  edifício da Biblioteca Central da referida Universidade
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

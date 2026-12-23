@@ -4,8 +4,8 @@ id: pt:dre:573763:por
 title: Decreto n.º 7782
 short_title: null
 summary: Decreto n.º 7782, concedendo pensões mensais às viúvas e filhos do Dr. António Granjo, do vice-almirante Machado
-  Santos, do capitão de fragata Carlos da Maia, do capitão de fragata Carlos de Freitas da Silva, à família do coronel Botelho
-  de Vasconcelos e à do chauffeur Gentil
+  Santos, do capitão de fragata Carlos da Maia, do capitão de fragata [nome], à família do coronel [nome] e à do chauffeur
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

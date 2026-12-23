@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:172297:por
 title: Decreto n.º 4443
 short_title: null
-summary: Decreto n.º 4443, mantendo ao antigo director geral das Belas Artes e da Instrução Pública e bibliotecário-mor, José
-  de Azevedo Castelo Branco, o direito de aposentação, nos termos do decreto n.º 1, de 17 de Julho de 1886, que regulou o
-  serviço de aposentação dos funcionários civis
+summary: Decreto n.º 4443, mantendo ao antigo director geral das Belas Artes e da Instrução Pública e bibliotecário-mor, [nome],
+  o direito de aposentação, nos termos do decreto n.º 1, de 17 de Julho de 1886, que regulou o serviço de aposentação dos
+  funcionários civis
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

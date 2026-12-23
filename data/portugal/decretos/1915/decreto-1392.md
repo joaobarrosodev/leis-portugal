@@ -4,7 +4,7 @@ id: pt:dre:285540:por
 title: Decreto n.º 1392
 short_title: null
 summary: Decreto n.º 1392, resolvendo, sob consulta do Supremo Tribunal Administrativo, os recursos n.os 15122 e 14872, em
-  que eram recorrentes, respectivamente, Frederico Ernesto Camarinha Abragão e João Correia dos Santos
+  que eram recorrentes, respectivamente, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

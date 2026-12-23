@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:370242:por
 title: Decreto n.º 31549
 short_title: null
-summary: Concede a Manuel da Silva Frazão, concessionário da exploração das Termas Salgadas da Batalha, situadas na freguesia
-  e concelho da Batalha, a expropriação, por utilidade pública e urgente, de uma parcela de terreno, para nela construir uma
-  garage e um campo de jogos
+summary: Concede a [nome], concessionário da exploração das Termas Salgadas da Batalha, situadas na freguesia e concelho da
+  Batalha, a expropriação, por utilidade pública e urgente, de uma parcela de terreno, para nela construir uma garage e um
+  campo de jogos
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

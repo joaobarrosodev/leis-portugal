@@ -3,11 +3,10 @@ schema_version: '1.0'
 id: pt:dre:415236:por
 title: Decreto n.º 31113
 short_title: null
-summary: Mantém a declaração de nulidade da proposta de preços da Société Coloniale de Constructions e a aprovação da de Jorge
-  Vieira Bastian e Manuel Gonçalves Costa, apresentadas no concurso para adjudicação da empreitada de construção do túnel
-  do Vale da Matança-Bugio, do canal Gachinha-Palma-Marateca, da obra de rega do Vale do Sado (curso inferior), concelho de
-  Alcácer do Sal, e bem assim a disposição da alínea b) do artigo 7.º da minuta do auto ou têrmo do contrato celebrado entre
-  o Estado e os concorrentes Jorge Vieira Bastian e Manuel Gonçalves Costa
+summary: Mantém a declaração de nulidade da proposta de preços da Société Coloniale de Constructions e a aprovação da de [nome],
+  apresentadas no concurso para adjudicação da empreitada de construção do túnel do Vale da Matança-Bugio, do canal Gachinha-Palma-Marateca,
+  da obra de rega do Vale do Sado (curso inferior), concelho de Alcácer do Sal, e bem assim a disposição da alínea b) do artigo
+  7.º da minuta do auto ou têrmo do contrato celebrado entre o Estado e os concorrentes [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -29,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

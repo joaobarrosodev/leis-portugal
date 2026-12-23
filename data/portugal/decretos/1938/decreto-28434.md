@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:230692:por
 title: Decreto n.º 28434
 short_title: null
-summary: Autoriza a transferência para o Govêrno de Sua Majestade Britânica da concessão feita a Herbert Hall Hall pelo govêrno
-  geral de Angola do talhão n.º 14, hoje talhão n.º 38, da cidade do Lobito, tornando assim extensivas ao referido talhão
-  n.º 14 as disposições do decreto n.º 27503
+summary: Autoriza a transferência para o Govêrno de Sua Majestade Britânica da concessão feita a [nome] pelo govêrno geral
+  de Angola do talhão n.º 14, hoje talhão n.º 38, da cidade do Lobito, tornando assim extensivas ao referido talhão n.º 14
+  as disposições do decreto n.º 27503
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:211840:por
 title: Decreto n.º 19495
 short_title: null
-summary: Manda pagar a Alda Amélia de Sacadura Freire Cabral Ribeiro de Albuquerque, na qualidade de irmã do capitão de fragata
-  Artur de Sacadura Freire Cabral, a pensão que tinha sido concedida a sua irmã e que deixou de lhe ser abonada por se ter
-  casado
+summary: Manda pagar a [nome], na qualidade de irmã do capitão de fragata Artur de Sacadura Freire Cabral, a pensão que tinha
+  sido concedida a sua irmã e que deixou de lhe ser abonada por se ter casado
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

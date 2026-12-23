@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:162101:por
 title: Decreto n.º 12576
 short_title: null
-summary: Assegura ao conservador do registo predial da comarca de Esposende, José da Mota Marques Júnior, o direito à sua
-  colocação na primeira vaga que se der em comarcas de 1.ª classe
+summary: Assegura ao conservador do registo predial da comarca de Esposende, [nome], o direito à sua colocação na primeira
+  vaga que se der em comarcas de 1.ª classe
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:599332:por
 title: Decreto n.º 21799
 short_title: null
-summary: Repõe na 2.ª classe do corpo de engenharia de minas e serviços geológicos o engenheiro Luiz Azeredo de Sá Fernandes
+summary: Repõe na 2.ª classe do corpo de engenharia de minas e serviços geológicos o engenheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

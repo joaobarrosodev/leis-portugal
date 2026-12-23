@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:261745:por
 title: Decreto n.º 2899
 short_title: null
-summary: Decreto n.º 2899, determinando que o legado feito ao Estado pelo cidadão Dr. António de Sousa Silva Costa Lôbo, para
-  a construção duma escola na cidade de Lamego, seja transferido para a Câmara Municipal daquele concelho
+summary: Decreto n.º 2899, determinando que o legado feito ao Estado pelo cidadão Dr. [nome], para a construção duma escola
+  na cidade de Lamego, seja transferido para a Câmara Municipal daquele concelho
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

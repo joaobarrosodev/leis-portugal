@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:457825:por
 title: Decreto n.º 24387
 short_title: null
-summary: Autoriza o Govêrno a ceder, por troca, a António Borges Coutinho de Medeiros Sousa Dias da Câmara (Barão de Linhó)
-  a terra de mato denominada das Gambelas, pertencente ao Estado e na posse da Colónia Penal Agrícola de António Macieira
+summary: Autoriza o Govêrno a ceder, por troca, a [nome] a terra de mato denominada das Gambelas, pertencente ao Estado e
+  na posse da Colónia Penal Agrícola de António Macieira
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

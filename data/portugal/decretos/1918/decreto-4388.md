@@ -4,8 +4,8 @@ id: pt:dre:171877:por
 title: Decreto n.º 4388
 short_title: null
 summary: Decreto n.º 4388, abrindo um crédito extraordinário da quantia de 2544$90, a inscrever no orçamento em vigor no actual
-  ano económico, para pagamento dos respectivos vencimentos ao coronel de engenharia António Rodrigues Nogueira, mandado regressar
-  ao serviço efectivo
+  ano económico, para pagamento dos respectivos vencimentos ao coronel de engenharia [nome], mandado regressar ao serviço
+  efectivo
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

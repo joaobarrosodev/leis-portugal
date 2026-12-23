@@ -4,8 +4,7 @@ id: pt:dre:255071:por
 title: Decreto n.º 22444
 short_title: null
 summary: Autoriza o Govêrno, pelo Ministério das Obras Públicas e Comunicações, a encarregar o arquitecto urbanista francês
-  Alfredo Agache de proceder ao estudo preliminar da urbanização da zona de Lisboa ao Estoril e Cascais e fixa-lhe a respectiva
-  remuneração
+  [nome] de proceder ao estudo preliminar da urbanização da zona de Lisboa ao Estoril e Cascais e fixa-lhe a respectiva remuneração
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

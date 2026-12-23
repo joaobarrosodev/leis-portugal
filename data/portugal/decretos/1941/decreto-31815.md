@@ -4,7 +4,7 @@ id: pt:dre:348945:por
 title: Decreto n.º 31815
 short_title: null
 summary: Abre um crédito destinado à aquisição, para o Estado, da colecção de armas, móveis e outros objectos pertencentes
-  a Margarida Helena Cardoso de Meneses (Viscondessa de Pindela)
+  a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

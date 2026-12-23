@@ -4,7 +4,7 @@ id: pt:dre:599545:por
 title: Decreto n.º 21773
 short_title: null
 summary: Manda pagar as gratificações que competem aos membros do tribunal arbitral a que se refere o decreto n.º 20635 (avaliação
-  dos prejuízos sofridos por Júlio Biel por ter sido considerado súbdito inimigo)
+  dos prejuízos sofridos por [nome] por ter sido considerado súbdito inimigo)
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,10 +3,10 @@ schema_version: '1.0'
 id: pt:dre:460411:por
 title: Decreto n.º 13123
 short_title: null
-summary: Nomeia o capitão de mar e guerra engenheiro construtor naval Eugénio Estanislau de Barros para proceder à elaboração
-  de uma obra onde se historie, cronológica e metòdicamente, a evolução da construção naval em Portugal desde o século XV
-  até os nossos dias, ficando autorizado a pesquisar directamente em todas as estações oficiais, incluindo arquivos e bibliotecas,
-  os subsídios necessários para a executar
+summary: Nomeia o capitão de mar e guerra engenheiro construtor naval [nome] para proceder à elaboração de uma obra onde se
+  historie, cronológica e metòdicamente, a evolução da construção naval em Portugal desde o século XV até os nossos dias,
+  ficando autorizado a pesquisar directamente em todas as estações oficiais, incluindo arquivos e bibliotecas, os subsídios
+  necessários para a executar
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

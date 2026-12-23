@@ -4,7 +4,7 @@ id: pt:dre:459210:por
 title: Decreto n.º 13292
 short_title: null
 summary: Autoriza o Govêrno a abrir um crédito destinado a um monumento que os habitantes de Sintra e Colares projectam erigir
-  à memória do falecido professor Carlos França
+  à memória do falecido professor [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

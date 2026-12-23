@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:428595:por
 title: Decreto n.º 27914
 short_title: null
-summary: Mantém a colocação do delegado de saúde efectivo, adido, Dr. Ângelo Barbedo Soares na vaga do delegado de saúde efectivo
-  do quadro do pessoal técnico da Inspecção de Saúde do Pôrto
+summary: Mantém a colocação do delegado de saúde efectivo, adido, Dr. [nome] na vaga do delegado de saúde efectivo do quadro
+  do pessoal técnico da Inspecção de Saúde do Pôrto
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

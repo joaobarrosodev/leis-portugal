@@ -4,8 +4,7 @@ id: pt:dre:168037:por
 title: Decreto n.º 4232
 short_title: null
 summary: Decreto n.º 4232, concedendo a reforma no pôsto de capitão do quadro privativo das fôrças coloniais, com o sôldo
-  por inteiro, ao segundo sargento da 3.ª Divisão do Depósito Militar Colonial José Lourenço Flores, como recompensa dos serviços
-  que prestou por ocasião da implantação da República
+  por inteiro, ao segundo sargento da 3.ª [nome], como recompensa dos serviços que prestou por ocasião da implantação da República
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:524251:por
 title: Decreto n.º 21079
 short_title: null
-summary: Autoriza a Câmara Municipal do concelho do Seixal a aceitar o legado «Paiva Coelho», constituído por um edifício
-  situado naquela vila e 40000$00 em inscrições da dívida pública, destinado à instalação de uma escola de ensino primário
-  elementar para o sexo feminino
+summary: Autoriza a Câmara Municipal do concelho do Seixal a aceitar o legado «[nome]», constituído por um edifício situado
+  naquela vila e 40000$00 em inscrições da dívida pública, destinado à instalação de uma escola de ensino primário elementar
+  para o sexo feminino
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -4,7 +4,7 @@ id: pt:dre:543944:por
 title: Decreto n.º 9708
 short_title: null
 summary: Abre um crédito especial para pagamento da pensão concedida pela lei n.º 1449 aos herdeiros do agente da polícia
-  de investigação criminal de Lisboa, João Martins de Araújo
+  de investigação criminal de Lisboa, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

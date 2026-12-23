@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:521464:por
 title: Decreto n.º 34814
 short_title: null
-summary: Abre um crédito destinado ao pagamento da pensão a Maria Ivone de Sousa Rêgo, de harmonia com um acórdão do Supremo
-  Tribunal Administrativo
+summary: Abre um crédito destinado ao pagamento da pensão a [nome], de harmonia com um acórdão do Supremo Tribunal Administrativo
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

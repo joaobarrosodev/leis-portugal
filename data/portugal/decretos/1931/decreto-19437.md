@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:211417:por
 title: Decreto n.º 19437
 short_title: null
-summary: Autoriza o Govêrno a aceitar a quantia de 200000$00 que o cidadão José Rufino oferece ao Estado para manutenção da
-  cantina anexa à escola primária oficial de Alijó, que se denominará Cantina José Rufino
+summary: Autoriza o Govêrno a aceitar a quantia de 200000$00 que o cidadão [nome] oferece ao Estado para manutenção da cantina
+  anexa à escola primária oficial de Alijó, que se denominará Cantina José Rufino
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

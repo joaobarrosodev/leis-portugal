@@ -4,7 +4,7 @@ id: pt:dre:153942:por
 title: Decreto n.º 11792
 short_title: null
 summary: Suspende o levantamento da quarta parte da multa depositada na Caixa Geral de Depósitos imposta aos herdeiros de
-  Henrique Bensaúde por sonegação de valores feita no processo de liquidação de contribuïção de registo
+  [nome] por sonegação de valores feita no processo de liquidação de contribuïção de registo
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

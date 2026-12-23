@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:162091:por
 title: Decreto n.º 12592
 short_title: null
-summary: Declara caduca a concessão do caminho de ferro do Vale do Cávado feita a Francisco de Sousa Magalhães pela lei n.º
-  1632
+summary: Declara caduca a concessão do caminho de ferro do Vale do Cávado feita a [nome] pela lei n.º 1632
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
